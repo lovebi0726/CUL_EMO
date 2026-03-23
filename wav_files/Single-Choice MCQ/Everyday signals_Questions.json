@@ -1,0 +1,380 @@
+[
+  {
+    "question_id": "1",
+    "Audio": "Big Ben_England.wav",
+    "Question": "This audio of a signal or landmark is most strongly associated with which country?",
+    "Options": [
+      "A. England",
+      "B. France",
+      "C. Germany",
+      "D. USA"
+    ],
+    "answer": "A",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "2",
+    "Audio": "Big Ben_England.wav",
+    "Question": "This audio of a signal or landmark most likely appears in which region?",
+    "Options": [
+      "A. America",
+      "B. Europe",
+      "C. Africa",
+      "D. Asia"
+    ],
+    "answer": "B",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "3",
+    "Audio": "Big Ben_England.wav",
+    "Question": "How is this audio of a signal or landmark, which was recorded in England, used within the local community?",
+    "Options": [
+      "A. It warns residents about approaching natural disasters.",
+      "B. It functions as a cultural symbol, reflecting the country's public transport system.",
+      "C. It marks the passage of time and helps people keep track of the hour",
+      "D. It serves as background music in local shopping malls."
+    ],
+    "answer": "C",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "4",
+    "Audio": "trafficlight_australia.wav",
+    "Question": "This audio of a signal or landmark is most commonly heard in which country?",
+    "Options": [
+      "A. New Zealand",
+      "B. Canada",
+      "C. South Africa",
+      "D. Australia"
+    ],
+    "answer": "D",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "5",
+    "Audio": "trafficlight_australia.wav",
+    "Question": "Which continent is this audio of a signal or landmark most likely to be heard in?",
+    "Options": [
+      "A. Oceania",
+      "B. Europe",
+      "C. Asia",
+      "D. North America"
+    ],
+    "answer": "A",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "6",
+    "Audio": "trafficlight_australia.wav",
+    "Question": "The audio of a signal or landmark heard in this recording is typically used to signal what?",
+    "Options": [
+      "A. It alerts citizens to emergencies such as fires or accidents.",
+      "B. It guides pedestrians safely across busy intersections",
+      "C. It functions as a cultural symbol, reflecting the country's public transport system.",
+      "D. It serves as background music in local shopping malls."
+    ],
+    "answer": "B",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "7",
+    "Audio": "traficlight_japan.wav",
+    "Question": "This audio of a signal or landmark is most strongly associated with which country?",
+    "Options": [
+      "A. France",
+      "B. Germany",
+      "C. Japan",
+      "D. USA"
+    ],
+    "answer": "C",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "8",
+    "Audio": "traficlight_japan.wav",
+    "Question": "The distinctive sound in this audio of a signal or landmark is characteristic of which place?",
+    "Options": [
+      "A. Beijing",
+      "B. Tokyo",
+      "C. Sydney",
+      "D. Sapporo"
+    ],
+    "answer": "D",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "9",
+    "Audio": "traficlight_japan.wav",
+    "Question": "How does this audio of a signal or landmark, which comes from Japan, contribute to everyday life in the local community?",
+    "Options": [
+      "A. It guides pedestrians safely across busy intersections",
+      "B. It serves as background music in nearby shops and restaurants.",
+      "C. It provides entertainment for tourists visiting the area.",
+      "D. It creates a recognizable brand identity that customers easily remember"
+    ],
+    "answer": "A",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "10",
+    "Audio": "smoke detector_australia.wav",
+    "Question": "This audio of a signal or landmark is most strongly associated with which country?",
+    "Options": [
+      "A. France",
+      "B. Australia",
+      "C. Germany",
+      "D. USA"
+    ],
+    "answer": "B",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "11",
+    "Audio": "smoke detector_australia.wav",
+    "Question": "This audio of a signal or landmark most likely appears in which region?",
+    "Options": [
+      "A. Europe",
+      "B. America",
+      "C. Oceania",
+      "D. Africa"
+    ],
+    "answer": "C",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "12",
+    "Audio": "smoke detector_australia.wav",
+    "Question": "The audio of a signal or landmark heard in this recording is typically used to signal what?",
+    "Options": [
+      "A. It functions as a cultural symbol, reflecting the country's public transport system.",
+      "B. It serves as background music in local shopping malls.",
+      "C. It creates a recognizable brand identity that customers easily remember",
+      "D. It alerts residents to potential fire hazards and ensures building safety"
+    ],
+    "answer": "D",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "13",
+    "Audio": "subway_korea.wav",
+    "Question": "This audio of a signal or landmark is most commonly heard in which country?",
+    "Options": [
+      "A. Korea",
+      "B. New Zealand",
+      "C. Canada",
+      "D. South Africa"
+    ],
+    "answer": "A",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "14",
+    "Audio": "subway_korea.wav",
+    "Question": "The distinctive sound in this audio of a signal or landmark is characteristic of which place?",
+    "Options": [
+      "A. Beijing",
+      "B. Seoul",
+      "C. Tokyo",
+      "D. Sydney"
+    ],
+    "answer": "B",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "15",
+    "Audio": "subway_korea.wav",
+    "Question": "The audio of a signal or landmark heard in this recording is typically used to signal what?",
+    "Options": [
+      "A. It alerts citizens to emergencies such as fires or accidents.",
+      "B. It functions as a cultural symbol, reflecting the country's public transport system.",
+      "C. It guides commuters by announcing upcoming stations and transfer points",
+      "D. It serves as background music in local shopping malls."
+    ],
+    "answer": "C",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "16",
+    "Audio": "Takadanobaba_japan.wav",
+    "Question": "This audio of a signal or landmark is most commonly heard in which country?",
+    "Options": [
+      "A. New Zealand",
+      "B. Canada",
+      "C. South Africa",
+      "D. Japan"
+    ],
+    "answer": "D",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "17",
+    "Audio": "Takadanobaba_japan.wav",
+    "Question": "The distinctive sound in this audio of a signal or landmark is characteristic of which place?",
+    "Options": [
+      "A. Tokyo",
+      "B. Beijing",
+      "C. Sydney",
+      "D. Australia"
+    ],
+    "answer": "A",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "18",
+    "Audio": "Takadanobaba_japan.wav",
+    "Question": "How does this audio of a signal or landmark, which comes from Japan, contribute to everyday life in the local community?",
+    "Options": [
+      "A. It serves as background music in nearby shops and restaurants.",
+      "B. It guides commuters by announcing upcoming stations and transfer points",
+      "C. It provides entertainment for tourists visiting the area.",
+      "D. It creates a recognizable brand identity that customers easily remember"
+    ],
+    "answer": "B",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "19",
+    "Audio": "高田马场_japan.wav",
+    "Question": "This audio of a signal or landmark is most commonly heard in which country?",
+    "Options": [
+      "A. New Zealand",
+      "B. Canada",
+      "C. Japan",
+      "D. South Africa"
+    ],
+    "answer": "C",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "20",
+    "Audio": "高田马场_japan.wav",
+    "Question": "This audio of a signal or landmark is closely tied to the cultural identity of which city?",
+    "Options": [
+      "A. Berlin",
+      "B. New York",
+      "C. Paris",
+      "D. Tokyo"
+    ],
+    "answer": "D",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "21",
+    "Audio": "高田马场_japan.wav",
+    "Question": "How is this audio of a signal or landmark, which was recorded in Japan, used within the local community?",
+    "Options": [
+      "A. It guides commuters by announcing upcoming stations and transfer points",
+      "B. It warns residents about approaching natural disasters.",
+      "C. It functions as a cultural symbol, reflecting the country's public transport system.",
+      "D. It serves as background music in local shopping malls."
+    ],
+    "answer": "A",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "22",
+    "Audio": "bigcamera_japan.wav",
+    "Question": "This audio of a signal or landmark is most strongly associated with which country?",
+    "Options": [
+      "A. France",
+      "B. Japan",
+      "C. Germany",
+      "D. USA"
+    ],
+    "answer": "B",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "23",
+    "Audio": "bigcamera_japan.wav",
+    "Question": "Which continent is this audio of a signal or landmark most likely to be heard in?",
+    "Options": [
+      "A. Europe",
+      "B. North America",
+      "C. Asia",
+      "D. South America"
+    ],
+    "answer": "C",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "24",
+    "Audio": "bigcamera_japan.wav",
+    "Question": "How does this audio of a signal or landmark, which comes from Japan, contribute to everyday life in the local community?",
+    "Options": [
+      "A. It serves as background music in nearby shops and restaurants.",
+      "B. It provides entertainment for tourists visiting the area.",
+      "C. It creates a recognizable brand identity that customers easily remember",
+      "D. It provides audio feedback for photographers during photo capture"
+    ],
+    "answer": "D",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "25",
+    "Audio": "麻将_china.wav",
+    "Question": "This audio of a signal or landmark reflects the culture of which nation?",
+    "Options": [
+      "A. China",
+      "B. United Kingdom",
+      "C. Germany",
+      "D. Japan"
+    ],
+    "answer": "A",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "26",
+    "Audio": "麻将_china.wav",
+    "Question": "This audioof a signal or landmark represents the distinctive soundscape of which region?",
+    "Options": [
+      "A. Europe",
+      "B. Asia",
+      "C. America",
+      "D. Africa"
+    ],
+    "answer": "B",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "27",
+    "Audio": "麻将_china.wav",
+    "Question": "What role does this audio of a signal or landmark, which appeared in China, play in the local area?",
+    "Options": [
+      "A. It warns residents about approaching natural disasters.",
+      "B. It functions as a cultural symbol, reflecting the country's public transport system.",
+      "C. It serves as a traditional form of entertainment enjoyed by families and friends",
+      "D. It serves as background music in local shopping malls."
+    ],
+    "answer": "C",
+    "audio_type": "EverydaySignal",
+    "question_type": "MCQ"
+  }
+]

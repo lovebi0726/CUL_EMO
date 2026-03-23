@@ -1,0 +1,338 @@
+[
+  {
+    "Question": "When hearing this audio of greetings, you are probably in UK.",
+    "answer": "False",
+    "question_id": "161",
+    "Audio": "Goobye_Italy.WAV",
+    "category": "Greetings",
+    "country": "Italy"
+  },
+  {
+    "Question": "People usually hear this audio when they are in Irish cultural ceremonies.",
+    "answer": "False",
+    "question_id": "162",
+    "Audio": "Goobye_Italy.WAV",
+    "category": "Greetings",
+    "situation": "Irish cultural ceremonies"
+  },
+  {
+    "Question": "This audio of greetings is commonly associated with Turkey.",
+    "answer": "False",
+    "question_id": "163",
+    "Audio": "Goodbye _Spain.WAV",
+    "category": "Greetings",
+    "country": "Spain"
+  },
+  {
+    "Question": "People usually hear this audio when they are in Portuguese social gatherings.",
+    "answer": "False",
+    "question_id": "164",
+    "Audio": "Goodbye _Spain.WAV",
+    "category": "Greetings",
+    "situation": "Portuguese social gatherings"
+  },
+  {
+    "Question": "When hearing this audio of greetings, you are probably in Japan.",
+    "answer": "False",
+    "question_id": "165",
+    "Audio": "Goodbye_France.WAV",
+    "category": "Greetings",
+    "country": "France"
+  },
+  {
+    "Question": "You would typically hear this in Saudi cultural ceremonies.",
+    "answer": "False",
+    "question_id": "166",
+    "Audio": "Goodbye_France.WAV",
+    "category": "Greetings",
+    "situation": "Saudi cultural ceremonies"
+  },
+  {
+    "Question": "This audio of greetings is commonly associated with Sweden.",
+    "answer": "False",
+    "question_id": "167",
+    "Audio": "Goodbye_Germany.WAV",
+    "category": "Greetings",
+    "country": "Germany"
+  },
+  {
+    "Question": "You would typically hear this in German social gatherings.",
+    "answer": "True",
+    "question_id": "168",
+    "Audio": "Goodbye_Germany.WAV",
+    "category": "Greetings",
+    "situation": "German social gatherings"
+  },
+  {
+    "Question": "This audio of greetings is culturally significant in Japan.",
+    "answer": "True",
+    "question_id": "169",
+    "Audio": "Goodbye_Japan.WAV",
+    "category": "Greetings",
+    "country": "Japan"
+  },
+  {
+    "Question": "People usually hear this audio when they are in Japanese cultural ceremonies.",
+    "answer": "True",
+    "question_id": "170",
+    "Audio": "Goodbye_Japan.WAV",
+    "category": "Greetings",
+    "situation": "Japanese cultural ceremonies"
+  },
+  {
+    "Question": "This audio of greetings represents a sound from Afghanistan.",
+    "answer": "False",
+    "question_id": "171",
+    "Audio": "Goodbye_Korea.WAV",
+    "category": "Greetings",
+    "country": "South Korea"
+  },
+  {
+    "Question": "You would typically hear this in Korean daily dialogue.",
+    "answer": "True",
+    "question_id": "172",
+    "Audio": "Goodbye_Korea.WAV",
+    "category": "Greetings",
+    "situation": "Korean daily dialogue"
+  },
+  {
+    "Question": "This audio of greetings is commonly associated with Belgium.",
+    "answer": "False",
+    "question_id": "173",
+    "Audio": "Goodbye_Russia.WAV",
+    "category": "Greetings",
+    "country": "Russia"
+  },
+  {
+    "Question": "You would typically hear this in Portuguese cultural ceremonies.",
+    "answer": "False",
+    "question_id": "174",
+    "Audio": "Goodbye_Russia.WAV",
+    "category": "Greetings",
+    "situation": "Portuguese cultural ceremonies"
+  },
+  {
+    "Question": "This audio of greetings is culturally significant in Saudi Arabia.",
+    "answer": "True",
+    "question_id": "175",
+    "Audio": "Hello_Arabic.wav",
+    "category": "Greetings",
+    "country": "Saudi Arabia"
+  },
+  {
+    "Question": "You would typically hear this in Indian daily dialogue.",
+    "answer": "False",
+    "question_id": "176",
+    "Audio": "Hello_Arabic.wav",
+    "category": "Greetings",
+    "situation": "Indian daily dialogue"
+  },
+  {
+    "Question": "This audio of greetings is commonly associated with France.",
+    "answer": "False",
+    "question_id": "177",
+    "Audio": "Hello_CHN.wav",
+    "category": "Greetings",
+    "country": "China"
+  },
+  {
+    "Question": "This sound is most likely to be heard in Chinese social gatherings.",
+    "answer": "True",
+    "question_id": "178",
+    "Audio": "Hello_CHN.wav",
+    "category": "Greetings",
+    "situation": "Chinese social gatherings"
+  },
+  {
+    "Question": "This audio of greetings represents a sound from India.",
+    "answer": "False",
+    "question_id": "179",
+    "Audio": "Hello_Denmark.wav",
+    "category": "Greetings",
+    "country": "Denmark"
+  },
+  {
+    "Question": "You would typically hear this in Danish cultural ceremonies.",
+    "answer": "True",
+    "question_id": "180",
+    "Audio": "Hello_Denmark.wav",
+    "category": "Greetings",
+    "situation": "Danish cultural ceremonies"
+  },
+  {
+    "Question": "When hearing this audio of greetings, you are probably in France.",
+    "answer": "True",
+    "question_id": "181",
+    "Audio": "Hello_France.wav",
+    "category": "Greetings",
+    "country": "France"
+  },
+  {
+    "Question": "This sound is most likely to be heard in Indian daily dialogue.",
+    "answer": "False",
+    "question_id": "182",
+    "Audio": "Hello_France.wav",
+    "category": "Greetings",
+    "situation": "Indian daily dialogue"
+  },
+  {
+    "Question": "This audio of greetings represents a sound from China.",
+    "answer": "False",
+    "question_id": "183",
+    "Audio": "Hello_Germany.wav",
+    "category": "Greetings",
+    "country": "Germany"
+  },
+  {
+    "Question": "You would typically hear this in German daily dialogue.",
+    "answer": "True",
+    "question_id": "184",
+    "Audio": "Hello_Germany.wav",
+    "category": "Greetings",
+    "situation": "German daily dialogue"
+  },
+  {
+    "Question": "This audio of greetings represents a sound from Saudi Arabia.",
+    "answer": "False",
+    "question_id": "185",
+    "Audio": "Hello_India.wav",
+    "category": "Greetings",
+    "country": "India"
+  },
+  {
+    "Question": "This sound is most likely to be heard in Indian daily dialogue.",
+    "answer": "True",
+    "question_id": "186",
+    "Audio": "Hello_India.wav",
+    "category": "Greetings",
+    "situation": "Indian daily dialogue"
+  },
+  {
+    "Question": "This audio of greetings represents a sound from Turkey.",
+    "answer": "False",
+    "question_id": "187",
+    "Audio": "Hello_Italy.wav",
+    "category": "Greetings",
+    "country": "Italy"
+  },
+  {
+    "Question": "People usually hear this audio when they are in Italian social gatherings.",
+    "answer": "True",
+    "question_id": "188",
+    "Audio": "Hello_Italy.wav",
+    "category": "Greetings",
+    "situation": "Italian social gatherings"
+  },
+  {
+    "Question": "When hearing this audio of greetings, you are probably in Norway.",
+    "answer": "False",
+    "question_id": "189",
+    "Audio": "Hello_Japan.wav",
+    "category": "Greetings",
+    "country": "Japan"
+  },
+  {
+    "Question": "People usually hear this audio when they are in German cultural ceremonies.",
+    "answer": "False",
+    "question_id": "190",
+    "Audio": "Hello_Japan.wav",
+    "category": "Greetings",
+    "situation": "German cultural ceremonies"
+  },
+  {
+    "Question": "When hearing this audio of greetings, you are probably in Argentina.",
+    "answer": "False",
+    "question_id": "191",
+    "Audio": "Hello_Korea.wav",
+    "category": "Greetings",
+    "country": "South Korea"
+  },
+  {
+    "Question": "You would typically hear this in Singaporean daily dialogue.",
+    "answer": "False",
+    "question_id": "192",
+    "Audio": "Hello_Korea.wav",
+    "category": "Greetings",
+    "situation": "Singaporean daily dialogue"
+  },
+  {
+    "Question": "When hearing this audio of greetings, you are probably in Norway.",
+    "answer": "True",
+    "question_id": "193",
+    "Audio": "Hello_Norway.wav",
+    "category": "Greetings",
+    "country": "Norway"
+  },
+  {
+    "Question": "This sound is most likely to be heard in Korean social gatherings.",
+    "answer": "False",
+    "question_id": "194",
+    "Audio": "Hello_Norway.wav",
+    "category": "Greetings",
+    "situation": "Korean social gatherings"
+  },
+  {
+    "Question": "This audio of greetings represents a sound from South Africa.",
+    "answer": "False",
+    "question_id": "195",
+    "Audio": "Hello_Potugal.wav",
+    "category": "Greetings",
+    "country": "Potugal"
+  },
+  {
+    "Question": "This sound is most likely to be heard in Potugal daily dialogue.",
+    "answer": "True",
+    "question_id": "196",
+    "Audio": "Hello_Potugal.wav",
+    "category": "Greetings",
+    "situation": "Potugal daily dialogue"
+  },
+  {
+    "Question": "This audio of greetings is commonly associated with Argentina.",
+    "answer": "False",
+    "question_id": "197",
+    "Audio": "Hello_Russia.wav",
+    "category": "Greetings",
+    "country": "Russia"
+  },
+  {
+    "Question": "This sound is most likely to be heard in British cultural ceremonies.",
+    "answer": "False",
+    "question_id": "198",
+    "Audio": "Hello_Russia.wav",
+    "category": "Greetings",
+    "situation": "British cultural ceremonies"
+  },
+  {
+    "Question": "This audio of greetings represents a sound from Spn.",
+    "answer": "True",
+    "question_id": "199",
+    "Audio": "Hello_Spn.wav",
+    "category": "Greetings",
+    "country": "Spn"
+  },
+  {
+    "Question": "This sound is most likely to be heard in Singaporean daily dialogue.",
+    "answer": "False",
+    "question_id": "200",
+    "Audio": "Hello_Spn.wav",
+    "category": "Greetings",
+    "situation": "Singaporean daily dialogue"
+  },
+  {
+    "Question": "This audio of greetings is culturally significant in Thailand.",
+    "answer": "True",
+    "question_id": "201",
+    "Audio": "Hello_Thailand.wav",
+    "category": "Greetings",
+    "country": "Thailand"
+  },
+  {
+    "Question": "People usually hear this audio when they are in Thailand cultural ceremonies.",
+    "answer": "True",
+    "question_id": "202",
+    "Audio": "Hello_Thailand.wav",
+    "category": "Greetings",
+    "situation": "Thailand cultural ceremonies"
+  }
+]

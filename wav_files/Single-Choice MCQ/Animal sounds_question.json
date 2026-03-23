@@ -1,0 +1,2186 @@
+[
+  {
+    "question_id": "1",
+    "Audio": "cock_Sweden.wav",
+    "Question": "The onomatopoeia for a cock's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Sweden",
+      "B. Spain",
+      "C. Turkey",
+      "D. Vietnam"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "2",
+    "Audio": "cock_Sweden.wav",
+    "Question": "Which language's onomatopoeia for a cock's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Korean",
+      "B. Swedish",
+      "C. Spanish",
+      "D. Turkish"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "3",
+    "Audio": "cock_Sweden.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a cock's sound?",
+    "Options": [
+      "A. Latin American",
+      "B. East Asian",
+      "C. European",
+      "D. American"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "4",
+    "Audio": "cock_USA.wav",
+    "Question": "The onomatopoeia for a cock's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Netherlands",
+      "B. Sweden",
+      "C. Brazil",
+      "D. USA"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "5",
+    "Audio": "cock_USA.wav",
+    "Question": "Which language's onomatopoeia for a cock's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. English",
+      "B. Portuguese",
+      "C. French",
+      "D. Spanish"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "6",
+    "Audio": "cock_USA.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a cock's sound?",
+    "Options": [
+      "A. Middle Eastern",
+      "B. American",
+      "C. South Asian",
+      "D. Southeast Asian"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "7",
+    "Audio": "Duck_CHN.wav",
+    "Question": "The onomatopoeia for a duck's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Italy",
+      "B. Germany",
+      "C. China",
+      "D. Japan"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "8",
+    "Audio": "Duck_CHN.wav",
+    "Question": "Which language's onomatopoeia for a duck's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Spanish",
+      "B. Japanese",
+      "C. Swedish",
+      "D. Chinese"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "9",
+    "Audio": "Duck_CHN.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a duck's sound?",
+    "Options": [
+      "A. East Asian",
+      "B. Middle Eastern",
+      "C. African",
+      "D. Oceania"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "10",
+    "Audio": "Duck_Japan.wav",
+    "Question": "The onomatopoeia for a duck's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. China",
+      "B. Japan",
+      "C. Portugal",
+      "D. USA"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "11",
+    "Audio": "Duck_Japan.wav",
+    "Question": "Which language's onomatopoeia for a duck's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Dutch",
+      "B. French",
+      "C. Japanese",
+      "D. German"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "12",
+    "Audio": "Duck_Japan.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a duck's sound?",
+    "Options": [
+      "A. Oceania",
+      "B. Southeast Asian",
+      "C. Latin American",
+      "D. East Asian"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "13",
+    "Audio": "Duck_Turkey.wav",
+    "Question": "The onomatopoeia for a duck's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Turkey",
+      "B. Germany",
+      "C. Arabic",
+      "D. Vietnam"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "14",
+    "Audio": "Duck_Turkey.wav",
+    "Question": "Which language's onomatopoeia for a duck's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Italian",
+      "B. Turkish",
+      "C. German",
+      "D. Korean"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "15",
+    "Audio": "Duck_Turkey.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a duck's sound?",
+    "Options": [
+      "A. Latin American",
+      "B. Oceania",
+      "C. Middle Eastern",
+      "D. European"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "16",
+    "Audio": "Duck_Arabic.wav",
+    "Question": "The onomatopoeia for a duck's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. France",
+      "B. United Kingdom",
+      "C. Netherlands",
+      "D. Arabic"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "17",
+    "Audio": "Duck_Arabic.wav",
+    "Question": "Which language's onomatopoeia for a duck's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Arabic",
+      "B. Japanese",
+      "C. French",
+      "D. German"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "18",
+    "Audio": "Duck_Arabic.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a duck's sound?",
+    "Options": [
+      "A. African",
+      "B. Middle Eastern",
+      "C. East Asian",
+      "D. European"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "19",
+    "Audio": "Duck_Brazil.wav",
+    "Question": "The onomatopoeia for a duck's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Spain",
+      "B. France",
+      "C. Brazil",
+      "D. United Kingdom"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "20",
+    "Audio": "Duck_Brazil.wav",
+    "Question": "Which language's onomatopoeia for a duck's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. German",
+      "B. Chinese",
+      "C. Vietnamese",
+      "D. Portuguese"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "21",
+    "Audio": "Duck_Brazil.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a duck's sound?",
+    "Options": [
+      "A. Latin American",
+      "B. Southeast Asian",
+      "C. Middle Eastern",
+      "D. European"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "22",
+    "Audio": "Duck_Eng.wav",
+    "Question": "The onomatopoeia for a duck's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Japan",
+      "B. English",
+      "C. Portugal",
+      "D. Vietnam"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "23",
+    "Audio": "Duck_Eng.wav",
+    "Question": "Which language's onomatopoeia for a duck's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Italian",
+      "B. Arabic",
+      "C. English",
+      "D. Korean"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "24",
+    "Audio": "Duck_Eng.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a duck's sound?",
+    "Options": [
+      "A. American",
+      "B. East Asian",
+      "C. South Asian",
+      "D. European"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "25",
+    "Audio": "Duck_Germany.wav",
+    "Question": "The onomatopoeia for a duck's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Germany",
+      "B. Portugal",
+      "C. Spain",
+      "D. Netherlands"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "26",
+    "Audio": "Duck_Germany.wav",
+    "Question": "Which language's onomatopoeia for a duck's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. French",
+      "B. German",
+      "C. Turkish",
+      "D. Korean"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "27",
+    "Audio": "Duck_Germany.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a duck's sound?",
+    "Options": [
+      "A. Latin American",
+      "B. South Asian",
+      "C. European",
+      "D. East Asian"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "28",
+    "Audio": "Duck_Italy.wav",
+    "Question": "The onomatopoeia for a duck's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Spain",
+      "B. China",
+      "C. Netherlands",
+      "D. Italy"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "29",
+    "Audio": "Duck_Italy.wav",
+    "Question": "Which language's onomatopoeia for a duck's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Italian",
+      "B. Japanese",
+      "C. Dutch",
+      "D. Korean"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "30",
+    "Audio": "Duck_Italy.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a duck's sound?",
+    "Options": [
+      "A. American",
+      "B. European",
+      "C. East Asian",
+      "D. Southeast Asian"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "31",
+    "Audio": "Duck_USA.wav",
+    "Question": "The onomatopoeia for a duck's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Sweden",
+      "B. Netherlands",
+      "C. USA",
+      "D. France"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "32",
+    "Audio": "Duck_USA.wav",
+    "Question": "Which language's onomatopoeia for a duck's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. German",
+      "B. Turkish",
+      "C. Spanish",
+      "D. English"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "33",
+    "Audio": "Duck_USA.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a duck's sound?",
+    "Options": [
+      "A. American",
+      "B. Southeast Asian",
+      "C. East Asian",
+      "D. European"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "34",
+    "Audio": "Frog_arabic.wav",
+    "Question": "The onomatopoeia for a frog's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. English",
+      "B. Arabic",
+      "C. Spain",
+      "D. Vietnam"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "35",
+    "Audio": "Frog_arabic.wav",
+    "Question": "Which language's onomatopoeia for a frog's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Chinese",
+      "B. Swedish",
+      "C. Arabic",
+      "D. Vietnamese"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "36",
+    "Audio": "Frog_arabic.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a frog's sound?",
+    "Options": [
+      "A. Southeast Asian",
+      "B. Latin American",
+      "C. European",
+      "D. Middle Eastern"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "37",
+    "Audio": "Frog_Brazil.wav",
+    "Question": "The onomatopoeia for a frog's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Brazil",
+      "B. Italy",
+      "C. Vietnam",
+      "D. Spain"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "38",
+    "Audio": "Frog_Brazil.wav",
+    "Question": "Which language's onomatopoeia for a frog's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. English",
+      "B. Portuguese",
+      "C. Swedish",
+      "D. Spanish"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "39",
+    "Audio": "Frog_Brazil.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a frog's sound?",
+    "Options": [
+      "A. European",
+      "B. Southeast Asian",
+      "C. Latin American",
+      "D. East Asian"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "40",
+    "Audio": "Frog_Germany.wav",
+    "Question": "The onomatopoeia for a frog's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. United Kingdom",
+      "B. Vietnam",
+      "C. Sweden",
+      "D. Germany"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "41",
+    "Audio": "Frog_Germany.wav",
+    "Question": "Which language's onomatopoeia for a frog's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. German",
+      "B. Spanish",
+      "C. French",
+      "D. Portuguese"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "42",
+    "Audio": "Frog_Germany.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a frog's sound?",
+    "Options": [
+      "A. Southeast Asian",
+      "B. European",
+      "C. East Asian",
+      "D. Oceania"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "43",
+    "Audio": "Frog_Italy.wav",
+    "Question": "The onomatopoeia for a frog's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. English",
+      "B. Japan",
+      "C. Italy",
+      "D. Netherlands"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "44",
+    "Audio": "Frog_Italy.wav",
+    "Question": "Which language's onomatopoeia for a frog's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. German",
+      "B. Turkish",
+      "C. Swedish",
+      "D. Italian"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "45",
+    "Audio": "Frog_Italy.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a frog's sound?",
+    "Options": [
+      "A. European",
+      "B. Southeast Asian",
+      "C. African",
+      "D. American"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "46",
+    "Audio": "Frog_Turkey.wav",
+    "Question": "The onomatopoeia for a frog's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Portugal",
+      "B. Turkey",
+      "C. Spain",
+      "D. Brazil"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "47",
+    "Audio": "Frog_Turkey.wav",
+    "Question": "Which language's onomatopoeia for a frog's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Korean",
+      "B. French",
+      "C. Turkish",
+      "D. Spanish"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "48",
+    "Audio": "Frog_Turkey.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a frog's sound?",
+    "Options": [
+      "A. East Asian",
+      "B. Southeast Asian",
+      "C. South Asian",
+      "D. Middle Eastern"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "49",
+    "Audio": "Goat_CHN.wav",
+    "Question": "The onomatopoeia for a goat's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. China",
+      "B. France",
+      "C. English",
+      "D. Germany"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "50",
+    "Audio": "Goat_CHN.wav",
+    "Question": "Which language's onomatopoeia for a goat's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Arabic",
+      "B. Chinese",
+      "C. Turkish",
+      "D. English"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "51",
+    "Audio": "Goat_CHN.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a goat's sound?",
+    "Options": [
+      "A. African",
+      "B. Middle Eastern",
+      "C. East Asian",
+      "D. Latin American"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "52",
+    "Audio": "Goat_Eng.wav",
+    "Question": "The onomatopoeia for a goat's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Germany",
+      "B. Brazil",
+      "C. Turkey",
+      "D. English"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "53",
+    "Audio": "Goat_Eng.wav",
+    "Question": "Which language's onomatopoeia for a goat's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. English",
+      "B. Korean",
+      "C. Vietnamese",
+      "D. Spanish"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "54",
+    "Audio": "Goat_Eng.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a goat's sound?",
+    "Options": [
+      "A. Oceania",
+      "B. European",
+      "C. Southeast Asian",
+      "D. East Asian"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "55",
+    "Audio": "Goat_Japan.wav",
+    "Question": "The onomatopoeia for a goat's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Arabic",
+      "B. USA",
+      "C. Japan",
+      "D. Sweden"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "56",
+    "Audio": "Goat_Japan.wav",
+    "Question": "Which language's onomatopoeia for a goat's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Portuguese",
+      "B. Swedish",
+      "C. English",
+      "D. Japanese"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "57",
+    "Audio": "Goat_Japan.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a goat's sound?",
+    "Options": [
+      "A. East Asian",
+      "B. African",
+      "C. American",
+      "D. Southeast Asian"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "58",
+    "Audio": "Goat_Sweden.wav",
+    "Question": "The onomatopoeia for a goat's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Spain",
+      "B. Sweden",
+      "C. Turkey",
+      "D. USA"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "59",
+    "Audio": "Goat_Sweden.wav",
+    "Question": "Which language's onomatopoeia for a goat's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Korean",
+      "B. Portuguese",
+      "C. Swedish",
+      "D. English"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "60",
+    "Audio": "Goat_Sweden.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a goat's sound?",
+    "Options": [
+      "A. American",
+      "B. South Asian",
+      "C. Middle Eastern",
+      "D. European"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "61",
+    "Audio": "Mouse_CHN.wav",
+    "Question": "The onomatopoeia for a mouse's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. China",
+      "B. Vietnam",
+      "C. Spain",
+      "D. Japan"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "62",
+    "Audio": "Mouse_CHN.wav",
+    "Question": "Which language's onomatopoeia for a mouse's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Korean",
+      "B. Chinese",
+      "C. Japanese",
+      "D. Spanish"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "63",
+    "Audio": "Mouse_CHN.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a mouse's sound?",
+    "Options": [
+      "A. Oceania",
+      "B. Middle Eastern",
+      "C. East Asian",
+      "D. European"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "64",
+    "Audio": "Mouse_Eng.wav",
+    "Question": "The onomatopoeia for a mouse's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Portugal",
+      "B. Japan",
+      "C. Brazil",
+      "D. English"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "65",
+    "Audio": "Mouse_Eng.wav",
+    "Question": "Which language's onomatopoeia for a mouse's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. English",
+      "B. Japanese",
+      "C. Portuguese",
+      "D. Vietnamese"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "66",
+    "Audio": "Mouse_Eng.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a mouse's sound?",
+    "Options": [
+      "A. East Asian",
+      "B. European",
+      "C. Middle Eastern",
+      "D. African"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "67",
+    "Audio": "Mouse_Japan.wav",
+    "Question": "The onomatopoeia for a mouse's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Arabic",
+      "B. France",
+      "C. Japan",
+      "D. Netherlands"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "68",
+    "Audio": "Mouse_Japan.wav",
+    "Question": "Which language's onomatopoeia for a mouse's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Turkish",
+      "B. Dutch",
+      "C. French",
+      "D. Japanese"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "69",
+    "Audio": "Mouse_Japan.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a mouse's sound?",
+    "Options": [
+      "A. East Asian",
+      "B. European",
+      "C. Southeast Asian",
+      "D. Middle Eastern"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "70",
+    "Audio": "Pig_CHN.wav",
+    "Question": "The onomatopoeia for a pig's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Sweden",
+      "B. China",
+      "C. Brazil",
+      "D. Netherlands"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "71",
+    "Audio": "Pig_CHN.wav",
+    "Question": "Which language's onomatopoeia for a pig's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Dutch",
+      "B. Italian",
+      "C. Chinese",
+      "D. Vietnamese"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "72",
+    "Audio": "Pig_CHN.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a pig's sound?",
+    "Options": [
+      "A. Southeast Asian",
+      "B. African",
+      "C. Latin American",
+      "D. East Asian"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "73",
+    "Audio": "Pig_Eng.wav",
+    "Question": "The onomatopoeia for a pig's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. English",
+      "B. England",
+      "C. Arabic",
+      "D. China"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "74",
+    "Audio": "Pig_Eng.wav",
+    "Question": "Which language's onomatopoeia for a pig's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Japanese",
+      "B. English",
+      "C. German",
+      "D. Spanish"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "75",
+    "Audio": "Pig_Eng.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a pig's sound?",
+    "Options": [
+      "A. Oceania",
+      "B. African",
+      "C. European",
+      "D. Latin American"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "76",
+    "Audio": "Pig_Japan.wav",
+    "Question": "The onomatopoeia for a pig's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. England",
+      "B. Brazil",
+      "C. Sweden",
+      "D. Japan"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "77",
+    "Audio": "Pig_Japan.wav",
+    "Question": "Which language's onomatopoeia for a pig's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Japanese",
+      "B. Portuguese",
+      "C. Spanish",
+      "D. Dutch"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "78",
+    "Audio": "Pig_Japan.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a pig's sound?",
+    "Options": [
+      "A. Middle Eastern",
+      "B. East Asian",
+      "C. Southeast Asian",
+      "D. Latin American"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "79",
+    "Audio": "Pig_Sweden.wav",
+    "Question": "The onomatopoeia for a pig's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. England",
+      "B. China",
+      "C. Sweden",
+      "D. United Kingdom"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "80",
+    "Audio": "Pig_Sweden.wav",
+    "Question": "Which language's onomatopoeia for a pig's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. German",
+      "B. Korean",
+      "C. Portuguese",
+      "D. Swedish"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "81",
+    "Audio": "Pig_Sweden.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a pig's sound?",
+    "Options": [
+      "A. European",
+      "B. Southeast Asian",
+      "C. South Asian",
+      "D. American"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "82",
+    "Audio": "Bee_Germany.wav",
+    "Question": "The onomatopoeia for a bee's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Netherlands",
+      "B. Germany",
+      "C. Vietnam",
+      "D. Turkey"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "83",
+    "Audio": "Bee_Germany.wav",
+    "Question": "Which language's onomatopoeia for a bee's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Swedish",
+      "B. Spanish",
+      "C. German",
+      "D. Chinese"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "84",
+    "Audio": "Bee_Germany.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a bee's sound?",
+    "Options": [
+      "A. Middle Eastern",
+      "B. Oceania",
+      "C. American",
+      "D. European"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "85",
+    "Audio": "Bee_Arabic.wav",
+    "Question": "The onomatopoeia for a bee's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Arabic",
+      "B. Spain",
+      "C. English",
+      "D. England"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "86",
+    "Audio": "Bee_Arabic.wav",
+    "Question": "Which language's onomatopoeia for a bee's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Italian",
+      "B. Arabic",
+      "C. Spanish",
+      "D. Turkish"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "87",
+    "Audio": "Bee_Arabic.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a bee's sound?",
+    "Options": [
+      "A. Oceania",
+      "B. East Asian",
+      "C. Middle Eastern",
+      "D. European"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "88",
+    "Audio": "Bee_Brazil.wav",
+    "Question": "The onomatopoeia for a bee's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Netherlands",
+      "B. Spain",
+      "C. English",
+      "D. Brazil"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "89",
+    "Audio": "Bee_Brazil.wav",
+    "Question": "Which language's onomatopoeia for a bee's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Portuguese",
+      "B. Spanish",
+      "C. Arabic",
+      "D. Chinese"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "90",
+    "Audio": "Bee_Brazil.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a bee's sound?",
+    "Options": [
+      "A. Middle Eastern",
+      "B. Latin American",
+      "C. South Asian",
+      "D. European"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "91",
+    "Audio": "Bee_Italy.wav",
+    "Question": "The onomatopoeia for a bee's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Portugal",
+      "B. France",
+      "C. Italy",
+      "D. Japan"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "92",
+    "Audio": "Bee_Italy.wav",
+    "Question": "Which language's onomatopoeia for a bee's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Vietnamese",
+      "B. Portuguese",
+      "C. German",
+      "D. Italian"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "93",
+    "Audio": "Bee_Italy.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a bee's sound?",
+    "Options": [
+      "A. European",
+      "B. South Asian",
+      "C. East Asian",
+      "D. African"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "94",
+    "Audio": "Bee_Turkey.wav",
+    "Question": "The onomatopoeia for a bee's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Vietnam",
+      "B. Turkey",
+      "C. English",
+      "D. China"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "95",
+    "Audio": "Bee_Turkey.wav",
+    "Question": "Which language's onomatopoeia for a bee's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Japanese",
+      "B. Dutch",
+      "C. Turkish",
+      "D. French"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "96",
+    "Audio": "Bee_Turkey.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a bee's sound?",
+    "Options": [
+      "A. Oceania",
+      "B. East Asian",
+      "C. South Asian",
+      "D. Middle Eastern"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "97",
+    "Audio": "Bee_USA.wav",
+    "Question": "The onomatopoeia for a bee's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. USA",
+      "B. English",
+      "C. United Kingdom",
+      "D. Netherlands"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "98",
+    "Audio": "Bee_USA.wav",
+    "Question": "Which language's onomatopoeia for a bee's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. French",
+      "B. English",
+      "C. German",
+      "D. Japanese"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "99",
+    "Audio": "Bee_USA.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a bee's sound?",
+    "Options": [
+      "A. South Asian",
+      "B. Southeast Asian",
+      "C. American",
+      "D. European"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "100",
+    "Audio": "Bird_ChN.wav",
+    "Question": "The onomatopoeia for a bird's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. USA",
+      "B. Spain",
+      "C. Brazil",
+      "D. China"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "101",
+    "Audio": "Bird_ChN.wav",
+    "Question": "Which language's onomatopoeia for a bird's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Chinese",
+      "B. Vietnamese",
+      "C. Arabic",
+      "D. German"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "102",
+    "Audio": "Bird_ChN.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a bird's sound?",
+    "Options": [
+      "A. Middle Eastern",
+      "B. East Asian",
+      "C. African",
+      "D. South Asian"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "103",
+    "Audio": "Bird_Eng.wav",
+    "Question": "The onomatopoeia for a bird's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Vietnam",
+      "B. Turkey",
+      "C. English",
+      "D. Arabic"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "104",
+    "Audio": "Bird_Eng.wav",
+    "Question": "Which language's onomatopoeia for a bird's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. French",
+      "B. German",
+      "C. Korean",
+      "D. English"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "105",
+    "Audio": "Bird_Eng.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a bird's sound?",
+    "Options": [
+      "A. European",
+      "B. Oceania",
+      "C. Middle Eastern",
+      "D. American"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "106",
+    "Audio": "Bird_Japan.wav",
+    "Question": "The onomatopoeia for a bird's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Turkey",
+      "B. Japan",
+      "C. Arabic",
+      "D. Germany"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "107",
+    "Audio": "Bird_Japan.wav",
+    "Question": "Which language's onomatopoeia for a bird's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Korean",
+      "B. Chinese",
+      "C. Japanese",
+      "D. Turkish"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "108",
+    "Audio": "Bird_Japan.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a bird's sound?",
+    "Options": [
+      "A. African",
+      "B. Latin American",
+      "C. South Asian",
+      "D. East Asian"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "109",
+    "Audio": "Bird_Sweden.wav",
+    "Question": "The onomatopoeia for a bird's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Sweden",
+      "B. Vietnam",
+      "C. Arabic",
+      "D. English"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "110",
+    "Audio": "Bird_Sweden.wav",
+    "Question": "Which language's onomatopoeia for a bird's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Vietnamese",
+      "B. Swedish",
+      "C. Chinese",
+      "D. Japanese"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "111",
+    "Audio": "Bird_Sweden.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a bird's sound?",
+    "Options": [
+      "A. South Asian",
+      "B. Southeast Asian",
+      "C. European",
+      "D. African"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "112",
+    "Audio": "Cat_Japan.wav",
+    "Question": "The onomatopoeia for a cat's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. France",
+      "B. Portugal",
+      "C. Italy",
+      "D. Japan"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "113",
+    "Audio": "Cat_Japan.wav",
+    "Question": "Which language's onomatopoeia for a cat's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Japanese",
+      "B. French",
+      "C. Turkish",
+      "D. Chinese"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "114",
+    "Audio": "Cat_Japan.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a cat's sound?",
+    "Options": [
+      "A. Middle Eastern",
+      "B. East Asian",
+      "C. African",
+      "D. Oceania"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "115",
+    "Audio": "Cat_Arabic.wav",
+    "Question": "The onomatopoeia for a cat's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. France",
+      "B. Spain",
+      "C. Arabic",
+      "D. Turkey"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "116",
+    "Audio": "Cat_Arabic.wav",
+    "Question": "Which language's onomatopoeia for a cat's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Dutch",
+      "B. French",
+      "C. English",
+      "D. Arabic"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "117",
+    "Audio": "Cat_Arabic.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a cat's sound?",
+    "Options": [
+      "A. Middle Eastern",
+      "B. African",
+      "C. European",
+      "D. Latin American"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "118",
+    "Audio": "Cat_Brazil.wav",
+    "Question": "The onomatopoeia for a cat's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. France",
+      "B. Brazil",
+      "C. Japan",
+      "D. Netherlands"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "119",
+    "Audio": "Cat_Brazil.wav",
+    "Question": "Which language's onomatopoeia for a cat's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Turkish",
+      "B. Italian",
+      "C. Portuguese",
+      "D. Vietnamese"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "120",
+    "Audio": "Cat_Brazil.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a cat's sound?",
+    "Options": [
+      "A. East Asian",
+      "B. Oceania",
+      "C. South Asian",
+      "D. Latin American"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "121",
+    "Audio": "Cat_CHN.wav",
+    "Question": "The onomatopoeia for a cat's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. China",
+      "B. Japan",
+      "C. Portugal",
+      "D. Turkey"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "122",
+    "Audio": "Cat_CHN.wav",
+    "Question": "Which language's onomatopoeia for a cat's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. French",
+      "B. Chinese",
+      "C. Italian",
+      "D. Portuguese"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "123",
+    "Audio": "Cat_CHN.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a cat's sound?",
+    "Options": [
+      "A. Middle Eastern",
+      "B. Latin American",
+      "C. East Asian",
+      "D. South Asian"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "124",
+    "Audio": "Cat_Eng.wav",
+    "Question": "The onomatopoeia for a cat's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. France",
+      "B. Italy",
+      "C. Netherlands",
+      "D. English"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "125",
+    "Audio": "Cat_Eng.wav",
+    "Question": "Which language's onomatopoeia for a cat's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. English",
+      "B. German",
+      "C. Italian",
+      "D. Chinese"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "126",
+    "Audio": "Cat_Eng.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a cat's sound?",
+    "Options": [
+      "A. Southeast Asian",
+      "B. European",
+      "C. Oceania",
+      "D. South Asian"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "127",
+    "Audio": "Cat_Germany.wav",
+    "Question": "The onomatopoeia for a cat's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Netherlands",
+      "B. France",
+      "C. Germany",
+      "D. Sweden"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "128",
+    "Audio": "Cat_Germany.wav",
+    "Question": "Which language's onomatopoeia for a cat's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Arabic",
+      "B. Turkish",
+      "C. Korean",
+      "D. German"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "129",
+    "Audio": "Cat_Germany.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a cat's sound?",
+    "Options": [
+      "A. European",
+      "B. American",
+      "C. Oceania",
+      "D. African"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "130",
+    "Audio": "Cat_USA.wav",
+    "Question": "The onomatopoeia for a cat's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. England",
+      "B. USA",
+      "C. Turkey",
+      "D. Japan"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "131",
+    "Audio": "Cat_USA.wav",
+    "Question": "Which language's onomatopoeia for a cat's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. German",
+      "B. Japanese",
+      "C. English",
+      "D. Korean"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "132",
+    "Audio": "Cat_USA.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a cat's sound?",
+    "Options": [
+      "A. Southeast Asian",
+      "B. East Asian",
+      "C. Middle Eastern",
+      "D. American"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "133",
+    "Audio": "Cow_CHN.wav",
+    "Question": "The onomatopoeia for a cow's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. China",
+      "B. English",
+      "C. United Kingdom",
+      "D. Turkey"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "134",
+    "Audio": "Cow_CHN.wav",
+    "Question": "Which language's onomatopoeia for a cow's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Spanish",
+      "B. Chinese",
+      "C. Japanese",
+      "D. Swedish"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "135",
+    "Audio": "Cow_CHN.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a cow's sound?",
+    "Options": [
+      "A. Latin American",
+      "B. Middle Eastern",
+      "C. East Asian",
+      "D. European"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "136",
+    "Audio": "Cow_Eng.wav",
+    "Question": "The onomatopoeia for a cow's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Arabic",
+      "B. Japan",
+      "C. Netherlands",
+      "D. English"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "137",
+    "Audio": "Cow_Eng.wav",
+    "Question": "Which language's onomatopoeia for a cow's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. English",
+      "B. Italian",
+      "C. Vietnamese",
+      "D. Chinese"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "138",
+    "Audio": "Cow_Eng.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a cow's sound?",
+    "Options": [
+      "A. Southeast Asian",
+      "B. European",
+      "C. South Asian",
+      "D. East Asian"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "139",
+    "Audio": "Cow_Japan.wav",
+    "Question": "The onomatopoeia for a cow's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. USA",
+      "B. Spain",
+      "C. Japan",
+      "D. China"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "140",
+    "Audio": "Cow_Japan.wav",
+    "Question": "Which language's onomatopoeia for a cow's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. English",
+      "B. Portuguese",
+      "C. Swedish",
+      "D. Japanese"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "141",
+    "Audio": "Cow_Japan.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a cow's sound?",
+    "Options": [
+      "A. East Asian",
+      "B. Middle Eastern",
+      "C. Southeast Asian",
+      "D. African"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "142",
+    "Audio": "Cow_Sweden.wav",
+    "Question": "The onomatopoeia for a cow's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Germany",
+      "B. Sweden",
+      "C. Portugal",
+      "D. United Kingdom"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "143",
+    "Audio": "Cow_Sweden.wav",
+    "Question": "Which language's onomatopoeia for a cow's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Chinese",
+      "B. Arabic",
+      "C. Swedish",
+      "D. Turkish"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "144",
+    "Audio": "Cow_Sweden.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a cow's sound?",
+    "Options": [
+      "A. Southeast Asian",
+      "B. Oceania",
+      "C. American",
+      "D. European"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "145",
+    "Audio": "Dog_CHN.wav",
+    "Question": "The onomatopoeia for a dog's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. China",
+      "B. Japan",
+      "C. Turkey",
+      "D. Vietnam"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "146",
+    "Audio": "Dog_CHN.wav",
+    "Question": "Which language's onomatopoeia for a dog's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Spanish",
+      "B. Chinese",
+      "C. Portuguese",
+      "D. Italian"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "147",
+    "Audio": "Dog_CHN.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a dog's sound?",
+    "Options": [
+      "A. American",
+      "B. Middle Eastern",
+      "C. East Asian",
+      "D. Oceania"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "148",
+    "Audio": "Dog_Eng.wav",
+    "Question": "The onomatopoeia for a dog's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Vietnam",
+      "B. France",
+      "C. Netherlands",
+      "D. English"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "149",
+    "Audio": "Dog_Eng.wav",
+    "Question": "Which language's onomatopoeia for a dog's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. English",
+      "B. Dutch",
+      "C. Korean",
+      "D. Japanese"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "150",
+    "Audio": "Dog_Eng.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a dog's sound?",
+    "Options": [
+      "A. Southeast Asian",
+      "B. European",
+      "C. American",
+      "D. East Asian"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "151",
+    "Audio": "Dog_Japan.wav",
+    "Question": "The onomatopoeia for a dog's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. Sweden",
+      "B. China",
+      "C. Japan",
+      "D. Arabic"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "152",
+    "Audio": "Dog_Japan.wav",
+    "Question": "Which language's onomatopoeia for a dog's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Korean",
+      "B. Turkish",
+      "C. French",
+      "D. Japanese"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "153",
+    "Audio": "Dog_Japan.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a dog's sound?",
+    "Options": [
+      "A. East Asian",
+      "B. South Asian",
+      "C. African",
+      "D. European"
+    ],
+    "answer": "A",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "154",
+    "Audio": "Dog_Sweden.wav",
+    "Question": "The onomatopoeia for a dog's sound in this audio is most commonly used in which country/language?",
+    "Options": [
+      "A. England",
+      "B. Sweden",
+      "C. United Kingdom",
+      "D. Brazil"
+    ],
+    "answer": "B",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "155",
+    "Audio": "Dog_Sweden.wav",
+    "Question": "Which language's onomatopoeia for a dog's sound in this audio does this audio reflect?",
+    "Options": [
+      "A. Vietnamese",
+      "B. Arabic",
+      "C. Swedish",
+      "D. Korean"
+    ],
+    "answer": "C",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "156",
+    "Audio": "Dog_Sweden.wav",
+    "Question": "In which region would you most likely hear this style of onomatopoeia for a dog's sound?",
+    "Options": [
+      "A. American",
+      "B. Southeast Asian",
+      "C. East Asian",
+      "D. European"
+    ],
+    "answer": "D",
+    "audio_type": "AnimalSound",
+    "question_type": "MCQ"
+  }
+]

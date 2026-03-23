@@ -1,0 +1,159 @@
+{
+  "total_files": 21,
+  "total_duration_seconds": 37.23,
+  "total_duration_minutes": 0.62,
+  "average_duration_seconds": 1.77,
+  "average_duration_minutes": 0.03,
+  "min_duration_seconds": 0.99,
+  "max_duration_seconds": 3.25,
+  "min_duration_file": "Hello_Russia.wav",
+  "max_duration_file": "Goodbye_France.WAV",
+  "category_statistics": {
+    "hello_greetings": {
+      "file_count": 14,
+      "total_duration_seconds": 19.33,
+      "total_duration_minutes": 0.32,
+      "average_duration_seconds": 1.38,
+      "average_duration_minutes": 0.02,
+      "min_duration_seconds": 0.99,
+      "max_duration_seconds": 2.22
+    },
+    "goodbye_greetings": {
+      "file_count": 7,
+      "total_duration_seconds": 17.9,
+      "total_duration_minutes": 0.3,
+      "average_duration_seconds": 2.56,
+      "average_duration_minutes": 0.04,
+      "min_duration_seconds": 1.79,
+      "max_duration_seconds": 3.25
+    }
+  },
+  "all_files": [
+    {
+      "file": "Hello_France.wav",
+      "category": "Hello_different language",
+      "duration_seconds": 1.38,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Hello_Spn.wav",
+      "category": "Hello_different language",
+      "duration_seconds": 1.04,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Hello_Norway.wav",
+      "category": "Hello_different language",
+      "duration_seconds": 1.38,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Hello_Potugal.wav",
+      "category": "Hello_different language",
+      "duration_seconds": 1.31,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Hello_Thailand.wav",
+      "category": "Hello_different language",
+      "duration_seconds": 1.31,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Hello_Germany.wav",
+      "category": "Hello_different language",
+      "duration_seconds": 1.15,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Hello_Korea.wav",
+      "category": "Hello_different language",
+      "duration_seconds": 1.51,
+      "duration_minutes": 0.03
+    },
+    {
+      "file": "Hello_CHN.wav",
+      "category": "Hello_different language",
+      "duration_seconds": 1.12,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Hello_Russia.wav",
+      "category": "Hello_different language",
+      "duration_seconds": 0.99,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Hello_Japan.wav",
+      "category": "Hello_different language",
+      "duration_seconds": 1.07,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Hello_Denmark.wav",
+      "category": "Hello_different language",
+      "duration_seconds": 1.51,
+      "duration_minutes": 0.03
+    },
+    {
+      "file": "Hello_India.wav",
+      "category": "Hello_different language",
+      "duration_seconds": 1.72,
+      "duration_minutes": 0.03
+    },
+    {
+      "file": "Hello_Italy.wav",
+      "category": "Hello_different language",
+      "duration_seconds": 1.59,
+      "duration_minutes": 0.03
+    },
+    {
+      "file": "Hello_Arabic.wav",
+      "category": "Hello_different language",
+      "duration_seconds": 2.22,
+      "duration_minutes": 0.04
+    },
+    {
+      "file": "Goodbye_France.WAV",
+      "category": "Goodbye in different language",
+      "duration_seconds": 3.25,
+      "duration_minutes": 0.05
+    },
+    {
+      "file": "Goodbye_Russia.WAV",
+      "category": "Goodbye in different language",
+      "duration_seconds": 1.79,
+      "duration_minutes": 0.03
+    },
+    {
+      "file": "Goodbye_Japan.WAV",
+      "category": "Goodbye in different language",
+      "duration_seconds": 3.23,
+      "duration_minutes": 0.05
+    },
+    {
+      "file": "Goobye_Italy.WAV",
+      "category": "Goodbye in different language",
+      "duration_seconds": 2.46,
+      "duration_minutes": 0.04
+    },
+    {
+      "file": "Goodbye_Germany.WAV",
+      "category": "Goodbye in different language",
+      "duration_seconds": 2.25,
+      "duration_minutes": 0.04
+    },
+    {
+      "file": "Goodbye _Spain.WAV",
+      "category": "Goodbye in different language",
+      "duration_seconds": 2.58,
+      "duration_minutes": 0.04
+    },
+    {
+      "file": "Goodbye_Korea.WAV",
+      "category": "Goodbye in different language",
+      "duration_seconds": 2.35,
+      "duration_minutes": 0.04
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "question_id": "1",
+    "Audio": "cock_Sweden.wav",
+    "Question": "This onomatopoeia for a cock's sound is most commonly used in Japan.",
+    "answer": "False",
+    "category": "Animal sounds in different languages",
+    "country": "Japan"
+  },
+  {
+    "question_id": "2",
+    "Audio": "cock_Sweden.wav",
+    "Question": "You would typically hear this in farms.",
+    "answer": "True",
+    "category": "Animal sounds in different languages",
+    "situation": "farms"
+  }
+]

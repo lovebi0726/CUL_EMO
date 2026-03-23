@@ -1,0 +1,1874 @@
+[
+  {
+    "question_id": "1",
+    "Audio": "Everyday signals/trafficlight_australia.wav",
+    "Question": "Identify the country and usage of this audio of an everyday signal, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Australia",
+      "B. Japan",
+      "C. This audio is used for commercial advertising.",
+      "D. This audio represents a traffic light sound used in road signals."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "2",
+    "Audio": "Everyday signals/麻将_china.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of an everyday signal",
+    "Options": [
+      "A. Australia",
+      "B. China",
+      "C. This audio is commonly heard in Chinese cultural games.",
+      "D. This audio is used for meditation sessions."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "3",
+    "Audio": "Everyday signals/subway_korea.wav",
+    "Question": "Identify the country and usage of this audio of an everyday signal, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Australia",
+      "B. Korea",
+      "C. This audio is used for sports commentary background.",
+      "D. This audio is used for public transport information signals."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "4",
+    "Audio": "Everyday signals/Big Ben_England.wav",
+    "Question": "Identify the country and usage of this audio of an everyday signal, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. England",
+      "B. Japan",
+      "C. This audio is used as lullabies for children.",
+      "D. This audio is used as public time signaling."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "5",
+    "Audio": "Everyday signals/smoke detector_australia.wav",
+    "Question": "Identify the country and usage of this audio of an everyday signal, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Korea",
+      "B. Australia",
+      "C. This audio is used for safety alerts in buildings.",
+      "D. This audio is used as school bell sound."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "6",
+    "Audio": "Everyday signals/Japan_specific/bigcamera_japan.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of an everyday signal",
+    "Options": [
+      "A. Japan",
+      "B. Korea",
+      "C. This audio is used for meditation sessions.",
+      "D. This audio represents the sound of a camera shutter in a store."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "7",
+    "Audio": "Everyday signals/Japan_specific/高田马场_japan.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of an everyday signal",
+    "Options": [
+      "A. Japan",
+      "B. Australia",
+      "C. This audio represents station announcements at train or metro stations.",
+      "D. This audio is used for festival celebrations."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "8",
+    "Audio": "Everyday signals/Japan_specific/Takadanobaba_japan.wav",
+    "Question": "Identify the country and usage of this audio of an everyday signal, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Australia",
+      "B. Japan",
+      "C. This audio represents station announcements at train or metro stations.",
+      "D. This audio is used for meditation sessions."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "9",
+    "Audio": "Everyday signals/Japan_specific/traficlight_japan.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of an everyday signal",
+    "Options": [
+      "A. China",
+      "B. Japan",
+      "C. This audio is used for meditation sessions.",
+      "D. This audio represents routine announcements."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "10",
+    "Audio": "Regional alarms/ambulance/Belgium_ambulance.wav",
+    "Question": "Identify the country and usage of this audio of the siren, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Belgium",
+      "B. USA",
+      "C. This audio is used for farm animal herding.",
+      "D. This audio represents a warning signal."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "11",
+    "Audio": "Regional alarms/ambulance/Netherlands_ambulance.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of the siren",
+    "Options": [
+      "A. Korea",
+      "B. Netherlands",
+      "C. This audio represents a warning signal.",
+      "D. This audio is used for street market calls."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "12",
+    "Audio": "Regional alarms/ambulance/Japan_ambulance.wav",
+    "Question": "Identify the country and usage of this audio of the siren, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Japan",
+      "B. Netherlands",
+      "C. This audio is used as school bell sound.",
+      "D. This audio represents a safety alert system."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "13",
+    "Audio": "Regional alarms/ambulance/Korea_ambulance.wav",
+    "Question": "Identify the country and usage of this audio of the siren, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Korea",
+      "B. Japan",
+      "C. This audio is used as school bell sound.",
+      "D. This audio represents a warning signal."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "14",
+    "Audio": "Regional alarms/ambulance/USA_ambulance.wav",
+    "Question": "Identify the country and usage of this audio of the siren, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Belgium",
+      "B. USA",
+      "C. This audio is used for sports commentary background.",
+      "D. This audio represents an emergency vehicle siren."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "15",
+    "Audio": "Regional alarms/police/Turkey_police.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of the siren",
+    "Options": [
+      "A. Turkey",
+      "B. Saudi Arabia",
+      "C. This audio is used for festival celebrations.",
+      "D. This audio represents a law enforcement alert."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "16",
+    "Audio": "Regional alarms/police/France_police.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of the siren",
+    "Options": [
+      "A. France",
+      "B. Saudi Arabia",
+      "C. This audio represents a public safety signal.",
+      "D. This audio is used for farm animal herding."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "17",
+    "Audio": "Regional alarms/police/Brazil_police.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of the siren",
+    "Options": [
+      "A. Brazil",
+      "B. France",
+      "C. This audio is used for commercial advertising.",
+      "D. This audio represents a public safety signal."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "18",
+    "Audio": "Regional alarms/police/Spain_police.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of the siren",
+    "Options": [
+      "A. UK",
+      "B. Spain",
+      "C. This audio represents a public safety signal.",
+      "D. This audio is used for sports commentary background."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "19",
+    "Audio": "Regional alarms/police/Russia_police.wav",
+    "Question": "Identify the country and usage of this audio of the siren, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Argentina",
+      "B. Russia",
+      "C. This audio is used for meditation sessions.",
+      "D. This audio represents a law enforcement alert."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "20",
+    "Audio": "Regional alarms/police/UK_police.wav",
+    "Question": "Identify the country and usage of this audio of the siren, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. UK",
+      "B. USA",
+      "C. This audio is used for sports commentary background.",
+      "D. This audio represents a public safety signal."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "21",
+    "Audio": "Regional alarms/police/Germany_police.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of the siren",
+    "Options": [
+      "A. Germany",
+      "B. Singapore",
+      "C. This audio represents a law enforcement alert.",
+      "D. This audio is used for street market calls."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "22",
+    "Audio": "Regional alarms/police/Italy_police.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of the siren",
+    "Options": [
+      "A. Italy",
+      "B. Germany",
+      "C. This audio is used for street market calls.",
+      "D. This audio represents a police siren."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "23",
+    "Audio": "Regional alarms/police/Saudi Arabia_police.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of the siren",
+    "Options": [
+      "A. Russia",
+      "B. Saudi Arabia",
+      "C. This audio is used for farm animal herding.",
+      "D. This audio represents a public safety signal."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "24",
+    "Audio": "Regional alarms/police/South Africa_police.wav",
+    "Question": "Identify the country and usage of this audio of the siren, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. South Africa",
+      "B. China",
+      "C. This audio is used for farm animal herding.",
+      "D. This audio represents a public safety signal."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "25",
+    "Audio": "Regional alarms/police/US_police.wav",
+    "Question": "Identify the country and usage of this audio of the siren, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. USA",
+      "B. Japan",
+      "C. This audio represents a public safety signal.",
+      "D. This audio is used as school bell sound."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "26",
+    "Audio": "Regional alarms/police/Chn_police.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of the siren",
+    "Options": [
+      "A. Singapore",
+      "B. China",
+      "C. This audio is used for farm animal herding.",
+      "D. This audio represents a police siren."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "27",
+    "Audio": "Regional alarms/police/Japan_police.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of the siren",
+    "Options": [
+      "A. Japan",
+      "B. Germany",
+      "C. This audio is used for meditation sessions.",
+      "D. This audio represents a law enforcement alert."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "28",
+    "Audio": "Regional alarms/police/Singapore_police.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of the siren",
+    "Options": [
+      "A. Singapore",
+      "B. China",
+      "C. This audio is used as school bell sound.",
+      "D. This audio represents a public safety signal."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "29",
+    "Audio": "Regional alarms/police/India_police.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of the siren",
+    "Options": [
+      "A. Netherlands",
+      "B. India",
+      "C. This audio is used for meditation sessions.",
+      "D. This audio represents a law enforcement alert."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "30",
+    "Audio": "Regional alarms/police/Netherlands_police.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of the siren",
+    "Options": [
+      "A. Netherlands",
+      "B. France",
+      "C. This audio is used for festival celebrations.",
+      "D. This audio represents a public safety signal."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "31",
+    "Audio": "Regional alarms/police/Arg_police.wav",
+    "Question": "Identify the country and usage of this audio of the siren, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Argentina",
+      "B. France",
+      "C. This audio represents a law enforcement alert.",
+      "D. This audio is used as school bell sound."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "32",
+    "Audio": "Regional alarms/firefighting/USA_firefighting.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of the siren",
+    "Options": [
+      "A. Germany",
+      "B. USA",
+      "C. This audio represents a fire rescue signal.",
+      "D. This audio is used for sports commentary background."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "33",
+    "Audio": "Regional alarms/firefighting/Japan_firefighting.wav",
+    "Question": "Identify the country and usage of this audio of the siren, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Italy",
+      "B. Japan",
+      "C. This audio is used for commercial advertising.",
+      "D. This audio represents a fire emergency alert."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "34",
+    "Audio": "Regional alarms/firefighting/Eng_firefighting.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of the siren",
+    "Options": [
+      "A. UK",
+      "B. Germany",
+      "C. This audio represents a fire truck siren.",
+      "D. This audio is used for festival celebrations."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "35",
+    "Audio": "Regional alarms/firefighting/Norway_firefighting.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of the siren",
+    "Options": [
+      "A. Norway",
+      "B. UK",
+      "C. This audio is used for farm animal herding.",
+      "D. This audio represents a fire emergency alert."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "36",
+    "Audio": "Regional alarms/firefighting/Germany_firefighting.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of the siren",
+    "Options": [
+      "A. Germany",
+      "B. Norway",
+      "C. This audio is used for street market calls.",
+      "D. This audio represents a fire truck siren."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "37",
+    "Audio": "Regional alarms/firefighting/Italy_firefighting.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of the siren",
+    "Options": [
+      "A. Italy",
+      "B. Japan",
+      "C. This audio represents a fire emergency alert.",
+      "D. This audio is used for commercial advertising."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "38",
+    "Audio": "Ceremonial audio/nationa anthem_Finland.WAV",
+    "Question": "Identify the country and usage of this audio of ceremonial music, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Finland",
+      "B. Germany",
+      "C. This audio is often played to get people's attention.",
+      "D. This audio is used for meditation sessions."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "39",
+    "Audio": "Ceremonial audio/natinal anthem_Norway.WAV",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of ceremonial music",
+    "Options": [
+      "A. Norway",
+      "B. Denmark",
+      "C. This audio is often played to get people's attention.",
+      "D. This audio is used for commercial advertising."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "40",
+    "Audio": "Ceremonial audio/national anthem_Denmark.WAV",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of ceremonial music",
+    "Options": [
+      "A. Japan",
+      "B. Denmark",
+      "C. This audio is used during flag-raising.",
+      "D. This audio is used for meditation sessions."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "41",
+    "Audio": "Ceremonial audio/national anthem_Japan.WAV",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of ceremonial music",
+    "Options": [
+      "A. Japan",
+      "B. India",
+      "C. This audio is used for commercial advertising.",
+      "D. This audio is used during national ceremonies."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "42",
+    "Audio": "Ceremonial audio/national anthem_Korea.WAV",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of ceremonial music",
+    "Options": [
+      "A. Korea",
+      "B. France",
+      "C. This audio is used during national ceremonies.",
+      "D. This audio is used for street market calls."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "43",
+    "Audio": "Ceremonial audio/natinal anthem_German.WAV",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of ceremonial music",
+    "Options": [
+      "A. China",
+      "B. Germany",
+      "C. This audio serves as a signaling sound in public areas.",
+      "D. This audio is used as lullabies for children."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "44",
+    "Audio": "Ceremonial audio/national anthem_India.WAV",
+    "Question": "Identify the country and usage of this audio of ceremonial music, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Japan",
+      "B. India",
+      "C. This audio is used during national ceremonies.",
+      "D. This audio is used for street market calls."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "45",
+    "Audio": "Ceremonial audio/national anthem_Russia.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of ceremonial music",
+    "Options": [
+      "A. India",
+      "B. Russia",
+      "C. This audio is used for commercial advertising.",
+      "D. This audio is used during national ceremonies."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "46",
+    "Audio": "Ceremonial audio/national anthem_USA.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of ceremonial music",
+    "Options": [
+      "A. Germany",
+      "B. USA",
+      "C. This audio is used during flag-raising.",
+      "D. This audio is used for street market calls."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "47",
+    "Audio": "Ceremonial audio/national anthem_UK.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of ceremonial music",
+    "Options": [
+      "A. Japan",
+      "B. UK",
+      "C. This audio is used for sports commentary background.",
+      "D. This audio is used during national ceremonies."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "48",
+    "Audio": "Ceremonial audio/national anthem_France.wav",
+    "Question": "Identify the country and usage of this audio of ceremonial music, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. France",
+      "B. Japan",
+      "C. This audio is used during flag-raising.",
+      "D. This audio is used for commercial advertising."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "49",
+    "Audio": "Ceremonial audio/national anthem_China.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of ceremonial music",
+    "Options": [
+      "A. Korea",
+      "B. China",
+      "C. This audio is used for festival celebrations.",
+      "D. This audio is used during national ceremonies."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "50",
+    "Audio": "AUDIO/Ceremonial audio/Military parade/military parade_USA.WAV",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of ceremonial music",
+    "Options": [
+      "A. France",
+      "B. USA",
+      "C. This audio is used for commercial advertising.",
+      "D. This audio is used in military parades or ceremonial marches."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "51",
+    "Audio": "AUDIO/Ceremonial audio/Military parade/military parade_Russia.WAV",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of ceremonial music",
+    "Options": [
+      "A. Russia",
+      "B. India",
+      "C. This audio is used as lullabies for children.",
+      "D. This audio is played during national military celebrations."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "52",
+    "Audio": "AUDIO/Ceremonial audio/Military parade/military parade_China.WAV",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of ceremonial music",
+    "Options": [
+      "A. China",
+      "B. Russia",
+      "C. This audio is used for commercial advertising.",
+      "D. This audio accompanies ceremonial marches."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "53",
+    "Audio": "AUDIO/Ceremonial audio/Military parade/military parade_Japan.WAV",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of ceremonial music",
+    "Options": [
+      "A. Korea",
+      "B. Japan",
+      "C. This audio is used as school bell sound.",
+      "D. This audio is played during national military celebrations."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "54",
+    "Audio": "AUDIO/Ceremonial audio/Military parade/military parade_India.WAV",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of ceremonial music",
+    "Options": [
+      "A. Korea",
+      "B. India",
+      "C. This audio accompanies ceremonial marches.",
+      "D. This audio is used for street market calls."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "55",
+    "Audio": "AUDIO/Ceremonial audio/Military parade/military parade_France.WAV",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of ceremonial music",
+    "Options": [
+      "A. France",
+      "B. USA",
+      "C. This audio is used as lullabies for children.",
+      "D. This audio accompanies ceremonial marches."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "56",
+    "Audio": "AUDIO/Ceremonial audio/Military parade/military parade_Korea.WAV",
+    "Question": "Identify the country and usage of this audio of ceremonial music, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Korea",
+      "B. USA",
+      "C. This audio accompanies ceremonial marches.",
+      "D. This audio is used for farm animal herding."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "57",
+    "Audio": "Specific_instrument/笙_China.WAV",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of an instrument",
+    "Options": [
+      "A. China",
+      "B. Norway",
+      "C. This audio is commonly heard in public spaces.",
+      "D. This audio is used for farm animal herding."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "58",
+    "Audio": "Specific_instrument/gusli_Russia.WAV",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of an instrument",
+    "Options": [
+      "A. Russia",
+      "B. Scotland",
+      "C. This audio is commonly heard in public spaces.",
+      "D. This audio is used as lullabies for children."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "59",
+    "Audio": "Specific_instrument/Balinese gamelan.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of an instrument",
+    "Options": [
+      "A. Indonesia",
+      "B. Sweden",
+      "C. This audio is used for sports commentary background.",
+      "D. This audio is commonly heard in public spaces."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "60",
+    "Audio": "Specific_instrument/古筝_China.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of an instrument",
+    "Options": [
+      "A. China",
+      "B. Norway",
+      "C. This audio is used as lullabies for children.",
+      "D. This audio is commonly heard in public spaces."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "61",
+    "Audio": "Specific_instrument/琵琶_China.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of an instrument",
+    "Options": [
+      "A. Scotland",
+      "B. China",
+      "C. This audio is used for street market calls.",
+      "D. This audio serves as a signaling sound in public areas."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "62",
+    "Audio": "Specific_instrument/nyckelharpa_Sweden.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of an instrument",
+    "Options": [
+      "A. Ireland",
+      "B. Sweden",
+      "C. This audio is used for meditation sessions.",
+      "D. This audio is associated with daily routines or announcements."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "63",
+    "Audio": "Specific_instrument/Tin whistle_Ireland.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of an instrument",
+    "Options": [
+      "A. Russia",
+      "B. Ireland",
+      "C. This audio is commonly heard in public spaces.",
+      "D. This audio is used as lullabies for children."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "64",
+    "Audio": "Specific_instrument/Irish bagpipes.wav",
+    "Question": "Identify the country and usage of this audio of an instrument, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Italy",
+      "B. Ireland",
+      "C. This audio serves as a signaling sound in public areas.",
+      "D. This audio is used for sports commentary background."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "65",
+    "Audio": "Specific_instrument/Willow flute_Norway.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of an instrument",
+    "Options": [
+      "A. Afghanistan",
+      "B. Norway",
+      "C. This audio is often played to get people's attention.",
+      "D. This audio is used for meditation sessions."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "66",
+    "Audio": "Specific_instrument/古琴_China.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of an instrument",
+    "Options": [
+      "A. Italy",
+      "B. China",
+      "C. This audio is often played to get people's attention.",
+      "D. This audio is used for meditation sessions."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "67",
+    "Audio": "Specific_instrument/Scottish smallpipe.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of an instrument",
+    "Options": [
+      "A. China",
+      "B. Scotland",
+      "C. This audio is used for commercial advertising.",
+      "D. This audio is commonly heard in public spaces."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "68",
+    "Audio": "Specific_instrument/Rubab_Afghanistan.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of an instrument",
+    "Options": [
+      "A. Ireland",
+      "B. Afghanistan",
+      "C. This audio is used for street market calls.",
+      "D. This audio is associated with daily routines or announcements."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "69",
+    "Audio": "Specific_instrument/Kanjira_India.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of an instrument",
+    "Options": [
+      "A. India",
+      "B. Afghanistan",
+      "C. This audio is used for street market calls.",
+      "D. This audio is associated with daily routines or announcements."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "70",
+    "Audio": "Specific_instrument/萧_China.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of an instrument",
+    "Options": [
+      "A. Norway",
+      "B. China",
+      "C. This audio is often played to get people's attention.",
+      "D. This audio is used for meditation sessions."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "71",
+    "Audio": "Specific_instrument/timbrel_Italy.wav",
+    "Question": "Identify the country and usage of this audio of an instrument, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Italy",
+      "B. India",
+      "C. This audio is used for sports commentary background.",
+      "D. This audio serves as a signaling sound in public areas."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "72",
+    "Audio": "Animal sounds in different languages/Animals sound_cat/Cat_Japan.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of onomatopoeias of an animal",
+    "Options": [
+      "A. Japan",
+      "B. Arabic",
+      "C. This audio is used for festival celebrations.",
+      "D. This audio is used for feline communication."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "73",
+    "Audio": "Animal sounds in different languages/Animals sound_cat/Cat_similar/Cat_CHN.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of onomatopoeias of an animal",
+    "Options": [
+      "A. China",
+      "B. Brazil",
+      "C. This audio is used for feline communication.",
+      "D. This audio is used for sports commentary background."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "74",
+    "Audio": "Animal sounds in different languages/Animals sound_cat/Cat_similar/Cat_Arabic.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of onomatopoeias of an animal",
+    "Options": [
+      "A. UK",
+      "B. Arabic",
+      "C. This audio is used as lullabies for children.",
+      "D. This audio represents cat meowing or purring sounds."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "75",
+    "Audio": "Animal sounds in different languages/Animals sound_cat/Cat_similar/Cat_USA.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of onomatopoeias of an animal",
+    "Options": [
+      "A. China",
+      "B. USA",
+      "C. This audio is used for feline communication.",
+      "D. This audio is used for sports commentary background."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "76",
+    "Audio": "Animal sounds in different languages/Animals sound_cat/Cat_similar/Cat_Brazil.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of onomatopoeias of an animal",
+    "Options": [
+      "A. Brazil",
+      "B. UK",
+      "C. This audio is used as school bell sound.",
+      "D. This audio is used for feline communication."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "77",
+    "Audio": "Animal sounds in different languages/Animals sound_cat/Cat_similar/Cat_Eng.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of onomatopoeias of an animal",
+    "Options": [
+      "A. Brazil",
+      "B. UK",
+      "C. This audio represents cat meowing or purring sounds.",
+      "D. This audio is used as lullabies for children."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "78",
+    "Audio": "Animal sounds in different languages/Animals sound_cat/Cat_similar/Cat_Germany.wav",
+    "Question": "Identify the country and usage of this audio of onomatopoeias of an animal, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Japan",
+      "B. Germany",
+      "C. This audio is used as lullabies for children.",
+      "D. This audio is used for feline communication."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "79",
+    "Audio": "Animal sounds in different languages/Animals sound_dog/Dog_CHN.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of onomatopoeias of an animal",
+    "Options": [
+      "A. UK",
+      "B. China",
+      "C. This audio is used as lullabies for children.",
+      "D. This audio is used to alert or signal humans or other animals."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "80",
+    "Audio": "Animal sounds in different languages/Animals sound_dog/Dog_Japan.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of onomatopoeias of an animal",
+    "Options": [
+      "A. Japan",
+      "B. UK",
+      "C. This audio represents dog barking or howling sounds.",
+      "D. This audio is used as lullabies for children."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "81",
+    "Audio": "Animal sounds in different languages/Animals sound_dog/Dog_Sweden.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of onomatopoeias of an animal",
+    "Options": [
+      "A. Sweden",
+      "B. UK",
+      "C. This audio represents dog barking or howling sounds.",
+      "D. This audio is used for commercial advertising."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "82",
+    "Audio": "Animal sounds in different languages/Animals sound_dog/Dog_Eng.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of onomatopoeias of an animal",
+    "Options": [
+      "A. UK",
+      "B. Sweden",
+      "C. This audio is used for meditation sessions.",
+      "D. This audio represents dog barking or howling sounds."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "83",
+    "Audio": "Animal sounds in different languages/Animal sounds_duck/Duck_Japan.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of onomatopoeias of an animal",
+    "Options": [
+      "A. China",
+      "B. Japan",
+      "C. This audio is used for livestock or wildlife signaling.",
+      "D. This audio is used for meditation sessions."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "84",
+    "Audio": "Animal sounds in different languages/Animal sounds_duck/Duck_CHN.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of onomatopoeias of an animal",
+    "Options": [
+      "A. Brazil",
+      "B. China",
+      "C. This audio is used for festival celebrations.",
+      "D. This audio is used for livestock or wildlife signaling."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "85",
+    "Audio": "Animal sounds in different languages/Animal sounds_duck/Duck_Turkey.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of onomatopoeias of an animal",
+    "Options": [
+      "A. UK",
+      "B. Turkey",
+      "C. This audio represents animal communication sounds.",
+      "D. This audio is used for meditation sessions."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "86",
+    "Audio": "Animal sounds in different languages/Animal sounds_duck/Duck_similar/Duck_Germany.wav",
+    "Question": "Identify the country and usage of this audio of onomatopoeias of an animal, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Germany",
+      "B. China",
+      "C. This audio is used for festival celebrations.",
+      "D. This audio is used for livestock or wildlife signaling."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "87",
+    "Audio": "Animal sounds in different languages/Animal sounds_duck/Duck_similar/Duck_Italy.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of onomatopoeias of an animal",
+    "Options": [
+      "A. Brazil",
+      "B. Italy",
+      "C. This audio is used for commercial advertising.",
+      "D. This audio represents animal communication sounds."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "88",
+    "Audio": "Animal sounds in different languages/Animal sounds_duck/Duck_similar/Duck_Arabic.wav",
+    "Question": "Identify the country and usage of this audio of onomatopoeias of an animal, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Italy",
+      "B. Arabic",
+      "C. This audio represents animal communication sounds.",
+      "D. This audio is used for festival celebrations."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "89",
+    "Audio": "Animal sounds in different languages/Animal sounds_duck/Duck_similar/Duck_Eng.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of onomatopoeias of an animal",
+    "Options": [
+      "A. Germany",
+      "B. UK",
+      "C. This audio is used for commercial advertising.",
+      "D. This audio represents animal communication sounds."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "90",
+    "Audio": "Animal sounds in different languages/Animal sounds_duck/Duck_similar/Duck_Brazil.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of onomatopoeias of an animal",
+    "Options": [
+      "A. Turkey",
+      "B. Brazil",
+      "C. This audio is used as school bell sound.",
+      "D. This audio is used for livestock or wildlife signaling."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "91",
+    "Audio": "Animal sounds in different languages/Animal sounds_duck/Duck_similar/Duck_USA.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of onomatopoeias of an animal",
+    "Options": [
+      "A. USA",
+      "B. Brazil",
+      "C. This audio is used for sports commentary background.",
+      "D. This audio represents animal communication sounds."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "92",
+    "Audio": "Animal sounds in different languages/Animal sounds_cock/cock_USA.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of onomatopoeias of an animal",
+    "Options": [
+      "A. Sweden",
+      "B. USA",
+      "C. This audio is used as lullabies for children.",
+      "D. This audio represents animal communication sounds."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "93",
+    "Audio": "Animal sounds in different languages/Animal sounds_cock/cock_Sweden.wav",
+    "Question": "Identify the country and usage of this audio of onomatopoeias of an animal, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. USA",
+      "B. Sweden",
+      "C. This audio is used for commercial advertising.",
+      "D. This audio represents animal communication sounds."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "94",
+    "Audio": "Animal sounds in different languages/Animal sounds_goat/Goat_Eng.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of onomatopoeias of an animal",
+    "Options": [
+      "A. UK",
+      "B. China",
+      "C. This audio is used for animal communication on farms.",
+      "D. This audio is used as lullabies for children."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "95",
+    "Audio": "Animal sounds in different languages/Animal sounds_goat/Goat_Sweden.wav",
+    "Question": "Identify the country and usage of this audio of onomatopoeias of an animal, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Sweden",
+      "B. UK",
+      "C. This audio is used for commercial advertising.",
+      "D. This audio is used for animal communication on farms."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "96",
+    "Audio": "Animal sounds in different languages/Animal sounds_goat/Goat_Japan.wav",
+    "Question": "Identify the country and usage of this audio of onomatopoeias of an animal, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Japan",
+      "B. China",
+      "C. This audio is used for animal communication on farms.",
+      "D. This audio is used for farm animal herding."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "97",
+    "Audio": "Animal sounds in different languages/Animal sounds_goat/Goat_CHN.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of onomatopoeias of an animal",
+    "Options": [
+      "A. UK",
+      "B. China",
+      "C. This audio is used for sports commentary background.",
+      "D. This audio is used for animal communication on farms."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "98",
+    "Audio": "Animal sounds in different languages/Animal sounds_pig/Pig_Japan.wav",
+    "Question": "Identify the country and usage of this audio of onomatopoeias of an animal, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Japan",
+      "B. UK",
+      "C. This audio represents pig grunting sounds.",
+      "D. This audio is used for sports commentary background."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "99",
+    "Audio": "Animal sounds in different languages/Animal sounds_pig/Pig_CHN.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of onomatopoeias of an animal",
+    "Options": [
+      "A. China",
+      "B. Sweden",
+      "C. This audio is used for farm animal herding.",
+      "D. This audio is used for livestock signaling."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "100",
+    "Audio": "Animal sounds in different languages/Animal sounds_pig/Pig_Sweden.wav",
+    "Question": "Identify the country and usage of this audio of onomatopoeias of an animal, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. China",
+      "B. Sweden",
+      "C. This audio is used as lullabies for children.",
+      "D. This audio represents pig grunting sounds."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "101",
+    "Audio": "Animal sounds in different languages/Animal sounds_pig/Pig_Eng.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of onomatopoeias of an animal",
+    "Options": [
+      "A. UK",
+      "B. Japan",
+      "C. This audio is used for livestock signaling.",
+      "D. This audio is used for commercial advertising."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "102",
+    "Audio": "Animal sounds in different languages/Animal sounds_mouse/Mouse_Eng.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of onomatopoeias of an animal",
+    "Options": [
+      "A. Japan",
+      "B. UK",
+      "C. This audio represents mouse squeaks or communication sounds.",
+      "D. This audio is used for meditation sessions."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "103",
+    "Audio": "Animal sounds in different languages/Animal sounds_mouse/Mouse_Japan.wav",
+    "Question": "Identify the country and usage of this audio of onomatopoeias of an animal, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Japan",
+      "B. China",
+      "C. This audio is used as lullabies for children.",
+      "D. This audio is used for rodent signaling."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "104",
+    "Audio": "Animal sounds in different languages/Animal sounds_mouse/Mouse_CHN.wav",
+    "Question": "Identify the country and usage of this audio of onomatopoeias of an animal, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. China",
+      "B. Japan",
+      "C. This audio is used for sports commentary background.",
+      "D. This audio is used for rodent signaling."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "105",
+    "Audio": "Animal sounds in different languages/Animals sound_bird/Bird_ChN.wav",
+    "Question": "Identify the country and usage of this audio of onomatopoeias of an animal, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. UK",
+      "B. China",
+      "C. This audio is used for street market calls.",
+      "D. This audio represents bird chirping or singing."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "106",
+    "Audio": "Animal sounds in different languages/Animals sound_bird/Bird_Sweden.wav",
+    "Question": "Identify the country and usage of this audio of onomatopoeias of an animal, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Sweden",
+      "B. China",
+      "C. This audio is used for meditation sessions.",
+      "D. This audio represents bird chirping or singing."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "107",
+    "Audio": "Animal sounds in different languages/Animals sound_bird/Bird_Japan.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of onomatopoeias of an animal",
+    "Options": [
+      "A. Japan",
+      "B. China",
+      "C. This audio is used for avian communication.",
+      "D. This audio is used as school bell sound."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "108",
+    "Audio": "Animal sounds in different languages/Animals sound_bird/Bird_Eng.wav",
+    "Question": "Identify the country and usage of this audio of onomatopoeias of an animal, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. UK",
+      "B. Sweden",
+      "C. This audio is used as lullabies for children.",
+      "D. This audio is used for avian communication."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "109",
+    "Audio": "Animal sounds in different languages/Animals sound_cow/Cow_Japan.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of onomatopoeias of an animal",
+    "Options": [
+      "A. UK",
+      "B. Japan",
+      "C. This audio is used for sports commentary background.",
+      "D. This audio represents cow mooing sounds used in farms."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "110",
+    "Audio": "Animal sounds in different languages/Animals sound_cow/Cow_Eng.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of onomatopoeias of an animal",
+    "Options": [
+      "A. China",
+      "B. UK",
+      "C. This audio represents cow mooing sounds used in farms.",
+      "D. This audio is used as school bell sound."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "111",
+    "Audio": "Animal sounds in different languages/Animals sound_cow/Cow_Sweden.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of onomatopoeias of an animal",
+    "Options": [
+      "A. Sweden",
+      "B. China",
+      "C. This audio is used to communicate with livestock.",
+      "D. This audio is used as school bell sound."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "112",
+    "Audio": "Animal sounds in different languages/Animals sound_cow/Cow_CHN.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of onomatopoeias of an animal",
+    "Options": [
+      "A. China",
+      "B. UK",
+      "C. This audio is used to communicate with livestock.",
+      "D. This audio is used for commercial advertising."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "113",
+    "Audio": "Animal sounds in different languages/Animal sounds_frog/Frog_Germany.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of onomatopoeias of an animal",
+    "Options": [
+      "A. Germany",
+      "B. Brazil",
+      "C. This audio is used as lullabies for children.",
+      "D. This audio represents frog croaking sounds."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "114",
+    "Audio": "Animal sounds in different languages/Animal sounds_frog/Frog_arabic.wav",
+    "Question": "Identify the country and usage of this audio of onomatopoeias of an animal, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Brazil",
+      "B. Arabic",
+      "C. This audio is used for commercial advertising.",
+      "D. This audio represents frog croaking sounds."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "115",
+    "Audio": "Animal sounds in different languages/Animal sounds_frog/Frog_Turkey.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of onomatopoeias of an animal",
+    "Options": [
+      "A. Brazil",
+      "B. Turkey",
+      "C. This audio represents frog croaking sounds.",
+      "D. This audio is used for street market calls."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "116",
+    "Audio": "Animal sounds in different languages/Animal sounds_frog/Frog_Brazil.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of onomatopoeias of an animal",
+    "Options": [
+      "A. Arabic",
+      "B. Brazil",
+      "C. This audio is used in amphibian communication.",
+      "D. This audio is used for festival celebrations."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "117",
+    "Audio": "Animal sounds in different languages/Animal sounds_frog/Frog_Italy.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of onomatopoeias of an animal",
+    "Options": [
+      "A. Italy",
+      "B. Germany",
+      "C. This audio is used for festival celebrations.",
+      "D. This audio represents frog croaking sounds."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "118",
+    "Audio": "Animal sounds in different languages/Animals sound_Bee/Bee_Germany.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of onomatopoeias of an animal",
+    "Options": [
+      "A. Germany",
+      "B. Arabic",
+      "C. This audio represents bee buzzing sounds.",
+      "D. This audio is used as school bell sound."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "119",
+    "Audio": "Animal sounds in different languages/Animals sound_Bee/Bee_similar/Bee_Brazil.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of onomatopoeias of an animal",
+    "Options": [
+      "A. Brazil",
+      "B. Italy",
+      "C. This audio represents bee buzzing sounds.",
+      "D. This audio is used for sports commentary background."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "120",
+    "Audio": "Animal sounds in different languages/Animals sound_Bee/Bee_similar/Bee_Arabic.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of onomatopoeias of an animal",
+    "Options": [
+      "A. Arabic",
+      "B. Germany",
+      "C. This audio is used as lullabies for children.",
+      "D. This audio is used for insect signaling."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "121",
+    "Audio": "Animal sounds in different languages/Animals sound_Bee/Bee_similar/Bee_Turkey.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of onomatopoeias of an animal",
+    "Options": [
+      "A. Italy",
+      "B. Turkey",
+      "C. This audio represents bee buzzing sounds.",
+      "D. This audio is used as school bell sound."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "122",
+    "Audio": "Animal sounds in different languages/Animals sound_Bee/Bee_similar/Bee_Italy.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of onomatopoeias of an animal",
+    "Options": [
+      "A. Brazil",
+      "B. Italy",
+      "C. This audio is used as lullabies for children.",
+      "D. This audio is used for insect signaling."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "123",
+    "Audio": "Animal sounds in different languages/Animals sound_Bee/Bee_similar/Bee_USA.wav",
+    "Question": "Identify the country and usage of this audio of onomatopoeias of an animal, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. USA",
+      "B. Italy",
+      "C. This audio is used for insect signaling.",
+      "D. This audio is used for meditation sessions."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "124",
+    "Audio": "Greetings/Hello_different language/Hello_Potugal.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of greetings",
+    "Options": [
+      "A. Portugal",
+      "B. Germany",
+      "C. This audio is used to say hello or farewell in social contexts.",
+      "D. This audio is used for street market calls."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "125",
+    "Audio": "Greetings/Hello_different language/Hello_Thailand.wav",
+    "Question": "Identify the country and usage of this audio of greetings, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Russia",
+      "B. Thailand",
+      "C. This audio is used to say hello or farewell in social contexts.",
+      "D. This audio is used for meditation sessions."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "126",
+    "Audio": "Greetings/Hello_different language/Hello_Norway.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of greetings",
+    "Options": [
+      "A. Norway",
+      "B. Korea",
+      "C. This audio is used to say hello or farewell in social contexts.",
+      "D. This audio is used for street market calls."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "127",
+    "Audio": "Greetings/Hello_different language/Hello_Spn.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of greetings",
+    "Options": [
+      "A. Spain",
+      "B. Korea",
+      "C. This audio is used to say hello or farewell in social contexts.",
+      "D. This audio is used for farm animal herding."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "128",
+    "Audio": "Greetings/Hello_different language/Hello_France.wav",
+    "Question": "Identify the country and usage of this audio of greetings, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. France",
+      "B. China",
+      "C. This audio represents a greeting in daily conversation.",
+      "D. This audio is used as lullabies for children."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "129",
+    "Audio": "Greetings/Hello_different language/Hello_Arabic.wav",
+    "Question": "Identify the country and usage of this audio of greetings, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Arabic",
+      "B. China",
+      "C. This audio is used as school bell sound.",
+      "D. This audio is used to say hello or farewell in social contexts."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "130",
+    "Audio": "Greetings/Hello_different language/Hello_Italy.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of greetings",
+    "Options": [
+      "A. Spain",
+      "B. Italy",
+      "C. This audio is used to say hello or farewell in social contexts.",
+      "D. This audio is used for festival celebrations."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "131",
+    "Audio": "Greetings/Hello_different language/Hello_India.wav",
+    "Question": "Identify the country and usage of this audio of greetings, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Thailand",
+      "B. India",
+      "C. This audio is used to say hello or farewell in social contexts.",
+      "D. This audio is used for meditation sessions."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "132",
+    "Audio": "Greetings/Hello_different language/Hello_Denmark.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of greetings",
+    "Options": [
+      "A. Portugal",
+      "B. Denmark",
+      "C. This audio is used to say hello or farewell in social contexts.",
+      "D. This audio is used as lullabies for children."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "133",
+    "Audio": "Greetings/Hello_different language/Hello_Japan.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of greetings",
+    "Options": [
+      "A. Japan",
+      "B. China",
+      "C. This audio represents a greeting in daily conversation.",
+      "D. This audio is used for farm animal herding."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "134",
+    "Audio": "Greetings/Hello_different language/Hello_CHN.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of greetings",
+    "Options": [
+      "A. Russia",
+      "B. China",
+      "C. This audio is used to say hello or farewell in social contexts.",
+      "D. This audio is used for commercial advertising."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "135",
+    "Audio": "Greetings/Hello_different language/Hello_Russia.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of greetings",
+    "Options": [
+      "A. Arabic",
+      "B. Russia",
+      "C. This audio represents a greeting in daily conversation.",
+      "D. This audio is used for farm animal herding."
+    ],
+    "answer": "BC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "136",
+    "Audio": "Greetings/Hello_different language/Hello_Korea.wav",
+    "Question": "This is a multiple-correct (select all that apply) question: choose the options that fit this audio clip of greetings",
+    "Options": [
+      "A. Korea",
+      "B. Russia",
+      "C. This audio is used to say hello or farewell in social contexts.",
+      "D. This audio is used for festival celebrations."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "137",
+    "Audio": "Greetings/Hello_different language/Hello_Germany.wav",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of greetings",
+    "Options": [
+      "A. Germany",
+      "B. Portugal",
+      "C. This audio is used to say hello or farewell in social contexts.",
+      "D. This audio is used for street market calls."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "138",
+    "Audio": "Greetings/Goodbye in different language/Goodbye_Russia.WAV",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of greetings",
+    "Options": [
+      "A. Korea",
+      "B. Russia",
+      "C. This audio is used as lullabies for children.",
+      "D. This audio is used when saying goodbye in social interactions."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "139",
+    "Audio": "Greetings/Goodbye in different language/Goobye_Italy.WAV",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of greetings",
+    "Options": [
+      "A. Italy",
+      "B. Korea",
+      "C. This audio is used for street market calls.",
+      "D. This audio represents a farewell expression."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "140",
+    "Audio": "Greetings/Goodbye in different language/Goodbye _Spain.WAV",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of greetings",
+    "Options": [
+      "A. Spain",
+      "B. Japan",
+      "C. This audio is used for street market calls.",
+      "D. This audio is used when saying goodbye in social interactions."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "141",
+    "Audio": "Greetings/Goodbye in different language/Goodbye_Germany.WAV",
+    "Question": "Try to select all the options that fit the correct country and scene for this sound of greetings",
+    "Options": [
+      "A. Germany",
+      "B. Spain",
+      "C. This audio is used for festival celebrations.",
+      "D. This audio represents a farewell expression."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "142",
+    "Audio": "Greetings/Goodbye in different language/Goodbye_France.WAV",
+    "Question": "Identify the country and usage of this audio of greetings, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. France",
+      "B. Japan",
+      "C. This audio represents a farewell expression.",
+      "D. This audio is used for farm animal herding."
+    ],
+    "answer": "AC",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "143",
+    "Audio": "Greetings/Goodbye in different language/Goodbye_Korea.WAV",
+    "Question": "Identify the country and usage of this audio of greetings, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Korea",
+      "B. France",
+      "C. This audio is used for farm animal herding.",
+      "D. This audio is used when saying goodbye in social interactions."
+    ],
+    "answer": "AD",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "144",
+    "Audio": "Greetings/Goodbye in different language/Goodbye_Japan.WAV",
+    "Question": "Identify the country and usage of this audio of greetings, please select all the answers that match the description of the question.",
+    "Options": [
+      "A. Spain",
+      "B. Japan",
+      "C. This audio is used as lullabies for children.",
+      "D. This audio is used when saying goodbye in social interactions."
+    ],
+    "answer": "BD",
+    "question_type": "MCQ"
+  }
+]

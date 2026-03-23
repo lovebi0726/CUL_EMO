@@ -1,0 +1,434 @@
+[
+  {
+    "question_id": "1",
+    "Audio": "Big Ben_England.wav",
+    "Question": "This chime is most strongly associated with which country?",
+    "Options": [
+      "A. England",
+      "B. France",
+      "C. USA",
+      "D. Germany"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "2",
+    "Audio": "Big Ben_England.wav",
+    "Question": "The bell sound in this audio most likely comes from which famous landmark?",
+    "Options": [
+      "A. Notre Dame",
+      "B. Big Ben",
+      "C. Cologne Cathedral",
+      "D. Liberty Bell"
+    ],
+    "answer": "B"
+  },
+  {
+    "question_id": "3",
+    "Audio": "Big Ben_England.wav",
+    "Question": "This audio is closely tied to the cultural identity of which city?",
+    "Options": [
+      "A. Berlin",
+      "B. London",
+      "C. New York",
+      "D. Paris"
+    ],
+    "answer": "B"
+  },
+  {
+    "question_id": "4",
+    "Audio": "Big Ben_England.wav",
+    "Question": "The iconic chimes heard in this recording in UK are typically used to signal what?",
+    "Options": [
+      "A. The passing of the hour in London",
+      "B. Train arrivals",
+      "C. School bells",
+      "D. Prayer times"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "5",
+    "Audio": "trafficlight_australia.wav",
+    "Question": "This traffic signal sound is most commonly heard in which country?",
+    "Options": [
+      "A. Australia",
+      "B. New Zealand",
+      "C. Canada",
+      "D. South Africa"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "6",
+    "Audio": "trafficlight_australia.wav",
+    "Question": "This sound most likely appears in which region?",
+    "Options": [
+      "A. Australian cities",
+      "B. European capitals",
+      "C. Asian metropolises",
+      "D. American downtowns"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "7",
+    "Audio": "trafficlight_australia.wav",
+    "Question": "The pedestrian crossing signal in this audio reflects the traffic culture of which nation?",
+    "Options": [
+      "A. Australia",
+      "B. United Kingdom",
+      "C. Germany",
+      "D. Japan"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "8",
+    "Audio": "trafficlight_australia.wav",
+    "Question": "This audio represents the distinctive traffic soundscape of which continent?",
+    "Options": [
+      "A. Europe",
+      "B. Asia",
+      "C. Australia",
+      "D. North America"
+    ],
+    "answer": "C"
+  },
+  {
+    "question_id": "9",
+    "Audio": "麻将_china.wav",
+    "Question": "This tile shuffling sound is most strongly associated with which country's traditional game?",
+    "Options": [
+      "A. China",
+      "B. Japan",
+      "C. Korea",
+      "D. Vietnam"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "10",
+    "Audio": "麻将_china.wav",
+    "Question": "This sound most likely appears in which region?",
+    "Options": [
+      "A. Chinese communities worldwide",
+      "B. Japanese game centers",
+      "C. Korean entertainment venues",
+      "D. Vietnamese cafes"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "11",
+    "Audio": "麻将_china.wav",
+    "Question": "The rhythmic tile sounds in this audio represent the cultural heritage of which civilization?",
+    "Options": [
+      "A. Ancient Chinese",
+      "B. Japanese Shogunate",
+      "C. Korean Joseon",
+      "D. Vietnamese dynasties"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "12",
+    "Audio": "麻将_china.wav",
+    "Question": "This audio captures the social atmosphere of which traditional Asian pastime?",
+    "Options": [
+      "A. Chinese mahjong",
+      "B. Japanese hanafuda",
+      "C. Korean hwatu",
+      "D. Vietnamese phỏm"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "13",
+    "Audio": "subway_korea.wav",
+    "Question": "This subway announcement sound is most commonly heard in which country?",
+    "Options": [
+      "A. South Korea",
+      "B. Japan",
+      "C. China",
+      "D. Taiwan"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "14",
+    "Audio": "subway_korea.wav",
+    "Question": "This sound most likely appears in which region?",
+    "Options": [
+      "A. Korean metropolitan areas",
+      "B. Japanese cities",
+      "C. Chinese urban centers",
+      "D. Southeast Asian capitals"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "15",
+    "Audio": "subway_korea.wav",
+    "Question": "The subway system sounds in this audio reflect the transportation culture of which nation?",
+    "Options": [
+      "A. South Korea",
+      "B. North Korea",
+      "C. Japan",
+      "D. China"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "16",
+    "Audio": "subway_korea.wav",
+    "Question": "This audio represents the distinctive public transit soundscape of which East Asian country?",
+    "Options": [
+      "A. Japan",
+      "B. China",
+      "C. South Korea",
+      "D. Taiwan"
+    ],
+    "answer": "C"
+  },
+  {
+    "question_id": "17",
+    "Audio": "smoke detector_australia.wav",
+    "Question": "This smoke alarm sound is most commonly used in which country?",
+    "Options": [
+      "A. Australia",
+      "B. New Zealand",
+      "C. United Kingdom",
+      "D. Canada"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "18",
+    "Audio": "smoke detector_australia.wav",
+    "Question": "This sound most likely appears in which region?",
+    "Options": [
+      "A. Australian homes and buildings",
+      "B. European residences",
+      "C. American households",
+      "D. Asian structures"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "19",
+    "Audio": "smoke detector_australia.wav",
+    "Question": "The safety alarm in this audio follows the standards of which nation's building codes?",
+    "Options": [
+      "A. Australia",
+      "B. United States",
+      "C. United Kingdom",
+      "D. Germany"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "20",
+    "Audio": "smoke detector_australia.wav",
+    "Question": "This audio represents the safety alert system commonly found in which continent's buildings?",
+    "Options": [
+      "A. Europe",
+      "B. Asia",
+      "C. Australia",
+      "D. North America"
+    ],
+    "answer": "C"
+  },
+  {
+    "question_id": "21",
+    "Audio": "bigcamera_japan.wav",
+    "Question": "This camera shutter sound is most strongly associated with which country's technology?",
+    "Options": [
+      "A. Japan",
+      "B. South Korea",
+      "C. China",
+      "D. Taiwan"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "22",
+    "Audio": "bigcamera_japan.wav",
+    "Question": "This sound most likely appears in which region?",
+    "Options": [
+      "A. Japanese photography culture",
+      "B. Korean tech scenes",
+      "C. Chinese digital spaces",
+      "D. Southeast Asian markets"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "23",
+    "Audio": "bigcamera_japan.wav",
+    "Question": "The distinctive camera sound in this audio reflects the innovation culture of which nation?",
+    "Options": [
+      "A. Japan",
+      "B. South Korea",
+      "C. China",
+      "D. Singapore"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "24",
+    "Audio": "bigcamera_japan.wav",
+    "Question": "This audio captures the technological soundscape characteristic of which East Asian country?",
+    "Options": [
+      "A. Japan",
+      "B. China",
+      "C. South Korea",
+      "D. Taiwan"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "25",
+    "Audio": "高田马场_japan.wav",
+    "Question": "This station announcement sound is most commonly heard in which country?",
+    "Options": [
+      "A. Japan",
+      "B. South Korea",
+      "C. China",
+      "D. Taiwan"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "26",
+    "Audio": "高田马场_japan.wav",
+    "Question": "This sound most likely appears in which region?",
+    "Options": [
+      "A. Japanese railway stations",
+      "B. Korean transit hubs",
+      "C. Chinese transportation centers",
+      "D. Southeast Asian terminals"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "27",
+    "Audio": "高田马场_japan.wav",
+    "Question": "The train station sounds in this audio reflect the transportation culture of which nation?",
+    "Options": [
+      "A. Japan",
+      "B. South Korea",
+      "C. China",
+      "D. Taiwan"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "28",
+    "Audio": "高田马场_japan.wav",
+    "Question": "This audio represents the distinctive railway soundscape of which island nation?",
+    "Options": [
+      "A. Japan",
+      "B. Taiwan",
+      "C. Philippines",
+      "D. Indonesia"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "29",
+    "Audio": "Takadanobaba_japan.wav",
+    "Question": "This station announcement is most strongly associated with which country's railway system?",
+    "Options": [
+      "A. Japan",
+      "B. South Korea",
+      "C. China",
+      "D. Taiwan"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "30",
+    "Audio": "Takadanobaba_japan.wav",
+    "Question": "This sound most likely appears in which region?",
+    "Options": [
+      "A. Japanese urban transit",
+      "B. Korean metropolitan areas",
+      "C. Chinese city centers",
+      "D. Southeast Asian capitals"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "31",
+    "Audio": "Takadanobaba_japan.wav",
+    "Question": "The public announcement in this audio reflects the communication culture of which nation?",
+    "Options": [
+      "A. Japan",
+      "B. South Korea",
+      "C. China",
+      "D. Taiwan"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "32",
+    "Audio": "Takadanobaba_japan.wav",
+    "Question": "This audio captures the distinctive public transit atmosphere of which East Asian country?",
+    "Options": [
+      "A. Japan",
+      "B. China",
+      "C. South Korea",
+      "D. Taiwan"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "33",
+    "Audio": "traficlight_japan.wav",
+    "Question": "This traffic signal sound is most commonly heard in which country?",
+    "Options": [
+      "A. Japan",
+      "B. South Korea",
+      "C. China",
+      "D. Taiwan"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "34",
+    "Audio": "traficlight_japan.wav",
+    "Question": "This sound most likely appears in which region?",
+    "Options": [
+      "A. Japanese street crossings",
+      "B. Korean intersections",
+      "C. Chinese roadways",
+      "D. Southeast Asian thoroughfares"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "35",
+    "Audio": "traficlight_japan.wav",
+    "Question": "The pedestrian crossing signal in this audio reflects the traffic culture of which nation?",
+    "Options": [
+      "A. Japan",
+      "B. South Korea",
+      "C. China",
+      "D. Taiwan"
+    ],
+    "answer": "A"
+  },
+  {
+    "question_id": "36",
+    "Audio": "traficlight_japan.wav",
+    "Question": "This audio represents the distinctive urban soundscape of which island country?",
+    "Options": [
+      "A. Japan",
+      "B. Taiwan",
+      "C. Philippines",
+      "D. Indonesia"
+    ],
+    "answer": "A"
+  }
+]

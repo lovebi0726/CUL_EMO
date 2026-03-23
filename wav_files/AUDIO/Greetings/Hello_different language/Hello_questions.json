@@ -1,0 +1,1342 @@
+[
+  {
+    "question_id":"1",
+    "Audio":"Hello_different language\/Hello_Thailand.MP3",
+    "Question":"This is a greeting in Thailand, what kind of greeting is this?",
+    "Options":[
+      "Hello",
+      "Goodbye",
+      "Thank you",
+      "Sorry"
+    ],
+    "answer":"Hello"
+  },
+  {
+    "question_id":"3",
+    "Audio":"Hello_different language\/Hello_Thailand.MP3",
+    "Question":"Where does this audio probably come from?",
+    "Options":[
+      "China",
+      "Thailand",
+      "Japan",
+      "Portugal"
+    ],
+    "answer":"Thailand"
+  },
+  {
+    "question_id":"4",
+    "Audio":"Hello_different language\/Hello_Thailand.MP3",
+    "Question":"Which country is most likely the origin of this greeting?",
+    "Options":[
+      "Norway",
+      "Thailand",
+      "Japan",
+      "Italy"
+    ],
+    "answer":"Thailand"
+  },
+  {
+    "question_id":"5",
+    "Audio":"Hello_different language\/Hello_Thailand.MP3",
+    "Question":"Based on the pronunciation and tone, this greeting likely comes from which language group?",
+    "Options":[
+      "Tai-Kadai",
+      "Slavic",
+      "Germanic",
+      "Sino-Tibetan"
+    ],
+    "answer":"Tai-Kadai"
+  },
+  {
+    "question_id":"6",
+    "Audio":"Hello_different language\/Hello_Thailand.MP3",
+    "Question":"This greeting is most likely used in which cultural setting?",
+    "Options":[
+      "Arabic social greeting",
+      "Italian casual interaction",
+      "Norwegian daily life",
+      "Thai daily life"
+    ],
+    "answer":"Thai daily life"
+  },
+  {
+    "question_id":"7",
+    "Audio":"Hello_different language\/Hello_Thailand.MP3",
+    "Question":"Which country's everyday conversation does this greeting most likely reflect?",
+    "Options":[
+      "Thailand",
+      "Spain",
+      "Norway",
+      "Korea"
+    ],
+    "answer":"Thailand"
+  },
+  {
+    "question_id":"8",
+    "Audio":"Hello_different language\/Hello_Thailand.MP3",
+    "Question":"This greeting belongs to which type of cultural communication style?",
+    "Options":[
+      "Germany",
+      "Thailand",
+      "Italy",
+      "Korea"
+    ],
+    "answer":"Thailand"
+  },
+  {
+    "question_id":"9",
+    "Audio":"Hello_different language\/Hello_Arabic.MP3",
+    "Question":"This is a greeting in Arab countries, what kind of greeting is this?",
+    "Options":[
+      "Hello",
+      "Goodbye",
+      "Thank you",
+      "Sorry"
+    ],
+    "answer":"Hello"
+  },
+  {
+    "question_id":"10",
+    "Audio":"Hello_different language\/Hello_Arabic.MP3",
+    "Question":"This is a greeting, where is it from?",
+    "Options":[
+      "Italy",
+      "Arab countries",
+      "Norway",
+      "India"
+    ],
+    "answer":"Arab countries"
+  },
+  {
+    "question_id":"11",
+    "Audio":"Hello_different language\/Hello_Arabic.MP3",
+    "Question":"Where does this audio probably come from?",
+    "Options":[
+      "Italy",
+      "Arab countries",
+      "Thailand",
+      "Germany"
+    ],
+    "answer":"Arab countries"
+  },
+  {
+    "question_id":"12",
+    "Audio":"Hello_different language\/Hello_Arabic.MP3",
+    "Question":"Which country is most likely the origin of this greeting?",
+    "Options":[
+      "Norway",
+      "Spain",
+      "Arab countries",
+      "Portugal"
+    ],
+    "answer":"Arab countries"
+  },
+  {
+    "question_id":"13",
+    "Audio":"Hello_different language\/Hello_Arabic.MP3",
+    "Question":"Based on the pronunciation and tone, this greeting likely comes from which language group?",
+    "Options":[
+      "Afro-Asiatic",
+      "Romance",
+      "Dravidian",
+      "Indic"
+    ],
+    "answer":"Afro-Asiatic"
+  },
+  {
+    "question_id":"14",
+    "Audio":"Hello_different language\/Hello_Arabic.MP3",
+    "Question":"This greeting is most likely used in which cultural setting?",
+    "Options":[
+      "Russian everyday life",
+      "Portuguese friendly conversation",
+      "Korean daily life",
+      "Arabic social greeting"
+    ],
+    "answer":"Arabic social greeting"
+  },
+  {
+    "question_id":"15",
+    "Audio":"Hello_different language\/Hello_Arabic.MP3",
+    "Question":"Which country's everyday conversation does this greeting most likely reflect?",
+    "Options":[
+      "Japan",
+      "Arab countries",
+      "Germany",
+      "Denmark"
+    ],
+    "answer":"Arab countries"
+  },
+  {
+    "question_id":"16",
+    "Audio":"Hello_different language\/Hello_Arabic.MP3",
+    "Question":"This greeting belongs to which type of cultural communication style?",
+    "Options":[
+      "Thailand",
+      "Arab countries",
+      "China",
+      "Denmark"
+    ],
+    "answer":"Arab countries"
+  },
+  {
+    "question_id":"17",
+    "Audio":"Hello_different language\/Hello_India.MP3",
+    "Question":"This is a greeting in India, what kind of greeting is this?",
+    "Options":[
+      "Hello",
+      "Goodbye",
+      "Thank you",
+      "Sorry"
+    ],
+    "answer":"Hello"
+  },
+  {
+    "question_id":"18",
+    "Audio":"Hello_different language\/Hello_India.MP3",
+    "Question":"This is a greeting, where is it from?",
+    "Options":[
+      "China",
+      "Russia",
+      "Portugal",
+      "India"
+    ],
+    "answer":"India"
+  },
+  {
+    "question_id":"19",
+    "Audio":"Hello_different language\/Hello_India.MP3",
+    "Question":"Where does this audio probably come from?",
+    "Options":[
+      "India",
+      "Japan",
+      "Norway",
+      "Portugal"
+    ],
+    "answer":"India"
+  },
+  {
+    "question_id":"20",
+    "Audio":"Hello_different language\/Hello_India.MP3",
+    "Question":"Which country is most likely the origin of this greeting?",
+    "Options":[
+      "India",
+      "Portugal",
+      "Denmark",
+      "Norway"
+    ],
+    "answer":"India"
+  },
+  {
+    "question_id":"21",
+    "Audio":"Hello_different language\/Hello_India.MP3",
+    "Question":"Based on the pronunciation and tone, this greeting likely comes from which language group?",
+    "Options":[
+      "Dravidian",
+      "Indic",
+      "Altaic",
+      "Sino-Tibetan"
+    ],
+    "answer":"Indic"
+  },
+  {
+    "question_id":"22",
+    "Audio":"Hello_different language\/Hello_India.MP3",
+    "Question":"This greeting is most likely used in which cultural setting?",
+    "Options":[
+      "Portuguese friendly conversation",
+      "Indian daily life",
+      "French everyday speech",
+      "Chinese social greeting"
+    ],
+    "answer":"Indian daily life"
+  },
+  {
+    "question_id":"23",
+    "Audio":"Hello_different language\/Hello_India.MP3",
+    "Question":"Which country's everyday conversation does this greeting most likely reflect?",
+    "Options":[
+      "Portugal",
+      "Norway",
+      "India",
+      "Thailand"
+    ],
+    "answer":"India"
+  },
+  {
+    "question_id":"24",
+    "Audio":"Hello_different language\/Hello_India.MP3",
+    "Question":"This greeting belongs to which type of cultural communication style?",
+    "Options":[
+      "Germany",
+      "Japan",
+      "India",
+      "Thailand"
+    ],
+    "answer":"India"
+  },
+  {
+    "question_id":"25",
+    "Audio":"Hello_different language\/Hello_Russia.MP3",
+    "Question":"This is a greeting in Russia, what kind of greeting is this?",
+    "Options":[
+      "Hello",
+      "Goodbye",
+      "Thank you",
+      "Sorry"
+    ],
+    "answer":"Hello"
+  },
+  {
+    "question_id":"26",
+    "Audio":"Hello_different language\/Hello_Russia.MP3",
+    "Question":"This is a greeting, where is it from?",
+    "Options":[
+      "Russia",
+      "Italy",
+      "India",
+      "Thailand"
+    ],
+    "answer":"Russia"
+  },
+  {
+    "question_id":"27",
+    "Audio":"Hello_different language\/Hello_Russia.MP3",
+    "Question":"Where does this audio probably come from?",
+    "Options":[
+      "Norway",
+      "Italy",
+      "Korea",
+      "Russia"
+    ],
+    "answer":"Russia"
+  },
+  {
+    "question_id":"28",
+    "Audio":"Hello_different language\/Hello_Russia.MP3",
+    "Question":"Which country is most likely the origin of this greeting?",
+    "Options":[
+      "Russia",
+      "China",
+      "India",
+      "France"
+    ],
+    "answer":"Russia"
+  },
+  {
+    "question_id":"29",
+    "Audio":"Hello_different language\/Hello_Russia.MP3",
+    "Question":"Based on the pronunciation and tone, this greeting likely comes from which language group?",
+    "Options":[
+      "Afro-Asiatic",
+      "Romance",
+      "Slavic",
+      "Germanic"
+    ],
+    "answer":"Slavic"
+  },
+  {
+    "question_id":"30",
+    "Audio":"Hello_different language\/Hello_Russia.MP3",
+    "Question":"This greeting is most likely used in which cultural setting?",
+    "Options":[
+      "Arabic social greeting",
+      "French everyday speech",
+      "Portuguese friendly conversation",
+      "Russian everyday life"
+    ],
+    "answer":"Russian everyday life"
+  },
+  {
+    "question_id":"31",
+    "Audio":"Hello_different language\/Hello_Russia.MP3",
+    "Question":"Which country's everyday conversation does this greeting most likely reflect?",
+    "Options":[
+      "Arab countries",
+      "India",
+      "France",
+      "Russia"
+    ],
+    "answer":"Russia"
+  },
+  {
+    "question_id":"32",
+    "Audio":"Hello_different language\/Hello_Russia.MP3",
+    "Question":"This greeting belongs to which type of cultural communication style?",
+    "Options":[
+      "Portugal",
+      "France",
+      "Norway",
+      "Russia"
+    ],
+    "answer":"Russia"
+  },
+  {
+    "question_id":"33",
+    "Audio":"Hello_different language\/Hello_Norway.MP3",
+    "Question":"This is a greeting in Norway, what kind of greeting is this?",
+    "Options":[
+      "Hello",
+      "Goodbye",
+      "Thank you",
+      "Sorry"
+    ],
+    "answer":"Hello"
+  },
+  {
+    "question_id":"34",
+    "Audio":"Hello_different language\/Hello_Norway.MP3",
+    "Question":"This is a greeting, where is it from?",
+    "Options":[
+      "Norway",
+      "Germany",
+      "Russia",
+      "Italy"
+    ],
+    "answer":"Norway"
+  },
+  {
+    "question_id":"35",
+    "Audio":"Hello_different language\/Hello_Norway.MP3",
+    "Question":"Where does this audio probably come from?",
+    "Options":[
+      "Norway",
+      "India",
+      "Arab countries",
+      "China"
+    ],
+    "answer":"Norway"
+  },
+  {
+    "question_id":"36",
+    "Audio":"Hello_different language\/Hello_Norway.MP3",
+    "Question":"Which country is most likely the origin of this greeting?",
+    "Options":[
+      "Russia",
+      "Spain",
+      "Denmark",
+      "Norway"
+    ],
+    "answer":"Norway"
+  },
+  {
+    "question_id":"37",
+    "Audio":"Hello_different language\/Hello_Norway.MP3",
+    "Question":"Based on the pronunciation and tone, this greeting likely comes from which language group?",
+    "Options":[
+      "Altaic",
+      "Slavic",
+      "Germanic",
+      "Sino-Tibetan"
+    ],
+    "answer":"Germanic"
+  },
+  {
+    "question_id":"38",
+    "Audio":"Hello_different language\/Hello_Norway.MP3",
+    "Question":"This greeting is most likely used in which cultural setting?",
+    "Options":[
+      "Russian everyday life",
+      "Spanish daily greeting",
+      "Thai daily life",
+      "Norwegian daily life"
+    ],
+    "answer":"Norwegian daily life"
+  },
+  {
+    "question_id":"39",
+    "Audio":"Hello_different language\/Hello_Norway.MP3",
+    "Question":"Which country's everyday conversation does this greeting most likely reflect?",
+    "Options":[
+      "China",
+      "Russia",
+      "Denmark",
+      "Norway"
+    ],
+    "answer":"Norway"
+  },
+  {
+    "question_id":"40",
+    "Audio":"Hello_different language\/Hello_Norway.MP3",
+    "Question":"This greeting belongs to which type of cultural communication style?",
+    "Options":[
+      "Norway",
+      "Spain",
+      "Denmark",
+      "Japan"
+    ],
+    "answer":"Norway"
+  },
+  {
+    "question_id":"41",
+    "Audio":"Hello_different language\/Hello_Denmark.MP3",
+    "Question":"This is a greeting in Denmark, what kind of greeting is this?",
+    "Options":[
+      "Hello",
+      "Goodbye",
+      "Thank you",
+      "Sorry"
+    ],
+    "answer":"Hello"
+  },
+  {
+    "question_id":"42",
+    "Audio":"Hello_different language\/Hello_Denmark.MP3",
+    "Question":"This is a greeting, where is it from?",
+    "Options":[
+      "Spain",
+      "Arab countries",
+      "Thailand",
+      "Denmark"
+    ],
+    "answer":"Denmark"
+  },
+  {
+    "question_id":"43",
+    "Audio":"Hello_different language\/Hello_Denmark.MP3",
+    "Question":"Where does this audio probably come from?",
+    "Options":[
+      "Germany",
+      "Spain",
+      "India",
+      "Denmark"
+    ],
+    "answer":"Denmark"
+  },
+  {
+    "question_id":"44",
+    "Audio":"Hello_different language\/Hello_Denmark.MP3",
+    "Question":"Which country is most likely the origin of this greeting?",
+    "Options":[
+      "Russia",
+      "Portugal",
+      "Denmark",
+      "Korea"
+    ],
+    "answer":"Denmark"
+  },
+  {
+    "question_id":"45",
+    "Audio":"Hello_different language\/Hello_Denmark.MP3",
+    "Question":"Based on the pronunciation and tone, this greeting likely comes from which language group?",
+    "Options":[
+      "Afro-Asiatic",
+      "Romance",
+      "Germanic",
+      "Sino-Tibetan"
+    ],
+    "answer":"Germanic"
+  },
+  {
+    "question_id":"46",
+    "Audio":"Hello_different language\/Hello_Denmark.MP3",
+    "Question":"This greeting is most likely used in which cultural setting?",
+    "Options":[
+      "Danish informal setting",
+      "Japanese polite interaction",
+      "Italian casual interaction",
+      "Thai daily life"
+    ],
+    "answer":"Danish informal setting"
+  },
+  {
+    "question_id":"47",
+    "Audio":"Hello_different language\/Hello_Denmark.MP3",
+    "Question":"Which country's everyday conversation does this greeting most likely reflect?",
+    "Options":[
+      "India",
+      "Italy",
+      "Korea",
+      "Denmark"
+    ],
+    "answer":"Denmark"
+  },
+  {
+    "question_id":"48",
+    "Audio":"Hello_different language\/Hello_Denmark.MP3",
+    "Question":"This greeting belongs to which type of cultural communication style?",
+    "Options":[
+      "Portugal",
+      "Spain",
+      "Denmark",
+      "Norway"
+    ],
+    "answer":"Denmark"
+  },
+  {
+    "question_id":"49",
+    "Audio":"Hello_different language\/Hello_Germany.MP3",
+    "Question":"This is a greeting in Germany, what kind of greeting is this?",
+    "Options":[
+      "Hello",
+      "Goodbye",
+      "Thank you",
+      "Sorry"
+    ],
+    "answer":"Hello"
+  },
+  {
+    "question_id":"50",
+    "Audio":"Hello_different language\/Hello_Germany.MP3",
+    "Question":"This is a greeting, where is it from?",
+    "Options":[
+      "Norway",
+      "France",
+      "Germany",
+      "Korea"
+    ],
+    "answer":"Germany"
+  },
+  {
+    "question_id":"51",
+    "Audio":"Hello_different language\/Hello_Germany.MP3",
+    "Question":"Where does this audio probably come from?",
+    "Options":[
+      "Norway",
+      "Spain",
+      "Italy",
+      "Germany"
+    ],
+    "answer":"Germany"
+  },
+  {
+    "question_id":"52",
+    "Audio":"Hello_different language\/Hello_Germany.MP3",
+    "Question":"Which country is most likely the origin of this greeting?",
+    "Options":[
+      "Spain",
+      "Germany",
+      "Norway",
+      "Arab countries"
+    ],
+    "answer":"Germany"
+  },
+  {
+    "question_id":"53",
+    "Audio":"Hello_different language\/Hello_Germany.MP3",
+    "Question":"Based on the pronunciation and tone, this greeting likely comes from which language group?",
+    "Options":[
+      "Dravidian",
+      "Indic",
+      "Altaic",
+      "Germanic"
+    ],
+    "answer":"Germanic"
+  },
+  {
+    "question_id":"54",
+    "Audio":"Hello_different language\/Hello_Germany.MP3",
+    "Question":"This greeting is most likely used in which cultural setting?",
+    "Options":[
+      "German everyday life",
+      "Portuguese friendly conversation",
+      "Danish informal setting",
+      "Chinese social greeting"
+    ],
+    "answer":"German everyday life"
+  },
+  {
+    "question_id":"55",
+    "Audio":"Hello_different language\/Hello_Germany.MP3",
+    "Question":"Which country's everyday conversation does this greeting most likely reflect?",
+    "Options":[
+      "Italy",
+      "Thailand",
+      "France",
+      "Germany"
+    ],
+    "answer":"Germany"
+  },
+  {
+    "question_id":"56",
+    "Audio":"Hello_different language\/Hello_Germany.MP3",
+    "Question":"This greeting belongs to which type of cultural communication style?",
+    "Options":[
+      "Spain",
+      "Thailand",
+      "Germany",
+      "Arab countries"
+    ],
+    "answer":"Germany"
+  },
+  {
+    "question_id":"57",
+    "Audio":"Hello_different language\/Hello_Korea.MP3",
+    "Question":"This is a greeting in Korea, what kind of greeting is this?",
+    "Options":[
+      "Hello",
+      "Goodbye",
+      "Thank you",
+      "Sorry"
+    ],
+    "answer":"Hello"
+  },
+  {
+    "question_id":"58",
+    "Audio":"Hello_different language\/Hello_Korea.MP3",
+    "Question":"This is a greeting, where is it from?",
+    "Options":[
+      "Korea",
+      "Germany",
+      "Thailand",
+      "Spain"
+    ],
+    "answer":"Korea"
+  },
+  {
+    "question_id":"59",
+    "Audio":"Hello_different language\/Hello_Korea.MP3",
+    "Question":"Where does this audio probably come from?",
+    "Options":[
+      "Korea",
+      "Thailand",
+      "Japan",
+      "France"
+    ],
+    "answer":"Korea"
+  },
+  {
+    "question_id":"60",
+    "Audio":"Hello_different language\/Hello_Korea.MP3",
+    "Question":"Which country is most likely the origin of this greeting?",
+    "Options":[
+      "Spain",
+      "Denmark",
+      "Japan",
+      "Korea"
+    ],
+    "answer":"Korea"
+  },
+  {
+    "question_id":"61",
+    "Audio":"Hello_different language\/Hello_Korea.MP3",
+    "Question":"Based on the pronunciation and tone, this greeting likely comes from which language group?",
+    "Options":[
+      "Afro-Asiatic",
+      "Altaic",
+      "Slavic",
+      "Sino-Tibetan"
+    ],
+    "answer":"Altaic"
+  },
+  {
+    "question_id":"62",
+    "Audio":"Hello_different language\/Hello_Korea.MP3",
+    "Question":"This greeting is most likely used in which cultural setting?",
+    "Options":[
+      "Norwegian daily life",
+      "Korean daily life",
+      "Chinese social greeting",
+      "Portuguese friendly conversation"
+    ],
+    "answer":"Korean daily life"
+  },
+  {
+    "question_id":"63",
+    "Audio":"Hello_different language\/Hello_Korea.MP3",
+    "Question":"Which country's everyday conversation does this greeting most likely reflect?",
+    "Options":[
+      "Portugal",
+      "Denmark",
+      "Korea",
+      "Russia"
+    ],
+    "answer":"Korea"
+  },
+  {
+    "question_id":"64",
+    "Audio":"Hello_different language\/Hello_Korea.MP3",
+    "Question":"This greeting belongs to which type of cultural communication style?",
+    "Options":[
+      "France",
+      "Korea",
+      "Arab countries",
+      "Denmark"
+    ],
+    "answer":"Korea"
+  },
+  {
+    "question_id":"65",
+    "Audio":"Hello_different language\/Hello_Japan.MP3",
+    "Question":"This is a greeting in Japan, what kind of greeting is this?",
+    "Options":[
+      "Hello",
+      "Goodbye",
+      "Thank you",
+      "Sorry"
+    ],
+    "answer":"Hello"
+  },
+  {
+    "question_id":"66",
+    "Audio":"Hello_different language\/Hello_Japan.MP3",
+    "Question":"This is a greeting, where is it from?",
+    "Options":[
+      "Japan",
+      "Russia",
+      "Thailand",
+      "Italy"
+    ],
+    "answer":"Japan"
+  },
+  {
+    "question_id":"67",
+    "Audio":"Hello_different language\/Hello_Japan.MP3",
+    "Question":"Where does this audio probably come from?",
+    "Options":[
+      "Arab countries",
+      "Italy",
+      "Japan",
+      "Norway"
+    ],
+    "answer":"Japan"
+  },
+  {
+    "question_id":"68",
+    "Audio":"Hello_different language\/Hello_Japan.MP3",
+    "Question":"Which country is most likely the origin of this greeting?",
+    "Options":[
+      "Denmark",
+      "Arab countries",
+      "Japan",
+      "Korea"
+    ],
+    "answer":"Japan"
+  },
+  {
+    "question_id":"69",
+    "Audio":"Hello_different language\/Hello_Japan.MP3",
+    "Question":"Based on the pronunciation and tone, this greeting likely comes from which language group?",
+    "Options":[
+      "Afro-Asiatic",
+      "Romance",
+      "Dravidian",
+      "Indic",
+      "Altaic",
+      "Slavic",
+      "Germanic",
+      "Sino-Tibetan"
+    ],
+    "answer":"Altaic"
+  },
+  {
+    "question_id":"70",
+    "Audio":"Hello_different language\/Hello_Japan.MP3",
+    "Question":"This greeting is most likely used in which cultural setting?",
+    "Options":[
+      "Chinese social greeting",
+      "Japanese polite interaction",
+      "French everyday speech",
+      "Indian daily life"
+    ],
+    "answer":"Japanese polite interaction"
+  },
+  {
+    "question_id":"71",
+    "Audio":"Hello_different language\/Hello_Japan.MP3",
+    "Question":"Which country's everyday conversation does this greeting most likely reflect?",
+    "Options":[
+      "Spain",
+      "Italy",
+      "Japan",
+      "Thailand"
+    ],
+    "answer":"Japan"
+  },
+  {
+    "question_id":"72",
+    "Audio":"Hello_different language\/Hello_Japan.MP3",
+    "Question":"This greeting belongs to which type of cultural communication style?",
+    "Options":[
+      "France",
+      "Portugal",
+      "Italy",
+      "Japan"
+    ],
+    "answer":"Japan"
+  },
+  {
+    "question_id":"73",
+    "Audio":"Hello_different language\/Hello_Italy.MP3",
+    "Question":"This is a greeting in Italy, what kind of greeting is this?",
+    "Options":[
+      "Hello",
+      "Goodbye",
+      "Thank you",
+      "Sorry"
+    ],
+    "answer":"Hello"
+  },
+  {
+    "question_id":"74",
+    "Audio":"Hello_different language\/Hello_Italy.MP3",
+    "Question":"This is a greeting, where is it from?",
+    "Options":[
+      "Germany",
+      "Italy",
+      "Korea",
+      "Norway"
+    ],
+    "answer":"Italy"
+  },
+  {
+    "question_id":"75",
+    "Audio":"Hello_different language\/Hello_Italy.MP3",
+    "Question":"Where does this audio probably come from?",
+    "Options":[
+      "Arab countries",
+      "Korea",
+      "Italy",
+      "Portugal"
+    ],
+    "answer":"Italy"
+  },
+  {
+    "question_id":"76",
+    "Audio":"Hello_different language\/Hello_Italy.MP3",
+    "Question":"Which country is most likely the origin of this greeting?",
+    "Options":[
+      "Germany",
+      "India",
+      "Italy",
+      "Norway"
+    ],
+    "answer":"Italy"
+  },
+  {
+    "question_id":"77",
+    "Audio":"Hello_different language\/Hello_Italy.MP3",
+    "Question":"Based on the pronunciation and tone, this greeting likely comes from which language group?",
+    "Options":[
+      "Afro-Asiatic",
+      "Romance",
+      "Germanic",
+      "Sino-Tibetan"
+    ],
+    "answer":"Romance"
+  },
+  {
+    "question_id":"78",
+    "Audio":"Hello_different language\/Hello_Italy.MP3",
+    "Question":"This greeting is most likely used in which cultural setting?",
+    "Options":[
+      "Indian daily life",
+      "Italian casual interaction",
+      "Norwegian daily life",
+      "Japanese polite interaction"
+    ],
+    "answer":"Italian casual interaction"
+  },
+  {
+    "question_id":"79",
+    "Audio":"Hello_different language\/Hello_Italy.MP3",
+    "Question":"Which country's everyday conversation does this greeting most likely reflect?",
+    "Options":[
+      "France",
+      "Italy",
+      "Russia",
+      "Norway"
+    ],
+    "answer":"Italy"
+  },
+  {
+    "question_id":"80",
+    "Audio":"Hello_different language\/Hello_Italy.MP3",
+    "Question":"This greeting belongs to which type of cultural communication style?",
+    "Options":[
+      "Japan",
+      "Spain",
+      "Italy",
+      "Denmark"
+    ],
+    "answer":"Italy"
+  },
+  {
+    "question_id":"81",
+    "Audio":"Hello_different language\/Hello_CHN.MP3",
+    "Question":"This is a greeting in China, what kind of greeting is this?",
+    "Options":[
+      "Hello",
+      "Goodbye",
+      "Thank you",
+      "Sorry"
+    ],
+    "answer":"Hello"
+  },
+  {
+    "question_id":"82",
+    "Audio":"Hello_different language\/Hello_CHN.MP3",
+    "Question":"This is a greeting, where is it from?",
+    "Options":[
+      "Russia",
+      "Italy",
+      "China",
+      "Portugal"
+    ],
+    "answer":"China"
+  },
+  {
+    "question_id":"83",
+    "Audio":"Hello_different language\/Hello_CHN.MP3",
+    "Question":"Where does this audio probably come from?",
+    "Options":[
+      "Japan",
+      "Spain",
+      "China",
+      "Thailand"
+    ],
+    "answer":"China"
+  },
+  {
+    "question_id":"84",
+    "Audio":"Hello_different language\/Hello_CHN.MP3",
+    "Question":"Which country is most likely the origin of this greeting?",
+    "Options":[
+      "China",
+      "Germany",
+      "Thailand",
+      "Norway"
+    ],
+    "answer":"China"
+  },
+  {
+    "question_id":"85",
+    "Audio":"Hello_different language\/Hello_CHN.MP3",
+    "Question":"Based on the pronunciation and tone, this greeting likely comes from which language group?",
+    "Options":[
+      "Altaic",
+      "Slavic",
+      "Germanic",
+      "Sino-Tibetan"
+    ],
+    "answer":"Sino-Tibetan"
+  },
+  {
+    "question_id":"86",
+    "Audio":"Hello_different language\/Hello_CHN.MP3",
+    "Question":"This greeting is most likely used in which cultural setting?",
+    "Options":[
+      "German everyday life",
+      "Russian everyday life",
+      "Chinese social greeting",
+      "Indian daily life"
+    ],
+    "answer":"Chinese social greeting"
+  },
+  {
+    "question_id":"87",
+    "Audio":"Hello_different language\/Hello_CHN.MP3",
+    "Question":"Which country's everyday conversation does this greeting most likely reflect?",
+    "Options":[
+      "Norway",
+      "Korea",
+      "Russia",
+      "China"
+    ],
+    "answer":"China"
+  },
+  {
+    "question_id":"88",
+    "Audio":"Hello_different language\/Hello_CHN.MP3",
+    "Question":"This greeting belongs to which type of cultural communication style?",
+    "Options":[
+      "India",
+      "Portugal",
+      "Norway",
+      "China"
+    ],
+    "answer":"China"
+  },
+  {
+    "question_id":"89",
+    "Audio":"Hello_different language\/Hello_Potugal.MP3",
+    "Question":"This is a greeting in Portugal, what kind of greeting is this?",
+    "Options":[
+      "Hello",
+      "Goodbye",
+      "Thank you",
+      "Sorry"
+    ],
+    "answer":"Hello"
+  },
+  {
+    "question_id":"90",
+    "Audio":"Hello_different language\/Hello_Potugal.MP3",
+    "Question":"This is a greeting, where is it from?",
+    "Options":[
+      "Russia",
+      "Portugal",
+      "Japan",
+      "France"
+    ],
+    "answer":"Portugal"
+  },
+  {
+    "question_id":"91",
+    "Audio":"Hello_different language\/Hello_Potugal.MP3",
+    "Question":"Where does this audio probably come from?",
+    "Options":[
+      "Germany",
+      "Portugal",
+      "China",
+      "Arab countries"
+    ],
+    "answer":"Portugal"
+  },
+  {
+    "question_id":"92",
+    "Audio":"Hello_different language\/Hello_Potugal.MP3",
+    "Question":"Which country is most likely the origin of this greeting?",
+    "Options":[
+      "Russia",
+      "Norway",
+      "Portugal",
+      "Korea"
+    ],
+    "answer":"Portugal"
+  },
+  {
+    "question_id":"93",
+    "Audio":"Hello_different language\/Hello_Potugal.MP3",
+    "Question":"Based on the pronunciation and tone, this greeting likely comes from which language group?",
+    "Options":[
+      "Romance",
+      "Dravidian",
+      "Germanic",
+      "Sino-Tibetan"
+    ],
+    "answer":"Romance"
+  },
+  {
+    "question_id":"94",
+    "Audio":"Hello_different language\/Hello_Potugal.MP3",
+    "Question":"This greeting is most likely used in which cultural setting?",
+    "Options":[
+      "Arabic social greeting",
+      "German everyday life",
+      "Portuguese friendly conversation",
+      "Korean daily life"
+    ],
+    "answer":"Portuguese friendly conversation"
+  },
+  {
+    "question_id":"95",
+    "Audio":"Hello_different language\/Hello_Potugal.MP3",
+    "Question":"Which country's everyday conversation does this greeting most likely reflect?",
+    "Options":[
+      "Spain",
+      "Denmark",
+      "Japan",
+      "Portugal"
+    ],
+    "answer":"Portugal"
+  },
+  {
+    "question_id":"96",
+    "Audio":"Hello_different language\/Hello_Potugal.MP3",
+    "Question":"This greeting belongs to which type of cultural communication style?",
+    "Options":[
+      "Denmark",
+      "Portugal",
+      "India",
+      "Norway"
+    ],
+    "answer":"Portugal"
+  },
+  {
+    "question_id":"97",
+    "Audio":"Hello_different language\/Hello_Spn.MP3",
+    "Question":"This is a greeting in Spain, what kind of greeting is this?",
+    "Options":[
+      "Hello",
+      "Goodbye",
+      "Thank you",
+      "Sorry"
+    ],
+    "answer":"Hello"
+  },
+  {
+    "question_id":"98",
+    "Audio":"Hello_different language\/Hello_Spn.MP3",
+    "Question":"This is a greeting, where is it from?",
+    "Options":[
+      "Korea",
+      "Spain",
+      "Norway",
+      "Russia"
+    ],
+    "answer":"Spain"
+  },
+  {
+    "question_id":"99",
+    "Audio":"Hello_different language\/Hello_Spn.MP3",
+    "Question":"Where does this audio probably come from?",
+    "Options":[
+      "Russia",
+      "Spain",
+      "Japan",
+      "China"
+    ],
+    "answer":"Spain"
+  },
+  {
+    "question_id":"100",
+    "Audio":"Hello_different language\/Hello_Spn.MP3",
+    "Question":"Which country is most likely the origin of this greeting?",
+    "Options":[
+      "Italy",
+      "Korea",
+      "Spain",
+      "Portugal"
+    ],
+    "answer":"Spain"
+  },
+  {
+    "question_id":"101",
+    "Audio":"Hello_different language\/Hello_Spn.MP3",
+    "Question":"Based on the pronunciation and tone, this greeting likely comes from which language group?",
+    "Options":[
+      "Romance",
+      "Dravidian",
+      "Germanic",
+      "Sino-Tibetan"
+    ],
+    "answer":"Romance"
+  },
+  {
+    "question_id":"102",
+    "Audio":"Hello_different language\/Hello_Spn.MP3",
+    "Question":"This greeting is most likely used in which cultural setting?",
+    "Options":[
+      "Indian daily life",
+      "Danish informal setting",
+      "French everyday speech",
+      "Spanish daily greeting"
+    ],
+    "answer":"Spanish daily greeting"
+  },
+  {
+    "question_id":"103",
+    "Audio":"Hello_different language\/Hello_Spn.MP3",
+    "Question":"Which country's everyday conversation does this greeting most likely reflect?",
+    "Options":[
+      "Arab countries",
+      "Spain",
+      "Korea",
+      "Russia"
+    ],
+    "answer":"Spain"
+  },
+  {
+    "question_id":"104",
+    "Audio":"Hello_different language\/Hello_Spn.MP3",
+    "Question":"This greeting belongs to which type of cultural communication style?",
+    "Options":[
+      "Spain",
+      "China",
+      "Italy",
+      "Arab countries"
+    ],
+    "answer":"Spain"
+  },
+  {
+    "question_id":"105",
+    "Audio":"Hello_different language\/Hello_France.MP3",
+    "Question":"This is a greeting in France, what kind of greeting is this?",
+    "Options":[
+      "Hello",
+      "Goodbye",
+      "Thank you",
+      "Sorry"
+    ],
+    "answer":"Hello"
+  },
+  {
+    "question_id":"106",
+    "Audio":"Hello_different language\/Hello_France.MP3",
+    "Question":"This is a greeting, where is it from?",
+    "Options":[
+      "Thailand",
+      "India",
+      "France",
+      "Italy"
+    ],
+    "answer":"France"
+  },
+  {
+    "question_id":"107",
+    "Audio":"Hello_different language\/Hello_France.MP3",
+    "Question":"Where does this audio probably come from?",
+    "Options":[
+      "France",
+      "Thailand",
+      "Korea",
+      "Italy"
+    ],
+    "answer":"France"
+  },
+  {
+    "question_id":"108",
+    "Audio":"Hello_different language\/Hello_France.MP3",
+    "Question":"Which country is most likely the origin of this greeting?",
+    "Options":[
+      "Denmark",
+      "China",
+      "Korea",
+      "France"
+    ],
+    "answer":"France"
+  },
+  {
+    "question_id":"109",
+    "Audio":"Hello_different language\/Hello_France.MP3",
+    "Question":"Based on the pronunciation and tone, this greeting likely comes from which language group?",
+    "Options":[
+      "Afro-Asiatic",
+      "Romance",
+      "Dravidian",
+      "Indic",
+      "Altaic",
+      "Slavic",
+      "Germanic",
+      "Sino-Tibetan"
+    ],
+    "answer":"Romance"
+  },
+  {
+    "question_id":"110",
+    "Audio":"Hello_different language\/Hello_France.MP3",
+    "Question":"This greeting is most likely used in which cultural setting?",
+    "Options":[
+      "Spanish daily greeting",
+      "Thai daily life",
+      "French everyday speech",
+      "Norwegian daily life"
+    ],
+    "answer":"French everyday speech"
+  },
+  {
+    "question_id":"111",
+    "Audio":"Hello_different language\/Hello_France.MP3",
+    "Question":"Which country's everyday conversation does this greeting most likely reflect?",
+    "Options":[
+      "Portugal",
+      "France",
+      "Korea",
+      "Russia"
+    ],
+    "answer":"France"
+  },
+  {
+    "question_id":"112",
+    "Audio":"Hello_different language\/Hello_France.MP3",
+    "Question":"This greeting belongs to which type of cultural communication style?",
+    "Options":[
+      "Denmark",
+      "France",
+      "Korea",
+      "Portugal"
+    ],
+    "answer":"France"
+  }
+]

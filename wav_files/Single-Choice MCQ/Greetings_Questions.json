@@ -1,0 +1,884 @@
+[
+  {
+    "question_id": "1",
+    "Audio": "Hello_different language/Hello_Arabic.wav",
+    "Question": "This audio is most commonly used for which type of communication?",
+    "Options": [
+      "A. Hello",
+      "B. Please",
+      "C. Goodbye",
+      "D. Excuse me"
+    ],
+    "answer": "A",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "2",
+    "Audio": "Hello_different language/Hello_Arabic.wav",
+    "Question": "Which country's everyday conversation does this audio most likely reflect?",
+    "Options": [
+      "A. Canada",
+      "B. Arabic",
+      "C. Finland",
+      "D. Italy"
+    ],
+    "answer": "B",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "3",
+    "Audio": "Hello_different language/Hello_Arabic.wav",
+    "Question": "Based on the pronunciation and tone of this audio of greeting, this greeting likely comes from which language group?",
+    "Options": [
+      "A. Afro-Asiatic",
+      "B. Dravidian",
+      "C. Semitic",
+      "D. Tai-Kadai"
+    ],
+    "answer": "C",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "4",
+    "Audio": "Hello_different language/Hello_CHN.wav",
+    "Question": "What type of social interaction does this audio of greeting represent?",
+    "Options": [
+      "A. Excuse me",
+      "B. Thank you",
+      "C. Welcome",
+      "D. Hello"
+    ],
+    "answer": "D",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "5",
+    "Audio": "Hello_different language/Hello_CHN.wav",
+    "Question": "Which country's everyday conversation does this audio most likely reflect?",
+    "Options": [
+      "A. China",
+      "B. Australia",
+      "C. France",
+      "D. Korea"
+    ],
+    "answer": "A",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "6",
+    "Audio": "Hello_different language/Hello_CHN.wav",
+    "Question": "Based on the pronunciation and tone of this audio of greeting, this greeting likely comes from which language group?",
+    "Options": [
+      "A. Slavic",
+      "B. Sino-Tibetan",
+      "C. Japonic",
+      "D. Afro-Asiatic"
+    ],
+    "answer": "B",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "7",
+    "Audio": "Hello_different language/Hello_Denmark.wav",
+    "Question": "This is an audio in Denmark, what kind of greeting is this?",
+    "Options": [
+      "A. Thank you",
+      "B. Sorry",
+      "C. Hello",
+      "D. Please"
+    ],
+    "answer": "C",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "8",
+    "Audio": "Hello_different language/Hello_Denmark.wav",
+    "Question": "In which nation would you most likely hear this audio of greeting?",
+    "Options": [
+      "A. Hungary",
+      "B. Sweden",
+      "C. Turkey",
+      "D. Denmark"
+    ],
+    "answer": "D",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "9",
+    "Audio": "Hello_different language/Hello_Denmark.wav",
+    "Question": "This audio's linguistic characteristics suggest it belongs to which language family?",
+    "Options": [
+      "A. Germanic",
+      "B. Koreanic",
+      "C. Tai-Kadai",
+      "D. Austronesian"
+    ],
+    "answer": "A",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "10",
+    "Audio": "Hello_different language/Hello_France.wav",
+    "Question": "This is an audio in France, what kind of greeting is this?",
+    "Options": [
+      "A. Please",
+      "B. Hello",
+      "C. Welcome",
+      "D. Goodbye"
+    ],
+    "answer": "B",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "11",
+    "Audio": "Hello_different language/Hello_France.wav",
+    "Question": "In which nation would you most likely hear this audio of greeting?",
+    "Options": [
+      "A. Czech Republic",
+      "B. Canada",
+      "C. France",
+      "D. USA"
+    ],
+    "answer": "C",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "12",
+    "Audio": "Hello_different language/Hello_France.wav",
+    "Question": "This audio's linguistic characteristics suggest it belongs to which language family?",
+    "Options": [
+      "A. Austronesian",
+      "B. Germanic",
+      "C. Sino-Tibetan",
+      "D. Romance"
+    ],
+    "answer": "D",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "13",
+    "Audio": "Hello_different language/Hello_Germany.wav",
+    "Question": "What type of social interaction does this audio of greeting represent?",
+    "Options": [
+      "A. Hello",
+      "B. Please",
+      "C. Sorry",
+      "D. Thank you"
+    ],
+    "answer": "A",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "14",
+    "Audio": "Hello_different language/Hello_Germany.wav",
+    "Question": "The greeting in this audio is typically used in which country?",
+    "Options": [
+      "A. Thailand",
+      "B. Germany",
+      "C. Hungary",
+      "D. Spain"
+    ],
+    "answer": "B",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "15",
+    "Audio": "Hello_different language/Hello_Germany.wav",
+    "Question": "The phonetic patterns in this audio of greeting indicate which language group?",
+    "Options": [
+      "A. Slavic",
+      "B. Uralic",
+      "C. Germanic",
+      "D. Niger-Congo"
+    ],
+    "answer": "C",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "16",
+    "Audio": "Hello_different language/Hello_India.wav",
+    "Question": "This audio is most commonly used for which type of communication?",
+    "Options": [
+      "A. Thank you",
+      "B. Please",
+      "C. Sorry",
+      "D. Hello"
+    ],
+    "answer": "D",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "17",
+    "Audio": "Hello_different language/Hello_India.wav",
+    "Question": "In which nation would you most likely hear this audio of greeting?",
+    "Options": [
+      "A. India",
+      "B. Arabic",
+      "C. Russia",
+      "D. Finland"
+    ],
+    "answer": "A",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "18",
+    "Audio": "Hello_different language/Hello_India.wav",
+    "Question": "Based on the pronunciation and tone of this audio of greeting, this greeting likely comes from which language group?",
+    "Options": [
+      "A. Austronesian",
+      "B. Indo-Aryan",
+      "C. Slavic",
+      "D. Semitic"
+    ],
+    "answer": "B",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "19",
+    "Audio": "Hello_different language/Hello_Italy.wav",
+    "Question": "This audio is most commonly used for which type of communication?",
+    "Options": [
+      "A. Sorry",
+      "B. Please",
+      "C. Hello",
+      "D. Excuse me"
+    ],
+    "answer": "C",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "20",
+    "Audio": "Hello_different language/Hello_Italy.wav",
+    "Question": "In which nation would you most likely hear this audio of greeting?",
+    "Options": [
+      "A. India",
+      "B. Iran",
+      "C. Mexico",
+      "D. Italy"
+    ],
+    "answer": "D",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "21",
+    "Audio": "Hello_different language/Hello_Italy.wav",
+    "Question": "This audio's linguistic characteristics suggest it belongs to which language family?",
+    "Options": [
+      "A. Romance",
+      "B. Austronesian",
+      "C. Indo-Aryan",
+      "D. Tai-Kadai"
+    ],
+    "answer": "A",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "22",
+    "Audio": "Hello_different language/Hello_Japan.wav",
+    "Question": "This audio is most commonly used for which type of communication?",
+    "Options": [
+      "A. Sorry",
+      "B. Hello",
+      "C. Goodbye",
+      "D. Welcome"
+    ],
+    "answer": "B",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "23",
+    "Audio": "Hello_different language/Hello_Japan.wav",
+    "Question": "Which country's everyday conversation does this audio most likely reflect?",
+    "Options": [
+      "A. Czech Republic",
+      "B. Turkey",
+      "C. Japan",
+      "D. Netherlands"
+    ],
+    "answer": "C",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "24",
+    "Audio": "Hello_different language/Hello_Japan.wav",
+    "Question": "This audio's linguistic characteristics suggest it belongs to which language family?",
+    "Options": [
+      "A. Germanic",
+      "B. Austronesian",
+      "C. Uralic",
+      "D. Japonic"
+    ],
+    "answer": "D",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "25",
+    "Audio": "Hello_different language/Hello_Korea.wav",
+    "Question": "What type of social interaction does this audio of greeting represent?",
+    "Options": [
+      "A. Hello",
+      "B. Sorry",
+      "C. Welcome",
+      "D. Excuse me"
+    ],
+    "answer": "A",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "26",
+    "Audio": "Hello_different language/Hello_Korea.wav",
+    "Question": "In which nation would you most likely hear this audio of greeting?",
+    "Options": [
+      "A. China",
+      "B. Korea",
+      "C. Australia",
+      "D. Arabic"
+    ],
+    "answer": "B",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "27",
+    "Audio": "Hello_different language/Hello_Korea.wav",
+    "Question": "The phonetic patterns in this audio of greeting indicate which language group?",
+    "Options": [
+      "A. Tai-Kadai",
+      "B. Sino-Tibetan",
+      "C. Koreanic",
+      "D. Romance"
+    ],
+    "answer": "C",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "28",
+    "Audio": "Hello_different language/Hello_Norway.wav",
+    "Question": "This is an audio in Norway, what kind of greeting is this?",
+    "Options": [
+      "A. Welcome",
+      "B. Please",
+      "C. Goodbye",
+      "D. Hello"
+    ],
+    "answer": "D",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "29",
+    "Audio": "Hello_different language/Hello_Norway.wav",
+    "Question": "Which country's everyday conversation does this audio most likely reflect?",
+    "Options": [
+      "A. Norway",
+      "B. Egypt",
+      "C. Finland",
+      "D. China"
+    ],
+    "answer": "A",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "30",
+    "Audio": "Hello_different language/Hello_Norway.wav",
+    "Question": "The phonetic patterns in this audio of greeting indicate which language group?",
+    "Options": [
+      "A. Koreanic",
+      "B. Germanic",
+      "C. Austronesian",
+      "D. Sino-Tibetan"
+    ],
+    "answer": "B",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "31",
+    "Audio": "Hello_different language/Hello_Potugal.wav",
+    "Question": "This audio is most commonly used for which type of communication?",
+    "Options": [
+      "A. Excuse me",
+      "B. Welcome",
+      "C. Hello",
+      "D. Thank you"
+    ],
+    "answer": "C",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "32",
+    "Audio": "Hello_different language/Hello_Potugal.wav",
+    "Question": "Which country's everyday conversation does this audio most likely reflect?",
+    "Options": [
+      "A. Egypt",
+      "B. Spain",
+      "C. Australia",
+      "D. Portugal"
+    ],
+    "answer": "D",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "33",
+    "Audio": "Hello_different language/Hello_Potugal.wav",
+    "Question": "This audio's linguistic characteristics suggest it belongs to which language family?",
+    "Options": [
+      "A. Romance",
+      "B. Germanic",
+      "C. Niger-Congo",
+      "D. Uralic"
+    ],
+    "answer": "A",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "34",
+    "Audio": "Hello_different language/Hello_Russia.wav",
+    "Question": "This is an audio in Russia, what kind of greeting is this?",
+    "Options": [
+      "A. Welcome",
+      "B. Hello",
+      "C. Excuse me",
+      "D. Thank you"
+    ],
+    "answer": "B",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "35",
+    "Audio": "Hello_different language/Hello_Russia.wav",
+    "Question": "The greeting in this audio is typically used in which country?",
+    "Options": [
+      "A. China",
+      "B. Canada",
+      "C. Russia",
+      "D. Japan"
+    ],
+    "answer": "C",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "36",
+    "Audio": "Hello_different language/Hello_Russia.wav",
+    "Question": "Based on the pronunciation and tone of this audio of greeting, this greeting likely comes from which language group?",
+    "Options": [
+      "A. Tai-Kadai",
+      "B. Semitic",
+      "C. Celtic",
+      "D. Slavic"
+    ],
+    "answer": "D",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "37",
+    "Audio": "Hello_different language/Hello_Spn.wav",
+    "Question": "This is an audio in Spain, what kind of greeting is this?",
+    "Options": [
+      "A. Hello",
+      "B. Please",
+      "C. Sorry",
+      "D. Excuse me"
+    ],
+    "answer": "A",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "38",
+    "Audio": "Hello_different language/Hello_Spn.wav",
+    "Question": "In which nation would you most likely hear this audio of greeting?",
+    "Options": [
+      "A. Portugal",
+      "B. Spain",
+      "C. Australia",
+      "D. Egypt"
+    ],
+    "answer": "B",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "39",
+    "Audio": "Hello_different language/Hello_Spn.wav",
+    "Question": "The phonetic patterns in this audio of greeting indicate which language group?",
+    "Options": [
+      "A. Dravidian",
+      "B. Afro-Asiatic",
+      "C. Romance",
+      "D. Celtic"
+    ],
+    "answer": "C",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "40",
+    "Audio": "Hello_different language/Hello_Thailand.wav",
+    "Question": "What type of social interaction does this audio of greeting represent?",
+    "Options": [
+      "A. Please",
+      "B. Thank you",
+      "C. Welcome",
+      "D. Hello"
+    ],
+    "answer": "D",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "41",
+    "Audio": "Hello_different language/Hello_Thailand.wav",
+    "Question": "In which nation would you most likely hear this audio of greeting?",
+    "Options": [
+      "A. Thailand",
+      "B. Australia",
+      "C. Netherlands",
+      "D. Czech Republic"
+    ],
+    "answer": "A",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "42",
+    "Audio": "Hello_different language/Hello_Thailand.wav",
+    "Question": "The phonetic patterns in this audio of greeting indicate which language group?",
+    "Options": [
+      "A. Uralic",
+      "B. Tai-Kadai",
+      "C. Sino-Tibetan",
+      "D. Romance"
+    ],
+    "answer": "B",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "43",
+    "Audio": "Goodbye in different language/Goodbye_France.WAV",
+    "Question": "This is an audio in France, what kind of greeting is this?",
+    "Options": [
+      "A. Please",
+      "B. Welcome",
+      "C. Goodbye",
+      "D. Excuse me"
+    ],
+    "answer": "C",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "44",
+    "Audio": "Goodbye in different language/Goodbye_France.WAV",
+    "Question": "The greeting in this audio is typically used in which country?",
+    "Options": [
+      "A. Brazil",
+      "B. Thailand",
+      "C. Portugal",
+      "D. France"
+    ],
+    "answer": "D",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "45",
+    "Audio": "Goodbye in different language/Goodbye_France.WAV",
+    "Question": "Based on the pronunciation and tone of this audio of greeting, this greeting likely comes from which language group?",
+    "Options": [
+      "A. Romance",
+      "B. Germanic",
+      "C. Sino-Tibetan",
+      "D. Japonic"
+    ],
+    "answer": "A",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "46",
+    "Audio": "Goodbye in different language/Goodbye_Germany.WAV",
+    "Question": "What type of social interaction does this audio of greeting represent?",
+    "Options": [
+      "A. Hello",
+      "B. Goodbye",
+      "C. Sorry",
+      "D. Please"
+    ],
+    "answer": "B",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "47",
+    "Audio": "Goodbye in different language/Goodbye_Germany.WAV",
+    "Question": "In which nation would you most likely hear this audio of greeting?",
+    "Options": [
+      "A. India",
+      "B. Korea",
+      "C. Germany",
+      "D. China"
+    ],
+    "answer": "C",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "48",
+    "Audio": "Goodbye in different language/Goodbye_Germany.WAV",
+    "Question": "Based on the pronunciation and tone of this audio of greeting, this greeting likely comes from which language group?",
+    "Options": [
+      "A. Slavic",
+      "B. Koreanic",
+      "C. Japonic",
+      "D. Germanic"
+    ],
+    "answer": "D",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "49",
+    "Audio": "Goodbye in different language/Goodbye_Japan.WAV",
+    "Question": "This is an audio in Japan, what kind of greeting is this?",
+    "Options": [
+      "A. Goodbye",
+      "B. Welcome",
+      "C. Please",
+      "D. Thank you"
+    ],
+    "answer": "A",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "50",
+    "Audio": "Goodbye in different language/Goodbye_Japan.WAV",
+    "Question": "In which nation would you most likely hear this audio of greeting?",
+    "Options": [
+      "A. Finland",
+      "B. Japan",
+      "C. Iran",
+      "D. Australia"
+    ],
+    "answer": "B",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "51",
+    "Audio": "Goodbye in different language/Goodbye_Japan.WAV",
+    "Question": "The phonetic patterns in this audio of greeting indicate which language group?",
+    "Options": [
+      "A. Koreanic",
+      "B. Afro-Asiatic",
+      "C. Japonic",
+      "D. Tai-Kadai"
+    ],
+    "answer": "C",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "52",
+    "Audio": "Goodbye in different language/Goodbye_Korea.WAV",
+    "Question": "This audio is most commonly used for which type of communication?",
+    "Options": [
+      "A. Please",
+      "B. Sorry",
+      "C. Welcome",
+      "D. Goodbye"
+    ],
+    "answer": "D",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "53",
+    "Audio": "Goodbye in different language/Goodbye_Korea.WAV",
+    "Question": "The greeting in this audio is typically used in which country?",
+    "Options": [
+      "A. Korea",
+      "B. Australia",
+      "C. Portugal",
+      "D. China"
+    ],
+    "answer": "A",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "54",
+    "Audio": "Goodbye in different language/Goodbye_Korea.WAV",
+    "Question": "Based on the pronunciation and tone of this audio of greeting, this greeting likely comes from which language group?",
+    "Options": [
+      "A. Japonic",
+      "B. Koreanic",
+      "C. Sino-Tibetan",
+      "D. Slavic"
+    ],
+    "answer": "B",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "55",
+    "Audio": "Goodbye in different language/Goodbye_Russia.WAV",
+    "Question": "This audio is most commonly used for which type of communication?",
+    "Options": [
+      "A. Sorry",
+      "B. Excuse me",
+      "C. Goodbye",
+      "D. Hello"
+    ],
+    "answer": "C",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "56",
+    "Audio": "Goodbye in different language/Goodbye_Russia.WAV",
+    "Question": "Which country's everyday conversation does this audio most likely reflect?",
+    "Options": [
+      "A. India",
+      "B. UK",
+      "C. USA",
+      "D. Russia"
+    ],
+    "answer": "D",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "57",
+    "Audio": "Goodbye in different language/Goodbye_Russia.WAV",
+    "Question": "The phonetic patterns in this audio of greeting indicate which language group?",
+    "Options": [
+      "A. Slavic",
+      "B. Tai-Kadai",
+      "C. Uralic",
+      "D. Germanic"
+    ],
+    "answer": "A",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "58",
+    "Audio": "Goodbye in different language/Goodbye _Spain.WAV",
+    "Question": "What type of social interaction does this audio of greeting represent?",
+    "Options": [
+      "A. Thank you",
+      "B. Goodbye",
+      "C. Welcome",
+      "D. Please"
+    ],
+    "answer": "B",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "59",
+    "Audio": "Goodbye in different language/Goodbye _Spain.WAV",
+    "Question": "Which country's everyday conversation does this audio most likely reflect?",
+    "Options": [
+      "A. Czech Republic",
+      "B. Egypt",
+      "C. Spain",
+      "D. Iran"
+    ],
+    "answer": "C",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "60",
+    "Audio": "Goodbye in different language/Goodbye _Spain.WAV",
+    "Question": "The phonetic patterns in this audio of greeting indicate which language group?",
+    "Options": [
+      "A. Celtic",
+      "B. Slavic",
+      "C. Koreanic",
+      "D. Romance"
+    ],
+    "answer": "D",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "61",
+    "Audio": "Goodbye in different language/Goobye_Italy.WAV",
+    "Question": "This is an audio in Italy, what kind of greeting is this?",
+    "Options": [
+      "A. Goodbye",
+      "B. Welcome",
+      "C. Please",
+      "D. Thank you"
+    ],
+    "answer": "A",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "62",
+    "Audio": "Goodbye in different language/Goobye_Italy.WAV",
+    "Question": "In which nation would you most likely hear this audio of greeting?",
+    "Options": [
+      "A. Korea",
+      "B. Italy",
+      "C. Thailand",
+      "D. Arabic"
+    ],
+    "answer": "B",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  },
+  {
+    "question_id": "63",
+    "Audio": "Goodbye in different language/Goobye_Italy.WAV",
+    "Question": "This audio's linguistic characteristics suggest it belongs to which language family?",
+    "Options": [
+      "A. Dravidian",
+      "B. Sino-Tibetan",
+      "C. Romance",
+      "D. Afro-Asiatic"
+    ],
+    "answer": "C",
+    "audio_type": "greeting",
+    "question_type": "MCQ"
+  }
+]

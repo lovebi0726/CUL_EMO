@@ -1,0 +1,426 @@
+{
+  "total_files": 52,
+  "total_duration_seconds": 67.37,
+  "total_duration_minutes": 1.12,
+  "average_duration_seconds": 1.3,
+  "average_duration_minutes": 0.02,
+  "min_duration_seconds": 0.73,
+  "max_duration_seconds": 2.04,
+  "min_duration_file": "Cat_Brazil.wav",
+  "max_duration_file": "Bird_Sweden.wav",
+  "category_statistics": {
+    "Animal sounds_frog": {
+      "file_count": 5,
+      "total_duration_seconds": 6.35,
+      "total_duration_minutes": 0.11,
+      "average_duration_seconds": 1.27,
+      "average_duration_minutes": 0.02,
+      "min_duration_seconds": 0.86,
+      "max_duration_seconds": 1.83
+    },
+    "Animals sound_cow": {
+      "file_count": 4,
+      "total_duration_seconds": 6.09,
+      "total_duration_minutes": 0.1,
+      "average_duration_seconds": 1.52,
+      "average_duration_minutes": 0.03,
+      "min_duration_seconds": 1.07,
+      "max_duration_seconds": 1.75
+    },
+    "Animals sound_bird": {
+      "file_count": 4,
+      "total_duration_seconds": 6.11,
+      "total_duration_minutes": 0.1,
+      "average_duration_seconds": 1.53,
+      "average_duration_minutes": 0.03,
+      "min_duration_seconds": 1.07,
+      "max_duration_seconds": 2.04
+    },
+    "Animal sounds_mouse": {
+      "file_count": 3,
+      "total_duration_seconds": 3.68,
+      "total_duration_minutes": 0.06,
+      "average_duration_seconds": 1.23,
+      "average_duration_minutes": 0.02,
+      "min_duration_seconds": 1.04,
+      "max_duration_seconds": 1.36
+    },
+    "Animal sounds_pig": {
+      "file_count": 4,
+      "total_duration_seconds": 5.36,
+      "total_duration_minutes": 0.09,
+      "average_duration_seconds": 1.34,
+      "average_duration_minutes": 0.02,
+      "min_duration_seconds": 0.99,
+      "max_duration_seconds": 1.62
+    },
+    "Animal sounds_duck": {
+      "file_count": 9,
+      "total_duration_seconds": 10.08,
+      "total_duration_minutes": 0.17,
+      "average_duration_seconds": 1.12,
+      "average_duration_minutes": 0.02,
+      "min_duration_seconds": 0.76,
+      "max_duration_seconds": 1.7
+    },
+    "Animal sounds_goat": {
+      "file_count": 4,
+      "total_duration_seconds": 5.77,
+      "total_duration_minutes": 0.1,
+      "average_duration_seconds": 1.44,
+      "average_duration_minutes": 0.02,
+      "min_duration_seconds": 1.12,
+      "max_duration_seconds": 1.67
+    },
+    "Animal sounds_cock": {
+      "file_count": 2,
+      "total_duration_seconds": 2.98,
+      "total_duration_minutes": 0.05,
+      "average_duration_seconds": 1.49,
+      "average_duration_minutes": 0.02,
+      "min_duration_seconds": 1.12,
+      "max_duration_seconds": 1.85
+    },
+    "Animals sound_dog": {
+      "file_count": 4,
+      "total_duration_seconds": 5.22,
+      "total_duration_minutes": 0.09,
+      "average_duration_seconds": 1.31,
+      "average_duration_minutes": 0.02,
+      "min_duration_seconds": 1.23,
+      "max_duration_seconds": 1.44
+    },
+    "Animals sound_Bee": {
+      "file_count": 6,
+      "total_duration_seconds": 7.44,
+      "total_duration_minutes": 0.12,
+      "average_duration_seconds": 1.24,
+      "average_duration_minutes": 0.02,
+      "min_duration_seconds": 0.89,
+      "max_duration_seconds": 1.91
+    },
+    "Animals sound_cat": {
+      "file_count": 7,
+      "total_duration_seconds": 8.28,
+      "total_duration_minutes": 0.14,
+      "average_duration_seconds": 1.18,
+      "average_duration_minutes": 0.02,
+      "min_duration_seconds": 0.73,
+      "max_duration_seconds": 1.67
+    }
+  },
+  "all_files": [
+    {
+      "file": "Frog_Germany.wav",
+      "category": "Animal sounds_frog",
+      "duration_seconds": 1.31,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Frog_Italy.wav",
+      "category": "Animal sounds_frog",
+      "duration_seconds": 1.83,
+      "duration_minutes": 0.03
+    },
+    {
+      "file": "Frog_Brazil.wav",
+      "category": "Animal sounds_frog",
+      "duration_seconds": 0.86,
+      "duration_minutes": 0.01
+    },
+    {
+      "file": "Frog_arabic.wav",
+      "category": "Animal sounds_frog",
+      "duration_seconds": 0.91,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Frog_Turkey.wav",
+      "category": "Animal sounds_frog",
+      "duration_seconds": 1.44,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Cow_Eng.wav",
+      "category": "Animals sound_cow",
+      "duration_seconds": 1.67,
+      "duration_minutes": 0.03
+    },
+    {
+      "file": "Cow_Japan.wav",
+      "category": "Animals sound_cow",
+      "duration_seconds": 1.07,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Cow_Sweden.wav",
+      "category": "Animals sound_cow",
+      "duration_seconds": 1.59,
+      "duration_minutes": 0.03
+    },
+    {
+      "file": "Cow_CHN.wav",
+      "category": "Animals sound_cow",
+      "duration_seconds": 1.75,
+      "duration_minutes": 0.03
+    },
+    {
+      "file": "Bird_Sweden.wav",
+      "category": "Animals sound_bird",
+      "duration_seconds": 2.04,
+      "duration_minutes": 0.03
+    },
+    {
+      "file": "Bird_ChN.wav",
+      "category": "Animals sound_bird",
+      "duration_seconds": 1.85,
+      "duration_minutes": 0.03
+    },
+    {
+      "file": "Bird_Eng.wav",
+      "category": "Animals sound_bird",
+      "duration_seconds": 1.15,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Bird_Japan.wav",
+      "category": "Animals sound_bird",
+      "duration_seconds": 1.07,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Mouse_Eng.wav",
+      "category": "Animal sounds_mouse",
+      "duration_seconds": 1.36,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Mouse_Japan.wav",
+      "category": "Animal sounds_mouse",
+      "duration_seconds": 1.04,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Mouse_CHN.wav",
+      "category": "Animal sounds_mouse",
+      "duration_seconds": 1.28,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Pig_Sweden.wav",
+      "category": "Animal sounds_pig",
+      "duration_seconds": 1.62,
+      "duration_minutes": 0.03
+    },
+    {
+      "file": "Pig_CHN.wav",
+      "category": "Animal sounds_pig",
+      "duration_seconds": 0.99,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Pig_Japan.wav",
+      "category": "Animal sounds_pig",
+      "duration_seconds": 1.44,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Pig_Eng.wav",
+      "category": "Animal sounds_pig",
+      "duration_seconds": 1.31,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Duck_CHN.wav",
+      "category": "Animal sounds_duck",
+      "duration_seconds": 0.91,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Duck_Japan.wav",
+      "category": "Animal sounds_duck",
+      "duration_seconds": 1.38,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Duck_Turkey.wav",
+      "category": "Animal sounds_duck",
+      "duration_seconds": 1.07,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Duck_Italy.wav",
+      "category": "Duck_similar",
+      "duration_seconds": 1.07,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Duck_Germany.wav",
+      "category": "Duck_similar",
+      "duration_seconds": 0.86,
+      "duration_minutes": 0.01
+    },
+    {
+      "file": "Duck_USA.wav",
+      "category": "Duck_similar",
+      "duration_seconds": 1.28,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Duck_Eng.wav",
+      "category": "Duck_similar",
+      "duration_seconds": 1.7,
+      "duration_minutes": 0.03
+    },
+    {
+      "file": "Duck_Brazil.wav",
+      "category": "Duck_similar",
+      "duration_seconds": 0.76,
+      "duration_minutes": 0.01
+    },
+    {
+      "file": "Duck_Arabic.wav",
+      "category": "Duck_similar",
+      "duration_seconds": 1.04,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Goat_Sweden.wav",
+      "category": "Animal sounds_goat",
+      "duration_seconds": 1.38,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Goat_Eng.wav",
+      "category": "Animal sounds_goat",
+      "duration_seconds": 1.12,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Goat_CHN.wav",
+      "category": "Animal sounds_goat",
+      "duration_seconds": 1.67,
+      "duration_minutes": 0.03
+    },
+    {
+      "file": "Goat_Japan.wav",
+      "category": "Animal sounds_goat",
+      "duration_seconds": 1.59,
+      "duration_minutes": 0.03
+    },
+    {
+      "file": "cock_USA.wav",
+      "category": "Animal sounds_cock",
+      "duration_seconds": 1.12,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "cock_Sweden.wav",
+      "category": "Animal sounds_cock",
+      "duration_seconds": 1.85,
+      "duration_minutes": 0.03
+    },
+    {
+      "file": "Dog_Sweden.wav",
+      "category": "Animals sound_dog",
+      "duration_seconds": 1.28,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Dog_Japan.wav",
+      "category": "Animals sound_dog",
+      "duration_seconds": 1.44,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Dog_CHN.wav",
+      "category": "Animals sound_dog",
+      "duration_seconds": 1.23,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Dog_Eng.wav",
+      "category": "Animals sound_dog",
+      "duration_seconds": 1.28,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Bee_Germany.wav",
+      "category": "Animals sound_Bee",
+      "duration_seconds": 1.07,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Bee_Arabic.wav",
+      "category": "Bee_similar",
+      "duration_seconds": 1.28,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Bee_Turkey.wav",
+      "category": "Bee_similar",
+      "duration_seconds": 0.91,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Bee_Brazil.wav",
+      "category": "Bee_similar",
+      "duration_seconds": 0.89,
+      "duration_minutes": 0.01
+    },
+    {
+      "file": "Bee_USA.wav",
+      "category": "Bee_similar",
+      "duration_seconds": 1.91,
+      "duration_minutes": 0.03
+    },
+    {
+      "file": "Bee_Italy.wav",
+      "category": "Bee_similar",
+      "duration_seconds": 1.38,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Cat_Japan.wav",
+      "category": "Animals sound_cat",
+      "duration_seconds": 1.67,
+      "duration_minutes": 0.03
+    },
+    {
+      "file": "Cat_CHN.wav",
+      "category": "Cat_similar",
+      "duration_seconds": 1.28,
+      "duration_minutes": 0.02
+    },
+    {
+      "file": "Cat_Germany.wav",
+      "category": "Cat_similar",
+      "duration_seconds": 0.84,
+      "duration_minutes": 0.01
+    },
+    {
+      "file": "Cat_Eng.wav",
+      "category": "Cat_similar",
+      "duration_seconds": 1.51,
+      "duration_minutes": 0.03
+    },
+    {
+      "file": "Cat_USA.wav",
+      "category": "Cat_similar",
+      "duration_seconds": 1.51,
+      "duration_minutes": 0.03
+    },
+    {
+      "file": "Cat_Brazil.wav",
+      "category": "Cat_similar",
+      "duration_seconds": 0.73,
+      "duration_minutes": 0.01
+    },
+    {
+      "file": "Cat_Arabic.wav",
+      "category": "Cat_similar",
+      "duration_seconds": 0.73,
+      "duration_minutes": 0.01
+    }
+  ]
+}

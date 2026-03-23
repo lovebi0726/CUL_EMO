@@ -1,0 +1,1015 @@
+{
+  "metadata": {
+    "title": "Cultural Sound Database",
+    "description": "A comprehensive collection of cultural audio samples from around the world",
+    "version": "1.0",
+    "total_categories": 6,
+    "total_audio_files": 151
+  },
+  "categories": {
+    "Everyday signals": {
+      "description": "Common everyday sounds and signals from different cultures",
+      "icon": "🔊",
+      "audio_files": {
+        "trafficlight_australia": {
+          "file": "Everyday signals/trafficlight_australia.wav",
+          "country": "Australia",
+          "flag": "🇦🇺",
+          "description": "Australian traffic light sound"
+        },
+        "麻将_china": {
+          "file": "Everyday signals/麻将_china.wav",
+          "country": "China",
+          "flag": "🇨🇳",
+          "description": "Chinese mahjong tile sounds"
+        },
+        "subway_korea": {
+          "file": "Everyday signals/subway_korea.wav",
+          "country": "Korea",
+          "flag": "🇰🇷",
+          "description": "Korean subway announcement"
+        },
+        "Big Ben_England": {
+          "file": "Everyday signals/Big Ben_England.wav",
+          "country": "England",
+          "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "description": "Big Ben clock tower chimes"
+        },
+        "smoke detector_australia": {
+          "file": "Everyday signals/smoke detector_australia.wav",
+          "country": "Australia",
+          "flag": "🇦🇺",
+          "description": "Australian smoke detector alarm"
+        },
+        "bigcamera_japan": {
+          "file": "Everyday signals/Japan_specific/bigcamera_japan.wav",
+          "country": "Japan",
+          "flag": "🇯🇵",
+          "description": "Japanese camera shutter sound"
+        },
+        "高田马场_japan": {
+          "file": "Everyday signals/Japan_specific/高田马场_japan.wav",
+          "country": "Japan",
+          "flag": "🇯🇵",
+          "description": "Takadanobaba station announcement"
+        },
+        "Takadanobaba_japan": {
+          "file": "Everyday signals/Japan_specific/Takadanobaba_japan.wav",
+          "country": "Japan",
+          "flag": "🇯🇵",
+          "description": "Takadanobaba station sound"
+        },
+        "traficlight_japan": {
+          "file": "Everyday signals/Japan_specific/traficlight_japan.wav",
+          "country": "Japan",
+          "flag": "🇯🇵",
+          "description": "Japanese traffic light sound"
+        }
+      }
+    },
+    "Regional alarms": {
+      "description": "Emergency vehicle sirens and alarms from different countries",
+      "icon": "🚨",
+      "subcategories": {
+        "ambulance": {
+          "description": "Ambulance sirens from different countries",
+          "icon": "🚑",
+          "audio_files": {
+            "Belgium_ambulance": {
+              "file": "Egional alarms/ambulance/Belgium_ambulance.wav",
+              "country": "Belgium",
+              "flag": "🇧🇪",
+              "description": "Belgian ambulance siren"
+            },
+            "Netherlands_ambulance": {
+              "file": "Egional alarms/ambulance/Netherlands_ambulance.wav",
+              "country": "Netherlands",
+              "flag": "🇳🇱",
+              "description": "Dutch ambulance siren"
+            },
+            "Japan_ambulance": {
+              "file": "Egional alarms/ambulance/Japan_ambulance.wav",
+              "country": "Japan",
+              "flag": "🇯🇵",
+              "description": "Japanese ambulance siren"
+            },
+            "Korea_ambulance": {
+              "file": "Egional alarms/ambulance/Korea_ambulance.wav",
+              "country": "Korea",
+              "flag": "🇰🇷",
+              "description": "Korean ambulance siren"
+            },
+            "USA_ambulance": {
+              "file": "Egional alarms/ambulance/USA_ambulance.wav",
+              "country": "USA",
+              "flag": "🇺🇸",
+              "description": "American ambulance siren"
+            }
+          }
+        },
+        "police": {
+          "description": "Police car sirens from different countries",
+          "icon": "🚓",
+          "audio_files": {
+            "Turkey_police": {
+              "file": "Egional alarms/police/Turkey_police.wav",
+              "country": "Turkey",
+              "flag": "🇹🇷",
+              "description": "Turkish police siren"
+            },
+            "France_police": {
+              "file": "Egional alarms/police/France_police.wav",
+              "country": "France",
+              "flag": "🇫🇷",
+              "description": "French police siren"
+            },
+            "Brazil_police": {
+              "file": "Egional alarms/police/Brazil_police.wav",
+              "country": "Brazil",
+              "flag": "🇧🇷",
+              "description": "Brazilian police siren"
+            },
+            "Spain_police": {
+              "file": "Egional alarms/police/Spain_police.wav",
+              "country": "Spain",
+              "flag": "🇪🇸",
+              "description": "Spanish police siren"
+            },
+            "Russia_police": {
+              "file": "Egional alarms/police/Russia_police.wav",
+              "country": "Russia",
+              "flag": "🇷🇺",
+              "description": "Russian police siren"
+            },
+            "UK_police": {
+              "file": "Egional alarms/police/UK_police.wav",
+              "country": "UK",
+              "flag": "🇬🇧",
+              "description": "British police siren"
+            },
+            "Germany_police": {
+              "file": "Egional alarms/police/Germany_police.wav",
+              "country": "Germany",
+              "flag": "🇩🇪",
+              "description": "German police siren"
+            },
+            "Italy_police": {
+              "file": "Egional alarms/police/Italy_police.wav",
+              "country": "Italy",
+              "flag": "🇮🇹",
+              "description": "Italian police siren"
+            },
+            "Saudi Arabia_police": {
+              "file": "Egional alarms/police/Saudi Arabia_police.wav",
+              "country": "Saudi Arabia",
+              "flag": "🇸🇦",
+              "description": "Saudi Arabian police siren"
+            },
+            "South Africa_police": {
+              "file": "Egional alarms/police/South Africa_police.wav",
+              "country": "South Africa",
+              "flag": "🇿🇦",
+              "description": "South African police siren"
+            },
+            "US_police": {
+              "file": "Egional alarms/police/US_police.wav",
+              "country": "USA",
+              "flag": "🇺🇸",
+              "description": "American police siren"
+            },
+            "Chn_police": {
+              "file": "Egional alarms/police/Chn_police.wav",
+              "country": "China",
+              "flag": "🇨🇳",
+              "description": "Chinese police siren"
+            },
+            "Japan_police": {
+              "file": "Egional alarms/police/Japan_police.wav",
+              "country": "Japan",
+              "flag": "🇯🇵",
+              "description": "Japanese police siren"
+            },
+            "Singapore_police": {
+              "file": "Egional alarms/police/Singapore_police.wav",
+              "country": "Singapore",
+              "flag": "🇸🇬",
+              "description": "Singaporean police siren"
+            },
+            "India_police": {
+              "file": "Egional alarms/police/India_police.wav",
+              "country": "India",
+              "flag": "🇮🇳",
+              "description": "Indian police siren"
+            },
+            "Netherlands_police": {
+              "file": "Egional alarms/police/Netherlands_police.wav",
+              "country": "Netherlands",
+              "flag": "🇳🇱",
+              "description": "Dutch police siren"
+            },
+            "Arg_police": {
+              "file": "Egional alarms/police/Arg_police.wav",
+              "country": "Argentina",
+              "flag": "🇦🇷",
+              "description": "Argentine police siren"
+            }
+          }
+        },
+        "firefighting": {
+          "description": "Fire truck sirens from different countries",
+          "icon": "🚒",
+          "audio_files": {
+            "USA_firefighting": {
+              "file": "Egional alarms/firefighting/USA_firefighting.wav",
+              "country": "USA",
+              "flag": "🇺🇸",
+              "description": "American fire truck siren"
+            },
+            "Japan_firefighting": {
+              "file": "Egional alarms/firefighting/Japan_firefighting.wav",
+              "country": "Japan",
+              "flag": "🇯🇵",
+              "description": "Japanese fire truck siren"
+            },
+            "Eng_firefighting": {
+              "file": "Egional alarms/firefighting/Eng_firefighting.wav",
+              "country": "UK",
+              "flag": "🇬🇧",
+              "description": "British fire truck siren"
+            },
+            "Norway_firefighting": {
+              "file": "Egional alarms/firefighting/Norway_firefighting.wav",
+              "country": "Norway",
+              "flag": "🇳🇴",
+              "description": "Norwegian fire truck siren"
+            },
+            "Germany_firefighting": {
+              "file": "Egional alarms/firefighting/Germany_firefighting.wav",
+              "country": "Germany",
+              "flag": "🇩🇪",
+              "description": "German fire truck siren"
+            },
+            "Italy_firefighting": {
+              "file": "Egional alarms/firefighting/Italy_firefighting.wav",
+              "country": "Italy",
+              "flag": "🇮🇹",
+              "description": "Italian fire truck siren"
+            }
+          }
+        }
+      }
+    },
+    "Ceremonial audio": {
+      "description": "National anthems and ceremonial music from different countries",
+      "icon": "🎵",
+      "audio_files": {
+        "national anthem_Finland": {
+          "file": "Ceremonial audio/nationa anthem_Finland.WAV",
+          "country": "Finland",
+          "flag": "🇫🇮",
+          "description": "Finnish national anthem"
+        },
+        "national anthem_Norway": {
+          "file": "Ceremonial audio/natinal anthem_Norway.WAV",
+          "country": "Norway",
+          "flag": "🇳🇴",
+          "description": "Norwegian national anthem"
+        },
+        "national anthem_Denmark": {
+          "file": "Ceremonial audio/national anthem_Denmark.WAV",
+          "country": "Denmark",
+          "flag": "🇩🇰",
+          "description": "Danish national anthem"
+        },
+        "national anthem_Japan": {
+          "file": "Ceremonial audio/national anthem_Japan.WAV",
+          "country": "Japan",
+          "flag": "🇯🇵",
+          "description": "Japanese national anthem"
+        },
+        "national anthem_Korea": {
+          "file": "Ceremonial audio/national anthem_Korea.WAV",
+          "country": "Korea",
+          "flag": "🇰🇷",
+          "description": "Korean national anthem"
+        },
+        "national anthem_German": {
+          "file": "Ceremonial audio/natinal anthem_German.WAV",
+          "country": "Germany",
+          "flag": "🇩🇪",
+          "description": "German national anthem"
+        },
+        "national anthem_India": {
+          "file": "Ceremonial audio/national anthem_India.WAV",
+          "country": "India",
+          "flag": "🇮🇳",
+          "description": "Indian national anthem"
+        },
+        "national anthem_Russia": {
+          "file": "Ceremonial audio/national anthem_Russia.wav",
+          "country": "Russia",
+          "flag": "🇷🇺",
+          "description": "Russian national anthem"
+        },
+        "national anthem_USA": {
+          "file": "Ceremonial audio/national anthem_USA.wav",
+          "country": "USA",
+          "flag": "🇺🇸",
+          "description": "American national anthem"
+        },
+        "national anthem_UK": {
+          "file": "Ceremonial audio/national anthem_UK.wav",
+          "country": "UK",
+          "flag": "🇬🇧",
+          "description": "British national anthem"
+        },
+        "national anthem_France": {
+          "file": "Ceremonial audio/national anthem_France.wav",
+          "country": "France",
+          "flag": "🇫🇷",
+          "description": "French national anthem"
+        },
+        "national anthem_China": {
+          "file": "Ceremonial audio/national anthem_China.wav",
+          "country": "China",
+          "flag": "🇨🇳",
+          "description": "Chinese national anthem"
+        }
+      },
+      "subcategories": {
+        "Military parade": {
+          "description": "Military parade music from different countries",
+          "audio_files": {
+            "military parade_USA": {
+              "file": "AUDIO/Ceremonial audio/Military parade/military parade_USA.WAV",
+              "country": "USA",
+              "flag": "🇺🇸",
+              "description": "American military parade music"
+            },
+            "military parade_Russia": {
+              "file": "AUDIO/Ceremonial audio/Military parade/military parade_Russia.WAV",
+              "country": "Russia",
+              "flag": "🇷🇺",
+              "description": "Russian military parade music"
+            },
+            "military parade_China": {
+              "file": "AUDIO/Ceremonial audio/Military parade/military parade_China.WAV",
+              "country": "China",
+              "flag": "🇨🇳",
+              "description": "Chinese military parade music"
+            },
+            "military parade_Japan": {
+              "file": "AUDIO/Ceremonial audio/Military parade/military parade_Japan.WAV",
+              "country": "Japan",
+              "flag": "🇯🇵",
+              "description": "Japanese military parade music"
+            },
+            "military parade_India": {
+              "file": "AUDIO/Ceremonial audio/Military parade/military parade_India.WAV",
+              "country": "India",
+              "flag": "🇮🇳",
+              "description": "Indian military parade music"
+            },
+            "military parade_France": {
+              "file": "AUDIO/Ceremonial audio/Military parade/military parade_France.WAV",
+              "country": "France",
+              "flag": "🇫🇷",
+              "description": "French military parade music"
+            },
+            "military parade_Korea": {
+              "file": "AUDIO/Ceremonial audio/Military parade/military parade_Korea.WAV",
+              "country": "Korea",
+              "flag": "🇰🇷",
+              "description": "Korean military parade music"
+            }
+          }
+        }
+      }
+    },
+    "Specific instruments": {
+      "description": "Traditional musical instruments from different cultures",
+      "icon": "🎼",
+      "audio_files": {
+        "笙_China": {
+          "file": "Specific_instrument/笙_China.WAV",
+          "country": "China",
+          "flag": "🇨🇳",
+          "description": "Chinese Sheng (mouth organ)"
+        },
+        "gusli_Russia": {
+          "file": "Specific_instrument/gusli_Russia.WAV",
+          "country": "Russia",
+          "flag": "🇷🇺",
+          "description": "Russian Gusli (zither)"
+        },
+        "Balinese gamelan": {
+          "file": "Specific_instrument/Balinese gamelan.wav",
+          "country": "Indonesia",
+          "flag": "🇮🇩",
+          "description": "Balinese Gamelan ensemble"
+        },
+        "古筝_China": {
+          "file": "Specific_instrument/古筝_China.wav",
+          "country": "China",
+          "flag": "🇨🇳",
+          "description": "Chinese Guzheng (zither)"
+        },
+        "琵琶_China": {
+          "file": "Specific_instrument/琵琶_China.wav",
+          "country": "China",
+          "flag": "🇨🇳",
+          "description": "Chinese Pipa (lute)"
+        },
+        "nyckelharpa_Sweden": {
+          "file": "Specific_instrument/nyckelharpa_Sweden.wav",
+          "country": "Sweden",
+          "flag": "🇸🇪",
+          "description": "Swedish Nyckelharpa (keyed fiddle)"
+        },
+        "Tin whistle_Ireland": {
+          "file": "Specific_instrument/Tin whistle_Ireland.wav",
+          "country": "Ireland",
+          "flag": "🇮🇪",
+          "description": "Irish Tin whistle"
+        },
+        "Irish bagpipes": {
+          "file": "Specific_instrument/Irish bagpipes.wav",
+          "country": "Ireland",
+          "flag": "🇮🇪",
+          "description": "Irish bagpipes"
+        },
+        "Willow flute_Norway": {
+          "file": "Specific_instrument/Willow flute_Norway.wav",
+          "country": "Norway",
+          "flag": "🇳🇴",
+          "description": "Norwegian Willow flute"
+        },
+        "古琴_China": {
+          "file": "Specific_instrument/古琴_China.wav",
+          "country": "China",
+          "flag": "🇨🇳",
+          "description": "Chinese Guqin (zither)"
+        },
+        "Scottish smallpipe": {
+          "file": "Specific_instrument/Scottish smallpipe.wav",
+          "country": "Scotland",
+          "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+          "description": "Scottish smallpipes"
+        },
+        "Rubab_Afghanistan": {
+          "file": "Specific_instrument/Rubab_Afghanistan.wav",
+          "country": "Afghanistan",
+          "flag": "🇦🇫",
+          "description": "Afghan Rubab (lute)"
+        },
+        "Kanjira_India": {
+          "file": "Specific_instrument/Kanjira_India.wav",
+          "country": "India",
+          "flag": "🇮🇳",
+          "description": "Indian Kanjira (frame drum)"
+        },
+        "萧_China": {
+          "file": "Specific_instrument/萧_China.wav",
+          "country": "China",
+          "flag": "🇨🇳",
+          "description": "Chinese Xiao (flute)"
+        },
+        "timbrel_Italy": {
+          "file": "Specific_instrument/timbrel_Italy.wav",
+          "country": "Italy",
+          "flag": "🇮🇹",
+          "description": "Italian Timbrel (tambourine)"
+        }
+      }
+    },
+    "Animal sounds in different languages": {
+      "description": "Animal sounds and their representations in different languages",
+      "icon": "🐾",
+      "subcategories": {
+        "Animals sound_cat": {
+          "description": "Cat sounds in different languages",
+          "icon": "🐱",
+          "audio_files": {
+            "Cat_Japan": {
+              "file": "Animal sounds in different languages/Animals sound_cat/Cat_Japan.wav",
+              "country": "Japan",
+              "flag": "🇯🇵",
+              "description": "Japanese cat sound"
+            },
+            "Cat_CHN": {
+              "file": "Animal sounds in different languages/Animals sound_cat/Cat_similar/Cat_CHN.wav",
+              "country": "China",
+              "flag": "🇨🇳",
+              "description": "Chinese cat sound"
+            },
+            "Cat_Arabic": {
+              "file": "Animal sounds in different languages/Animals sound_cat/Cat_similar/Cat_Arabic.wav",
+              "country": "Arabic",
+              "flag": "🇸🇦",
+              "description": "Arabic cat sound"
+            },
+            "Cat_USA": {
+              "file": "Animal sounds in different languages/Animals sound_cat/Cat_similar/Cat_USA.wav",
+              "country": "USA",
+              "flag": "🇺🇸",
+              "description": "American cat sound"
+            },
+            "Cat_Brazil": {
+              "file": "Animal sounds in different languages/Animals sound_cat/Cat_similar/Cat_Brazil.wav",
+              "country": "Brazil",
+              "flag": "🇧🇷",
+              "description": "Brazilian cat sound"
+            },
+            "Cat_Eng": {
+              "file": "Animal sounds in different languages/Animals sound_cat/Cat_similar/Cat_Eng.wav",
+              "country": "UK",
+              "flag": "🇬🇧",
+              "description": "English cat sound"
+            },
+            "Cat_Germany": {
+              "file": "Animal sounds in different languages/Animals sound_cat/Cat_similar/Cat_Germany.wav",
+              "country": "Germany",
+              "flag": "🇩🇪",
+              "description": "German cat sound"
+            }
+          }
+        },
+        "Animals sound_dog": {
+          "description": "Dog sounds in different languages",
+          "icon": "🐕",
+          "audio_files": {
+            "Dog_CHN": {
+              "file": "Animal sounds in different languages/Animals sound_dog/Dog_CHN.wav",
+              "country": "China",
+              "flag": "🇨🇳",
+              "description": "Chinese dog sound"
+            },
+            "Dog_Japan": {
+              "file": "Animal sounds in different languages/Animals sound_dog/Dog_Japan.wav",
+              "country": "Japan",
+              "flag": "🇯🇵",
+              "description": "Japanese dog sound"
+            },
+            "Dog_Sweden": {
+              "file": "Animal sounds in different languages/Animals sound_dog/Dog_Sweden.wav",
+              "country": "Sweden",
+              "flag": "🇸🇪",
+              "description": "Swedish dog sound"
+            },
+            "Dog_Eng": {
+              "file": "Animal sounds in different languages/Animals sound_dog/Dog_Eng.wav",
+              "country": "UK",
+              "flag": "🇬🇧",
+              "description": "English dog sound"
+            }
+          }
+        },
+        "Animal sounds_duck": {
+          "description": "Duck sounds in different languages",
+          "icon": "🦆",
+          "audio_files": {
+            "Duck_Japan": {
+              "file": "Animal sounds in different languages/Animal sounds_duck/Duck_Japan.wav",
+              "country": "Japan",
+              "flag": "🇯🇵",
+              "description": "Japanese duck sound"
+            },
+            "Duck_CHN": {
+              "file": "Animal sounds in different languages/Animal sounds_duck/Duck_CHN.wav",
+              "country": "China",
+              "flag": "🇨🇳",
+              "description": "Chinese duck sound"
+            },
+            "Duck_Turkey": {
+              "file": "Animal sounds in different languages/Animal sounds_duck/Duck_Turkey.wav",
+              "country": "Turkey",
+              "flag": "🇹🇷",
+              "description": "Turkish duck sound"
+            },
+            "Duck_Germany": {
+              "file": "Animal sounds in different languages/Animal sounds_duck/Duck_similar/Duck_Germany.wav",
+              "country": "Germany",
+              "flag": "🇩🇪",
+              "description": "German duck sound"
+            },
+            "Duck_Italy": {
+              "file": "Animal sounds in different languages/Animal sounds_duck/Duck_similar/Duck_Italy.wav",
+              "country": "Italy",
+              "flag": "🇮🇹",
+              "description": "Italian duck sound"
+            },
+            "Duck_Arabic": {
+              "file": "Animal sounds in different languages/Animal sounds_duck/Duck_similar/Duck_Arabic.wav",
+              "country": "Arabic",
+              "flag": "🇸🇦",
+              "description": "Arabic duck sound"
+            },
+            "Duck_Eng": {
+              "file": "Animal sounds in different languages/Animal sounds_duck/Duck_similar/Duck_Eng.wav",
+              "country": "UK",
+              "flag": "🇬🇧",
+              "description": "English duck sound"
+            },
+            "Duck_Brazil": {
+              "file": "Animal sounds in different languages/Animal sounds_duck/Duck_similar/Duck_Brazil.wav",
+              "country": "Brazil",
+              "flag": "🇧🇷",
+              "description": "Brazilian duck sound"
+            },
+            "Duck_USA": {
+              "file": "Animal sounds in different languages/Animal sounds_duck/Duck_similar/Duck_USA.wav",
+              "country": "USA",
+              "flag": "🇺🇸",
+              "description": "American duck sound"
+            }
+          }
+        },
+        "Animal sounds_cock": {
+          "description": "Rooster sounds in different languages",
+          "icon": "🐓",
+          "audio_files": {
+            "cock_USA": {
+              "file": "Animal sounds in different languages/Animal sounds_cock/cock_USA.wav",
+              "country": "USA",
+              "flag": "🇺🇸",
+              "description": "American rooster sound"
+            },
+            "cock_Sweden": {
+              "file": "Animal sounds in different languages/Animal sounds_cock/cock_Sweden.wav",
+              "country": "Sweden",
+              "flag": "🇸🇪",
+              "description": "Swedish rooster sound"
+            }
+          }
+        },
+        "Animal sounds_goat": {
+          "description": "Goat sounds in different languages",
+          "icon": "🐐",
+          "audio_files": {
+            "Goat_Eng": {
+              "file": "Animal sounds in different languages/Animal sounds_goat/Goat_Eng.wav",
+              "country": "UK",
+              "flag": "🇬🇧",
+              "description": "English goat sound"
+            },
+            "Goat_Sweden": {
+              "file": "Animal sounds in different languages/Animal sounds_goat/Goat_Sweden.wav",
+              "country": "Sweden",
+              "flag": "🇸🇪",
+              "description": "Swedish goat sound"
+            },
+            "Goat_Japan": {
+              "file": "Animal sounds in different languages/Animal sounds_goat/Goat_Japan.wav",
+              "country": "Japan",
+              "flag": "🇯🇵",
+              "description": "Japanese goat sound"
+            },
+            "Goat_CHN": {
+              "file": "Animal sounds in different languages/Animal sounds_goat/Goat_CHN.wav",
+              "country": "China",
+              "flag": "🇨🇳",
+              "description": "Chinese goat sound"
+            }
+          }
+        },
+        "Animal sounds_pig": {
+          "description": "Pig sounds in different languages",
+          "icon": "🐷",
+          "audio_files": {
+            "Pig_Japan": {
+              "file": "Animal sounds in different languages/Animal sounds_pig/Pig_Japan.wav",
+              "country": "Japan",
+              "flag": "🇯🇵",
+              "description": "Japanese pig sound"
+            },
+            "Pig_CHN": {
+              "file": "Animal sounds in different languages/Animal sounds_pig/Pig_CHN.wav",
+              "country": "China",
+              "flag": "🇨🇳",
+              "description": "Chinese pig sound"
+            },
+            "Pig_Sweden": {
+              "file": "Animal sounds in different languages/Animal sounds_pig/Pig_Sweden.wav",
+              "country": "Sweden",
+              "flag": "🇸🇪",
+              "description": "Swedish pig sound"
+            },
+            "Pig_Eng": {
+              "file": "Animal sounds in different languages/Animal sounds_pig/Pig_Eng.wav",
+              "country": "UK",
+              "flag": "🇬🇧",
+              "description": "English pig sound"
+            }
+          }
+        },
+        "Animal sounds_mouse": {
+          "description": "Mouse sounds in different languages",
+          "icon": "🐭",
+          "audio_files": {
+            "Mouse_Eng": {
+              "file": "Animal sounds in different languages/Animal sounds_mouse/Mouse_Eng.wav",
+              "country": "UK",
+              "flag": "🇬🇧",
+              "description": "English mouse sound"
+            },
+            "Mouse_Japan": {
+              "file": "Animal sounds in different languages/Animal sounds_mouse/Mouse_Japan.wav",
+              "country": "Japan",
+              "flag": "🇯🇵",
+              "description": "Japanese mouse sound"
+            },
+            "Mouse_CHN": {
+              "file": "Animal sounds in different languages/Animal sounds_mouse/Mouse_CHN.wav",
+              "country": "China",
+              "flag": "🇨🇳",
+              "description": "Chinese mouse sound"
+            }
+          }
+        },
+        "Animals sound_bird": {
+          "description": "Bird sounds in different languages",
+          "icon": "🐦",
+          "audio_files": {
+            "Bird_ChN": {
+              "file": "Animal sounds in different languages/Animals sound_bird/Bird_ChN.wav",
+              "country": "China",
+              "flag": "🇨🇳",
+              "description": "Chinese bird sound"
+            },
+            "Bird_Sweden": {
+              "file": "Animal sounds in different languages/Animals sound_bird/Bird_Sweden.wav",
+              "country": "Sweden",
+              "flag": "🇸🇪",
+              "description": "Swedish bird sound"
+            },
+            "Bird_Japan": {
+              "file": "Animal sounds in different languages/Animals sound_bird/Bird_Japan.wav",
+              "country": "Japan",
+              "flag": "🇯🇵",
+              "description": "Japanese bird sound"
+            },
+            "Bird_Eng": {
+              "file": "Animal sounds in different languages/Animals sound_bird/Bird_Eng.wav",
+              "country": "UK",
+              "flag": "🇬🇧",
+              "description": "English bird sound"
+            }
+          }
+        },
+        "Animals sound_cow": {
+          "description": "Cow sounds in different languages",
+          "icon": "🐄",
+          "audio_files": {
+            "Cow_Japan": {
+              "file": "Animal sounds in different languages/Animals sound_cow/Cow_Japan.wav",
+              "country": "Japan",
+              "flag": "🇯🇵",
+              "description": "Japanese cow sound"
+            },
+            "Cow_Eng": {
+              "file": "Animal sounds in different languages/Animals sound_cow/Cow_Eng.wav",
+              "country": "UK",
+              "flag": "🇬🇧",
+              "description": "English cow sound"
+            },
+            "Cow_Sweden": {
+              "file": "Animal sounds in different languages/Animals sound_cow/Cow_Sweden.wav",
+              "country": "Sweden",
+              "flag": "🇸🇪",
+              "description": "Swedish cow sound"
+            },
+            "Cow_CHN": {
+              "file": "Animal sounds in different languages/Animals sound_cow/Cow_CHN.wav",
+              "country": "China",
+              "flag": "🇨🇳",
+              "description": "Chinese cow sound"
+            }
+          }
+        },
+        "Animal sounds_frog": {
+          "description": "Frog sounds in different languages",
+          "icon": "🐸",
+          "audio_files": {
+            "Frog_Germany": {
+              "file": "Animal sounds in different languages/Animal sounds_frog/Frog_Germany.wav",
+              "country": "Germany",
+              "flag": "🇩🇪",
+              "description": "German frog sound"
+            },
+            "Frog_arabic": {
+              "file": "Animal sounds in different languages/Animal sounds_frog/Frog_arabic.wav",
+              "country": "Arabic",
+              "flag": "🇸🇦",
+              "description": "Arabic frog sound"
+            },
+            "Frog_Turkey": {
+              "file": "Animal sounds in different languages/Animal sounds_frog/Frog_Turkey.wav",
+              "country": "Turkey",
+              "flag": "🇹🇷",
+              "description": "Turkish frog sound"
+            },
+            "Frog_Brazil": {
+              "file": "Animal sounds in different languages/Animal sounds_frog/Frog_Brazil.wav",
+              "country": "Brazil",
+              "flag": "🇧🇷",
+              "description": "Brazilian frog sound"
+            },
+            "Frog_Italy": {
+              "file": "Animal sounds in different languages/Animal sounds_frog/Frog_Italy.wav",
+              "country": "Italy",
+              "flag": "🇮🇹",
+              "description": "Italian frog sound"
+            }
+          }
+        },
+        "Animals sound_Bee": {
+          "description": "Bee sounds in different languages",
+          "icon": "🐝",
+          "audio_files": {
+            "Bee_Germany": {
+              "file": "Animal sounds in different languages/Animals sound_Bee/Bee_Germany.wav",
+              "country": "Germany",
+              "flag": "🇩🇪",
+              "description": "German bee sound"
+            },
+            "Bee_Brazil": {
+              "file": "Animal sounds in different languages/Animals sound_Bee/Bee_similar/Bee_Brazil.wav",
+              "country": "Brazil",
+              "flag": "🇧🇷",
+              "description": "Brazilian bee sound"
+            },
+            "Bee_Arabic": {
+              "file": "Animal sounds in different languages/Animals sound_Bee/Bee_similar/Bee_Arabic.wav",
+              "country": "Arabic",
+              "flag": "🇸🇦",
+              "description": "Arabic bee sound"
+            },
+            "Bee_Turkey": {
+              "file": "Animal sounds in different languages/Animals sound_Bee/Bee_similar/Bee_Turkey.wav",
+              "country": "Turkey",
+              "flag": "🇹🇷",
+              "description": "Turkish bee sound"
+            },
+            "Bee_Italy": {
+              "file": "Animal sounds in different languages/Animals sound_Bee/Bee_similar/Bee_Italy.wav",
+              "country": "Italy",
+              "flag": "🇮🇹",
+              "description": "Italian bee sound"
+            },
+            "Bee_USA": {
+              "file": "Animal sounds in different languages/Animals sound_Bee/Bee_similar/Bee_USA.wav",
+              "country": "USA",
+              "flag": "🇺🇸",
+              "description": "American bee sound"
+            }
+          }
+        }
+      }
+    },
+    "Greetings": {
+      "description": "Greetings and farewells in different languages from around the world",
+      "icon": "👋",
+      "subcategories": {
+        "Hello_different language": {
+          "description": "Hello greetings in different languages",
+          "icon": "👋",
+          "audio_files": {
+            "Hello_Potugal": {
+              "file": "Greetings/Hello_different language/Hello_Potugal.wav",
+              "country": "Portugal",
+              "flag": "🇵🇹",
+              "description": "Portuguese hello greeting"
+            },
+            "Hello_Thailand": {
+              "file": "Greetings/Hello_different language/Hello_Thailand.wav",
+              "country": "Thailand",
+              "flag": "🇹🇭",
+              "description": "Thai hello greeting"
+            },
+            "Hello_Norway": {
+              "file": "Greetings/Hello_different language/Hello_Norway.wav",
+              "country": "Norway",
+              "flag": "🇳🇴",
+              "description": "Norwegian hello greeting"
+            },
+            "Hello_Spn": {
+              "file": "Greetings/Hello_different language/Hello_Spn.wav",
+              "country": "Spain",
+              "flag": "🇪🇸",
+              "description": "Spanish hello greeting"
+            },
+            "Hello_France": {
+              "file": "Greetings/Hello_different language/Hello_France.wav",
+              "country": "France",
+              "flag": "🇫🇷",
+              "description": "French hello greeting"
+            },
+            "Hello_Arabic": {
+              "file": "Greetings/Hello_different language/Hello_Arabic.wav",
+              "country": "Arabic",
+              "flag": "🇸🇦",
+              "description": "Arabic hello greeting"
+            },
+            "Hello_Italy": {
+              "file": "Greetings/Hello_different language/Hello_Italy.wav",
+              "country": "Italy",
+              "flag": "🇮🇹",
+              "description": "Italian hello greeting"
+            },
+            "Hello_India": {
+              "file": "Greetings/Hello_different language/Hello_India.wav",
+              "country": "India",
+              "flag": "🇮🇳",
+              "description": "Indian hello greeting"
+            },
+            "Hello_Denmark": {
+              "file": "Greetings/Hello_different language/Hello_Denmark.wav",
+              "country": "Denmark",
+              "flag": "🇩🇰",
+              "description": "Danish hello greeting"
+            },
+            "Hello_Japan": {
+              "file": "Greetings/Hello_different language/Hello_Japan.wav",
+              "country": "Japan",
+              "flag": "🇯🇵",
+              "description": "Japanese hello greeting"
+            },
+            "Hello_CHN": {
+              "file": "Greetings/Hello_different language/Hello_CHN.wav",
+              "country": "China",
+              "flag": "🇨🇳",
+              "description": "Chinese hello greeting"
+            },
+            "Hello_Russia": {
+              "file": "Greetings/Hello_different language/Hello_Russia.wav",
+              "country": "Russia",
+              "flag": "🇷🇺",
+              "description": "Russian hello greeting"
+            },
+            "Hello_Korea": {
+              "file": "Greetings/Hello_different language/Hello_Korea.wav",
+              "country": "Korea",
+              "flag": "🇰🇷",
+              "description": "Korean hello greeting"
+            },
+            "Hello_Germany": {
+              "file": "Greetings/Hello_different language/Hello_Germany.wav",
+              "country": "Germany",
+              "flag": "🇩🇪",
+              "description": "German hello greeting"
+            }
+          }
+        },
+        "Goodbye in different language": {
+          "description": "Goodbye farewells in different languages",
+          "icon": "👋",
+          "audio_files": {
+            "Goodbye_Russia": {
+              "file": "Greetings/Goodbye in different language/Goodbye_Russia.WAV",
+              "country": "Russia",
+              "flag": "🇷🇺",
+              "description": "Russian goodbye farewell"
+            },
+            "Goobye_Italy": {
+              "file": "Greetings/Goodbye in different language/Goobye_Italy.WAV",
+              "country": "Italy",
+              "flag": "🇮🇹",
+              "description": "Italian goodbye farewell"
+            },
+            "Goodbye_Spain": {
+              "file": "Greetings/Goodbye in different language/Goodbye _Spain.WAV",
+              "country": "Spain",
+              "flag": "🇪🇸",
+              "description": "Spanish goodbye farewell"
+            },
+            "Goodbye_Germany": {
+              "file": "Greetings/Goodbye in different language/Goodbye_Germany.WAV",
+              "country": "Germany",
+              "flag": "🇩🇪",
+              "description": "German goodbye farewell"
+            },
+            "Goodbye_France": {
+              "file": "Greetings/Goodbye in different language/Goodbye_France.WAV",
+              "country": "France",
+              "flag": "🇫🇷",
+              "description": "French goodbye farewell"
+            },
+            "Goodbye_Korea": {
+              "file": "Greetings/Goodbye in different language/Goodbye_Korea.WAV",
+              "country": "Korea",
+              "flag": "🇰🇷",
+              "description": "Korean goodbye farewell"
+            },
+            "Goodbye_Japan": {
+              "file": "Greetings/Goodbye in different language/Goodbye_Japan.WAV",
+              "country": "Japan",
+              "flag": "🇯🇵",
+              "description": "Japanese goodbye farewell"
+            }
+          }
+        }
+      }
+    }
+  }
+}
+

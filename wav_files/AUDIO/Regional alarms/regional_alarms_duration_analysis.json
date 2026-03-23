@@ -1,0 +1,210 @@
+{
+  "total_files": 28,
+  "total_duration_seconds": 284.03,
+  "total_duration_minutes": 4.73,
+  "average_duration_seconds": 10.14,
+  "average_duration_minutes": 0.17,
+  "min_duration_seconds": 3.58,
+  "max_duration_seconds": 34.72,
+  "min_duration_file": "Japan_police.wav",
+  "max_duration_file": "USA_firefighting.wav",
+  "category_statistics": {
+    "police": {
+      "file_count": 17,
+      "total_duration_seconds": 85.45,
+      "total_duration_minutes": 1.42,
+      "average_duration_seconds": 5.03,
+      "average_duration_minutes": 0.08,
+      "min_duration_seconds": 3.58,
+      "max_duration_seconds": 8.59
+    },
+    "firefighting": {
+      "file_count": 6,
+      "total_duration_seconds": 155.64,
+      "total_duration_minutes": 2.59,
+      "average_duration_seconds": 25.94,
+      "average_duration_minutes": 0.43,
+      "min_duration_seconds": 19.33,
+      "max_duration_seconds": 34.72
+    },
+    "ambulance": {
+      "file_count": 5,
+      "total_duration_seconds": 42.94,
+      "total_duration_minutes": 0.72,
+      "average_duration_seconds": 8.59,
+      "average_duration_minutes": 0.14,
+      "min_duration_seconds": 5.59,
+      "max_duration_seconds": 12.17
+    }
+  },
+  "all_files": [
+    {
+      "file": "Saudi Arabia_police.wav",
+      "category": "police",
+      "duration_seconds": 4.88,
+      "duration_minutes": 0.08
+    },
+    {
+      "file": "Germany_police.wav",
+      "category": "police",
+      "duration_seconds": 6.87,
+      "duration_minutes": 0.11
+    },
+    {
+      "file": "Italy_police.wav",
+      "category": "police",
+      "duration_seconds": 3.63,
+      "duration_minutes": 0.06
+    },
+    {
+      "file": "Russia_police.wav",
+      "category": "police",
+      "duration_seconds": 3.79,
+      "duration_minutes": 0.06
+    },
+    {
+      "file": "UK_police.wav",
+      "category": "police",
+      "duration_seconds": 5.25,
+      "duration_minutes": 0.09
+    },
+    {
+      "file": "Spain_police.wav",
+      "category": "police",
+      "duration_seconds": 5.25,
+      "duration_minutes": 0.09
+    },
+    {
+      "file": "Brazil_police.wav",
+      "category": "police",
+      "duration_seconds": 3.87,
+      "duration_minutes": 0.06
+    },
+    {
+      "file": "Turkey_police.wav",
+      "category": "police",
+      "duration_seconds": 4.68,
+      "duration_minutes": 0.08
+    },
+    {
+      "file": "France_police.wav",
+      "category": "police",
+      "duration_seconds": 4.34,
+      "duration_minutes": 0.07
+    },
+    {
+      "file": "Arg_police.wav",
+      "category": "police",
+      "duration_seconds": 4.13,
+      "duration_minutes": 0.07
+    },
+    {
+      "file": "Netherlands_police.wav",
+      "category": "police",
+      "duration_seconds": 4.68,
+      "duration_minutes": 0.08
+    },
+    {
+      "file": "Singapore_police.wav",
+      "category": "police",
+      "duration_seconds": 6.17,
+      "duration_minutes": 0.1
+    },
+    {
+      "file": "India_police.wav",
+      "category": "police",
+      "duration_seconds": 4.44,
+      "duration_minutes": 0.07
+    },
+    {
+      "file": "Japan_police.wav",
+      "category": "police",
+      "duration_seconds": 3.58,
+      "duration_minutes": 0.06
+    },
+    {
+      "file": "Chn_police.wav",
+      "category": "police",
+      "duration_seconds": 6.82,
+      "duration_minutes": 0.11
+    },
+    {
+      "file": "US_police.wav",
+      "category": "police",
+      "duration_seconds": 8.59,
+      "duration_minutes": 0.14
+    },
+    {
+      "file": "South Africa_police.wav",
+      "category": "police",
+      "duration_seconds": 4.49,
+      "duration_minutes": 0.07
+    },
+    {
+      "file": "Norway_firefighting.wav",
+      "category": "firefighting",
+      "duration_seconds": 23.72,
+      "duration_minutes": 0.4
+    },
+    {
+      "file": "Eng_firefighting.wav",
+      "category": "firefighting",
+      "duration_seconds": 31.3,
+      "duration_minutes": 0.52
+    },
+    {
+      "file": "USA_firefighting.wav",
+      "category": "firefighting",
+      "duration_seconds": 34.72,
+      "duration_minutes": 0.58
+    },
+    {
+      "file": "Japan_firefighting.wav",
+      "category": "firefighting",
+      "duration_seconds": 19.33,
+      "duration_minutes": 0.32
+    },
+    {
+      "file": "Italy_firefighting.wav",
+      "category": "firefighting",
+      "duration_seconds": 19.41,
+      "duration_minutes": 0.32
+    },
+    {
+      "file": "Germany_firefighting.wav",
+      "category": "firefighting",
+      "duration_seconds": 27.17,
+      "duration_minutes": 0.45
+    },
+    {
+      "file": "Netherlands_ambulance.wav",
+      "category": "ambulance",
+      "duration_seconds": 5.59,
+      "duration_minutes": 0.09
+    },
+    {
+      "file": "Belgium_ambulance.wav",
+      "category": "ambulance",
+      "duration_seconds": 10.11,
+      "duration_minutes": 0.17
+    },
+    {
+      "file": "USA_ambulance.wav",
+      "category": "ambulance",
+      "duration_seconds": 12.17,
+      "duration_minutes": 0.2
+    },
+    {
+      "file": "Korea_ambulance.wav",
+      "category": "ambulance",
+      "duration_seconds": 6.71,
+      "duration_minutes": 0.11
+    },
+    {
+      "file": "Japan_ambulance.wav",
+      "category": "ambulance",
+      "duration_seconds": 8.36,
+      "duration_minutes": 0.14
+    }
+  ]
+}

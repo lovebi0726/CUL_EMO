@@ -1,0 +1,87 @@
+{
+  "total_files": 9,
+  "total_duration_seconds": 57.7,
+  "total_duration_minutes": 0.96,
+  "average_duration_seconds": 6.41,
+  "average_duration_minutes": 0.11,
+  "min_duration_seconds": 2.46,
+  "max_duration_seconds": 26.38,
+  "min_duration_file": "bigcamera_japan.wav",
+  "max_duration_file": "Big Ben_England.wav",
+  "category_statistics": {
+    "main_signals": {
+      "file_count": 5,
+      "total_duration_seconds": 42.27,
+      "total_duration_minutes": 0.7,
+      "average_duration_seconds": 8.45,
+      "average_duration_minutes": 0.14,
+      "min_duration_seconds": 2.69,
+      "max_duration_seconds": 26.38
+    },
+    "japan_specific": {
+      "file_count": 4,
+      "total_duration_seconds": 15.44,
+      "total_duration_minutes": 0.26,
+      "average_duration_seconds": 3.86,
+      "average_duration_minutes": 0.06,
+      "min_duration_seconds": 2.46,
+      "max_duration_seconds": 5.96
+    }
+  },
+  "all_files": [
+    {
+      "file": "麻将_china.wav",
+      "category": "Everyday signals",
+      "duration_seconds": 2.69,
+      "duration_minutes": 0.04
+    },
+    {
+      "file": "trafficlight_australia.wav",
+      "category": "Everyday signals",
+      "duration_seconds": 2.87,
+      "duration_minutes": 0.05
+    },
+    {
+      "file": "smoke detector_australia.wav",
+      "category": "Everyday signals",
+      "duration_seconds": 3.29,
+      "duration_minutes": 0.05
+    },
+    {
+      "file": "Big Ben_England.wav",
+      "category": "Everyday signals",
+      "duration_seconds": 26.38,
+      "duration_minutes": 0.44
+    },
+    {
+      "file": "subway_korea.wav",
+      "category": "Everyday signals",
+      "duration_seconds": 7.03,
+      "duration_minutes": 0.12
+    },
+    {
+      "file": "Takadanobaba_japan.wav",
+      "category": "Japan_specific",
+      "duration_seconds": 4.28,
+      "duration_minutes": 0.07
+    },
+    {
+      "file": "高田马场_japan.wav",
+      "category": "Japan_specific",
+      "duration_seconds": 5.96,
+      "duration_minutes": 0.1
+    },
+    {
+      "file": "bigcamera_japan.wav",
+      "category": "Japan_specific",
+      "duration_seconds": 2.46,
+      "duration_minutes": 0.04
+    },
+    {
+      "file": "traficlight_japan.wav",
+      "category": "Japan_specific",
+      "duration_seconds": 2.74,
+      "duration_minutes": 0.05
+    }
+  ]
+}
